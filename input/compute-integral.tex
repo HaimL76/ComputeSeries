@@ -181,7 +181,7 @@ a_{m,11}&a_{m,12}&\cdots&a_{m,1n}\\
 \end{bmatrix}\right),\]
 where $a_{k,ij}\in{R}_k$.
 We define the map \[\psi:L_n(R)\longrightarrow\prod_{k=1}^mL_n(R_k)\] 
-by $A\overset{\psi}{\longrightarrow}\overline{A}=\left(A_1,\dots,A_m\right)$,
+by $A\overset{\psi}{\mapsto}\overline{A}=\left(A_1,\dots,A_m\right)$,
 where $(A_k)_{ij}=a_{ij,k}=\pi_k(A_{ij})$.
 For every $A,B\in{L}_n(R)$, their sum $A+B$ is the matrix with elements of the form $(A+B)_{ij}=\left(a_{ij,1},\dots,a_{ij,m}\right)+\left(b_{ij,1},\dots,b_{ij,m}\right)=\left(a_{ij,1}+b_{ij,1},\dots,a_{ij,m}+b_{ij,m}\right)$, and hence if $C=(C_1,\dots,C_m)=\psi(A+B)$ then $(C_k)_{ij}=a_{ij,k}+b_{ij,k}$
 which implies that $C_k=G_k+F_k$, where $(G_k)_{ij}=a_{ij,k}$ and $(F_k)_{ij}=b_{ij,k}$, but then $G=\left(G_1,\dots,G_m\right)=\psi(A)$ and $F=\left(F_1,\dots,F
@@ -227,35 +227,50 @@ Let $R$ and $S$ be rings with a multiplicative identity, then \[L_n(R)\otimes_\m
 as $\mathbb{Z}$-modules and as rings.
 \end{lemma4}
 \begin{proof}
-By \ref{lem:ring-z-module}, both $R$ and $S$ assume the structure of a $\mathbb{Z}$-module which complies with the ring structure, thus we have the canonical definition of $T=R\otimes_\mathbb{Z}S$ by:
-\begin{align*}
-m(r\otimes{s})=\sum_{i=1}^m(r\otimes{s})=\\
-&=\left(\sum_{i=1}^mr\right)\otimes{s}=mr\otimes{s}\\
-&=r\otimes\left(\sum_{i=1}^ms\right)=r\otimes{s}m,
-\end{align*}
-for every $r\in{R}$, $s\in{S}$ and $m\in\mathbb{Z}$. 
-Let $(\e_T)_{ij}\in{L}_n(T)$ be the matrix with $1_T=1_R\otimes1_S$ in the $(i,j)$ entry, then it is clear that these matrices form a $\mathbb{Z}$-basis of $L_n$ over $T$.
-Let $(\e_R)_{ij}$ be the matrix with $1_R$ in location $(i,j)$, and we define also $L_n(R)\otimes_\mathbb{Z}S$ by:
-\begin{align*}
-m((\e_R)_{ij}\otimes{s})=\\
-&=\sum_{i=1}^m((\e_R)_{ij}\otimes{s})=\\
-&=\left(\sum_{i=1}^m(\e_R)_{ij}\right)\otimes{s}=m(\e_R)_{ij}\otimes{s}\\
-&=(\e_R)_{ij}\otimes\left(\sum_{i=1}^ms\right)=(\e_R)_{ij}\otimes{s}m,
-\end{align*}
-and clearly the tensor elements $(\e_R)\otimes{s}$ form an $R$-basis of $L_n(R)\otimes_\mathbb{Z}S$.
-We define a bijection $(\e_R)_{ij}\otimes1\overset{\psi}{\longleftrightarrow}(\e_T)_{ij}$, which also complies as a ring isomorphism, because 
-\begin{align*}
-\psi\left(((\e_R)_{ij}\otimes1))((\e_R)_{jk}\otimes1)\right)=\\
-&=\psi([(\e_R)_{ij},(\e_R)_{jk}]\otimes1)=\\
-&=\psi((\e_R)_{ik}\otimes1)=(\e_T)_{ik}=\\
-&=[(\e_T)_{ij},(\e_T)_{jk}]=\\
-&=[\psi((\e_R)_{ij}\otimes1),\psi((\e_R)_{jk}\otimes1)],
-\end{align*}
-as follows from \ref{lem:multiplication-rule}.
+If would be sufficient to show the ring isomorphism, and then, since both rings have the structure of a $\mathbb{Z}$-module by \ref{lem:ring-z-module}, they are isomorphic also as $\mathbb{Z}$-modules.
+
 \end{proof}
-\begin{corollary}
+\begin{corollary4}
 Let $R$ and $S$ be rings with multiplicative identity, where $R$ is an $f$-dimensional free $\mathbb{Z}$-module, then $L_n(R)\otimes_\mathbb{Z}S$ is a free $\mathbb{Z}$-module of rank $df$ over $\mathbb{Z}$, and so is $L_n(R\otimes_\mathbb{Z}S)$ by the isomorphism.
-\end{corollary}
+We define $\psi:L_n(R)\otimes_\mathbb{Z}S\longrightarrow{L}_n(R\otimes_\mathbb{Z}S)$ by:
+\[
+\begin{bmatrix}
+a_{11}&a_{12}&&&a_{1n}\\
+&a_{22}&&&a_{2n}\\
+&&\ddots&&\vdots\\
+&&&&\vdots\\
+&&&&a_{nn}\\
+\end{bmatrix}\otimes{s}
+\overset{\psi}{\mapsto}
+\begin{bmatrix}
+a_{11}\otimes{s}&a_{12}\otimes{s}&&&a_{1n}\otimes{s}\\
+&a_{22}\otimes{s}&&&a_{2n}\otimes{s}\\
+&&\ddots&&\vdots\\
+&&&&\vdots\\
+&&&&a_{nn}\otimes{s}\\
+\end{bmatrix},
+\]
+where $a_{ij}\in{R}$ for every $1\leq{i}<j\leq{n}$ and $s\in{S}$.
+Let $A,B\in{L}_n(R)$ where we denote every $A_{ij}$ by $a_{ij}$ and every $B_{ij}$ by $b_{ij}$, and let $s,t\in{S}$
+then:
+\[
+\psi\left(A\otimes{s}+B\otimes{s}\right)=\psi\left(\left(A+B\right)\otimes{s}\right)=C,
+\]
+where $C$ is the matrix with elements $C_{ij}=\left(a_{ij}+b_{ij}\right)\otimes{s}=(a_{ij}\otimes{s})+(b_{ij}\otimes{s})$,
+and:
+\[
+\psi\left(A\otimes{s}+A\otimes{t}\right)=\psi\left(A\otimes\left(s+t\right)\right)=D,
+\]
+where $D$ is the matrix with elements $D_{ij}=a_{ij}\otimes\left(s+t\right)=\left(a_{ij}\otimes{s}\right)+\left(a_{ij}\otimes{t}\right)$
+\[
+\psi\left(\left(A\otimes{s}\right)\left(B\otimes{t}\right)\right)=\psi\left(AB\otimes{s}t\right)=D,
+\]
+where $D$ is the matrix with elements:
+\[
+D_{ij}=\left(\sum_{r=i}^ja_{ir}b_{rj}\right)\otimes{s}t=\sum_{r=i}^j\left(a_{ir}\otimes{s}\right)\left(b_{rj}\otimes{t}\right),
+\]
+which shows that $D=\psi\left(A\otimes{s}\right)\psi\left(B\otimes{t}\right)$.
+\end{corollary4}
 \subsection{The $p$-adic algebra $L_{n,p}$}
 \label{p-adic-algebra-definition}
 We start with $L_n(\mathbb{Z})$, for which we have the Euler decomposition, and we transfer the question of computing its zeta function to the question of computing the zeta function of its local components $L_{n,p}$, as explained in \ref{linearization}.
