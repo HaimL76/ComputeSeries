@@ -300,12 +300,12 @@ Let $a,b\in\mathcal{O}_K$ be two distinct elements in $\mathcal{O}_K$ such that 
 \begin{proof}
 Because $a+p\mathcal{O}_K=b+p\mathcal{O}_K\iff{a}-b\in{p}\mathcal{O}_K\subset\mathfrak{p}_i^{e_i}$, it follows that $a-b\in\mathfrak{p}_i^{e_i}\iff{a}+\mathfrak{p}_i^{e_i}=b+\mathfrak{p}_i^{e_i}$.
 \end{proof}
-Hence $\psi_i$ is well-defined, that is, every $a\in\mathcal{O}_K$ maps uniquely into $\sfrac{\mathcal{O}_K}{\mathfrak{p}_i}$, for some $1\leq{i}\leq{r}$, through the composition $\psi_i\circ\pi$, and therefore the map
+Hence $\psi_i$ is well-defined, that is, every $a\in\mathcal{O}_K$ maps uniquely into $\sfrac{\mathcal{O}_K}{\mathfrak{p}_i^{e_i}}$, for some $1\leq{i}\leq{r}$, through the composition $\psi_i\circ\pi$, and therefore the map
 \[
-\mathcal{O}_K\overset{\pi}{\longrightarrow}\sfrac{\mathcal{O}_K}{\mathfrak{p}}\overset{\psi}{\longrightarrow}\prod_{i=1}^r\sfrac{\mathcal{O}_K}{\mathfrak{p}_i},
+\mathcal{O}_K\overset{\pi}{\longrightarrow}\sfrac{\mathcal{O}_K}{p\mathcal{O}_K}\overset{\psi}{\longrightarrow}\prod_{i=1}^r\sfrac{\mathcal{O}_K}{\mathfrak{p}_i^{e_i}},
 \]
-is also well-defined, and by the Chinese Remainder Theorem it is surjective, and it implies that $\ker\psi=0+\mathfrak{p}\implies\ker\left(\psi\circ\pi\right)=\mathfrak{p}$, which implies that 
-\[\sfrac{\mathcal{O}_{K}}{\mathfrak{p}}\cong\prod_{i=1}^r\sfrac{\mathcal{O}_K}{\mathfrak{p}_i}.\]
+is also well-defined, and by the Chinese Remainder Theorem it is surjective, and it implies that $\ker\psi=0+p\mathcal{O}_K\implies\ker\left(\psi\circ\pi\right)=p\mathcal{O}_K$, which implies that 
+\[\sfrac{\mathcal{O}_{K}}{p\mathcal{O}_K}\cong\prod_{i=1}^r\sfrac{\mathcal{O}_K}{\mathfrak{p}_i^{e_i}}.\]
 \subsubsection{Extensions over $\mathbb{Z}_p$}
 \label{zp-base-extension}
 We transfer all the above to the ring of $p$-adic integers by considering $\mathbb{Z}_p=\underset{\longleftarrow}{\lim}\sfrac{\mathbb{Z}}{p^n\mathbb{Z}}$ as a the base ring and $\mathbb{Z}_p\otimes_\mathbb{Z}\mathcal{O}_K$ as the extension ring, that is, the ring of integers of an extension field $K_{/\mathbb{Q}_p}$, and we have the following identities:
