@@ -443,30 +443,30 @@ For every $y,z\in{C}(x)$ we have
 $[x,y+z]=[x,y]+[x,z]=0+0=0$, and by the Jacobi identity we have $-[x,[y,z]]=[z,[x,y]]+[y,[z,x]]=[z,0]+[y,0]=0$.
 \end{proof}
 \begin{corollary4}
-Let $x\in\{\e_1,\e_{n-1}\}$, then $\varphi(x)\in{e}_1+\gamma_2{L}$ or $\varphi(x)\in{e}_{n-1}+\gamma_2{L}$.
+Let $x\in\{\e_1,\e_{n-1}\}$, then $\varphi(x)\in\e_1+\gamma_2{L}$ or $\varphi(x)\in\e_{n-1}+\gamma_2{L}$.
 \end{corollary4}
 \begin{proof}
 By \ref{lem:quotient-automorphism}, $\varphi$ induces an $\sfrac{{L}}{\gamma_k}$-automorphism for every $2\leq{k}\leq{n-1}$. Since $\sfrac{\gamma_r}{\gamma_{r+1}}$ abelian and $\sfrac{\gamma_r}{\gamma_{r+2}}$ is not, for every $1\leq{k}\leq{n-2}$, we consider the quotient $\sfrac{{L}}{\gamma_3}$, and we denote $A(\e_i)={L}\setminus{C}_{\sfrac{{L}}{\gamma_3}}(\e_i)$, for every $1\leq{i}\leq{n}-1$, then:
 \[A(\e_i)=
 \begin{cases}
-\langle{e}_2,\e_{24}\rangle,&i=1\\
-\langle{e}_1,\e_3,\e_{35}\rangle,&i=2\\
-\langle{e}_{i-1},\e_{i+1},\e_{i-2,i},\e_{i,i+2}\rangle,&3\leq{i}\leq{n}-3\\
-\langle{e}_{n-3},\e_{n-1},\e_{n-4,n-2}\rangle,&i=n-2,\\
-\langle{e}_{n-2},\e_{n-3,n-1}\rangle,&i=n-1,\\
+\langle\e_2,\e_{24}\rangle,&i=1\\
+\langle\e_1,\e_3,\e_{35}\rangle,&i=2\\
+\langle\e_{i-1},\e_{i+1},\e_{i-2,i},\e_{i,i+2}\rangle,&3\leq{i}\leq{n}-3\\
+\langle\e_{n-3},\e_{n-1},\e_{n-4,n-2}\rangle,&i=n-2,\\
+\langle\e_{n-2},\e_{n-3,n-1}\rangle,&i=n-1,\\
 \end{cases},
 \]
 which means that $\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_1)=\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_{n-1})=\dim(\sfrac{{L}}{\gamma_3}\setminus{A}(\e_1))=\dim(\sfrac{{L}}{\gamma_3}\setminus{A}(\e_{n-1}))=\dim\sfrac{{L}}{\gamma_3}-2=2n-5$, but for any other $i\notin\{1,n-1\}$, $\dim{A}(\e_i)>2$, which implies that $\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_i)<2n-5$, and it is immediate that $\dim{C}_{\sfrac{{L}}{\gamma_3}}\left(\sum_{i=1}^{n-1}a_i\e_i\right)<\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_1)$.
-However, $C_{\sfrac{{L}}{\gamma_3}}(\e_i+x)=C_{\sfrac{{L}}{\gamma_3}}(\e_i)$ for any $x\in\gamma_2{L}$, because $[x,{L}]\subset\gamma_3{L}$, it follows that $\varphi(\e_1)\in{e}_1+\gamma_2{L}$ or $\varphi(\e_1)\in{e}_{n-1}+\gamma_2{L}$, and the same applies for $\varphi(\e_{n-1})$.
+However, $C_{\sfrac{{L}}{\gamma_3}}(\e_i+x)=C_{\sfrac{{L}}{\gamma_3}}(\e_i)$ for any $x\in\gamma_2{L}$, because $[x,{L}]\subset\gamma_3{L}$, it follows that $\varphi(\e_1)\in\e_1+\gamma_2{L}$ or $\varphi(\e_1)\in\e_{n-1}+\gamma_2{L}$, and the same applies for $\varphi(\e_{n-1})$.
 \end{proof}
 \begin{proposition4}
 \label{prop:block-diag-anti-diag}
 Let $\varphi\in{G}_n(K)$, then the upper left block $M_{11}$ of $\varphi$ is either diagonal or anti-diagonal.
 \end{proposition4}
 \begin{proof}
-Without loss of generality, assume that $\varphi(\e_1)\in{e}_1+\gamma_2{L}$, then:
+Without loss of generality, assume that $\varphi(\e_1)\in\e_1+\gamma_2{L}$, then:
 \[\varphi(\e_{13})=[\varphi(\e_1),\varphi(\e_2)]\in[\e_1,\varphi(\e_2)]+[\gamma_2{L},\varphi(\e_2)]=[\e_1,\varphi(\e_2)]+\gamma_3{L},\]
-and since by $\ref{lem:derived-filtration}$, $\varphi(\e_{13})\in\gamma_2{L}\setminus\gamma_3{L}$, it follows that $\varphi(\e_2)\in{e}_2+\gamma_2{L}$, which implies that $\varphi(\e_{13})\in{e}_{13}+\gamma_3{L}$. Computing the same way for all $3\leq{i}\leq{n-1}$ shows that $\varphi(\e_i)\in{e}_i+\gamma_2{L}$. Assuming that $\varphi(\e_1)\in{e}_{n-1}+\gamma_2{L}$ and using the same considerations, shows that $\varphi(\e_i)\in{e}_{n-i}+\gamma_2{L}$.
+and since by $\ref{lem:derived-filtration}$, $\varphi(\e_{13})\in\gamma_2{L}\setminus\gamma_3{L}$, it follows that $\varphi(\e_2)\in\e_2+\gamma_2{L}$, which implies that $\varphi(\e_{13})\in\e_{13}+\gamma_3{L}$. Computing the same way for all $3\leq{i}\leq{n-1}$ shows that $\varphi(\e_i)\in\e_i+\gamma_2{L}$. Assuming that $\varphi(\e_1)\in\e_{n-1}+\gamma_2{L}$ and using the same considerations, shows that $\varphi(\e_i)\in\e_{n-i}+\gamma_2{L}$.
 \end{proof}
 \begin{corollary4}
 \label{cor:matrix-diag-anti-diag}
@@ -507,7 +507,7 @@ $G_{n}(K)=G_{n}^{0}(\mathbb{Q}_{p})\coprod{G_{n}^{0}(\mathbb{Q}_{p})}\eta$, and 
 As explained above, we are working with $G_n^0(K)$, the subgroup of all diagonal ${L}$-automorphisms.
 \begin{lemma4}
 \label{lem:automorphism-diagonal}
-Let $\varphi$ be an $L_n$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, that is,  $\varphi(\e_k)\in\lambda_k\e_k+\gamma_2{L}$, for all $1\leq{k}\leq{n}-1$, then $\varphi$ must satisfy that $\varphi(\e_{ij})\in\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\lambda_j{e}_{ij}+\gamma_{j-i+1}{L}$, for any $1\leq{i}<j\leq{n-1}$.
+Let $\varphi$ be an $L_n$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, that is,  $\varphi(\e_k)\in\lambda_k\e_k+\gamma_2{L}$, for all $1\leq{k}\leq{n}-1$, then $\varphi$ must satisfy that $\varphi(\e_{ij})\in\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\lambda_j\e_{ij}+\gamma_{j-i+1}{L}$, for any $1\leq{i}<j\leq{n-1}$.
 \end{lemma4}
 \begin{proof}
 By induction on $r=j-i$, as $r=1$ is the assumption of $M_{11}$. For $r>1$, we have $\varphi(\e_{ij})=\varphi([\e_{i,j-1},\e_{j-1}])$.
@@ -933,7 +933,7 @@ Hence, we choose $n-1$ linearly-independent vectors of the form \[x_j=\sum_{i=1}
 where $a_{ji}\neq{0}$ for every $1\leq{i,j}\leq{n-1}$, and thus
 \[\e_{i,i+1}=\sum_{j=1}^{n-1}a_{ij}x_j,\]
 for all $1\leq{i}\leq{n-1}$, which shows that $\langle
-{x}_1,x_2,\dots,x_{n-1}\rangle=\langle{e}_{12},\e_{23},\dots,\e_{n-1,n}\rangle$.\\
+{x}_1,x_2,\dots,x_{n-1}\rangle=\langle\e_{12},\e_{23},\dots,\e_{n-1,n}\rangle$.\\
 Assume $a_i=0$ for some $2\leq{i}\leq{n-2}$, and assume that $a_j\neq{0}$ for every $j\neq{i}$, then $a_ib_{i+1}-a_{i+1}b_i=-a_{i+1}b_i=0$ and $a_{i-1}b_i-a_ib_{i-1}=a_{i-1}b_i=0$ if and only if $b_i=0$. But then $\frac{b_1}{v_1}=\frac{b_2}{v_2}=\cdots=\frac{b_{i-1}}{a_{i-1}}=c_1$ and $\frac{b_{i+1}}{a_{i+1}}=\frac{b_{i+2}}{a_{i+2}}=\cdots=\frac{b_{n-1}}{a_{n-1}}=c_2$, for $c_1,c_2\in{K}$, hence $y=c_1(a_1\e_{1,2}+a_2\e_{2,3}+\cdots+a_{n-1}\e_{i-1,i})+c_2(a_{i+1}\e_{i+1,i+2}+a_{i+2}\e_{i+2,i+3}+\cdots+a_{n-1}\e_{n-1,n})+\gamma_2L\notin{K}x+\gamma_2L\implies{x}\notin\mathcal{X}$, which is an example for an element whose centralizers are not necessarily in $Kx+\gamma_2L$.
 
 \paragraph{The $\mathcal{Y}$ criterion}
@@ -982,7 +982,7 @@ For any $K$, denote by $\mathcal{O}_K$ its ring of integers.
 Denote by ${L}={L}_{n,p}\otimes{K}$ the extension of scalars of our $\mathbb{Q}_p$-algebra to a $K$-algebra, and by $L=L_{n,p}\otimes\mathcal{O}_K$ the extension of scalars of our $\mathbb{Z}_p$-algebra to an $\mathcal{O}_K$-algebra, and denote, as above, $d=\binom{n}{2}$, the rank of ${L}$ and $L$. 
 Also denote $Z=Z_{n,p}\otimes\mathcal{O}_K$ where $Z_{n,p}$ is the center of our algebra over $\mathbb{Q}_p$ and $\mathbb{Z}_p$, which immediately identifies as the center of the extended ${L}$ and $L$, then the rigidity of $L$ shown above implies the following (see \cite[\S{3.7}]{BermanGlazerSchein}):\\
 Let $\psi:\text{Aut}_{\mathbb{Q}_p}(L)\rightarrow\text{Aut}_{\mathbb{Q}_p}(\sfrac{L}{Z})$ be the canonical map from $G_n(K)$ to the automorphisms on $\sfrac{L}{Z}$, and denote $J=\ker\psi$, then $\text{Aut}_{\mathbb{Q}_p}(L)=(J\cdot\text{Aut}_{\mathcal{O}_K}(L))\rtimes\text{Aut}_{\mathbb{Q}_p}(L_{n,p})$. This decomposition shows that instead of constructing a $\mathbb{Z}_p$-linear automorphism over $L$ where $\dim{L}_{/\mathbb{Z}_p}=\dim{L}_{n,p}\otimes_{\mathbb{Z}_p}\mathcal{O}_K=\dim{{L}_{n,p}}_{/\mathbb{Z}_p}\times\dim(\mathcal{O}_K)_{/\mathbb{Z}_p}=d\times{f}$, we construct first an $\mathcal{O}_K$-linear automorphism over $L$ where $\dim{L}_{/\mathcal{O}_K}=d$, and we take its product with $J$, as both $\text{Aut}_{\mathcal{O}_K}(L)$ and $J$ contain $d\times{d}$ matrices operating on the same basis elements.
-But $\ker\psi$ consists of all the automorphisms $\varphi$ that fix every basis element not in the center of $L$, that is, $\varphi(\e_{ij})\in{e}_{ij}+Z$, for every $\e_{ij}\in{B}\setminus\{\e_{1n}\}$, which implies that
+But $\ker\psi$ consists of all the automorphisms $\varphi$ that fix every basis element not in the center of $L$, that is, $\varphi(\e_{ij})\in\e_{ij}+Z$, for every $\e_{ij}\in{B}\setminus\{\e_{1n}\}$, which implies that
 the matrix $\varphi=(m_{ij})$ has $m_{kk}=1$ for all $1\leq{k}\leq{d-1}$, and $m_{ld}$ is any scalar in $K$ for all $1\leq{l}\leq{d}$, and all the other elements are zero:
 \[
 \varphi=(m_{ij})=\begin{bmatrix*}[l]
