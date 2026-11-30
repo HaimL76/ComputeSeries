@@ -219,7 +219,7 @@ as $\mathbb{Z}$-modules and as rings.
 \end{lemma4}
 \begin{proof}
 It is sufficient to show the ring isomorphism, and then, since both rings naturally have the structure of a $\mathbb{Z}$-module by the map $ar\longmapsto\underbrace{r+\cdots+r}_{a\,\text{times}}$ for every $r\in{R}$ and every $a\in\mathbb{Z}$, they are isomorphic also as $\mathbb{Z}$-modules.
-We define $\psi:L_n(R)\otimes_\mathbb{Z}S\longrightarrow{L}_n(R\otimes_\mathbb{Z}S)$ by:
+We define $\psi:L_n(R)\otimes_\mathbb{Z}S\longrightarrow{L}_n(R\otimes_\mathbb{Z}S)$ on pure tensors by:
 \[
 \begin{bmatrix}
 a_{11}&a_{12}&&&a_{1n}\\
@@ -238,28 +238,20 @@ a_{11}\otimes{s}&a_{12}\otimes{s}&&&a_{1n}\otimes{s}\\
 \end{bmatrix},
 \]
 where $a_{ij}\in{R}$ for every $1\leq{i}<j\leq{n}$ and $s\in{S}$.
-Let $A,B\in{L}_n(R)$, and let $s,t\in{S}$
-then:
+Let $A,B\in{L}_n(R)$, and let $s,t\in{S}$,
+then we extend $\psi$ to the whole tensor product by linearity, that is, let $A,B\in{L}_n(R)$ and let $s,t\in{S}$, then:
 \[
-\psi\left(A\otimes{s}+B\otimes{s}\right)=\psi\left(\left(A+B\right)\otimes{s}\right)=C,
+\psi\left(A\otimes{s}+B\otimes{t}\right):=\psi\left(A\otimes{s}\right)+\psi\left(B\otimes{t}\right).
 \]
-where $C$ is the matrix with elements $C_{ij}=\left(A_{ij}+B_{ij}\right)\otimes{s}=(A_{ij}\otimes{s})+(B_{ij}\otimes{s})$,
-which implies that $C=\psi\left(A\otimes{s}\right)+\psi\left(B\otimes{s}\right)$,
-and:
+For the multiplication, we have:
 \[
-\psi\left(A\otimes{s}+A\otimes{t}\right)=\psi\left(A\otimes\left(s+t\right)\right)=D,
+\psi\left(\left(A\otimes{s}\right)\left(B\otimes{t}\right)\right)=\psi\left(AB\otimes{s}t\right)=C,
 \]
-where $D$ is the matrix with elements $D_{ij}=A_{ij}\otimes\left(s+t\right)=\left(A_{ij}\otimes{s}\right)+\left(A_{ij}\otimes{t}\right)$,
-which implies that $D=\psi\left(A\otimes{s}\right)+\psi\left(A\otimes{t}\right)$.
-Also, we have:
+where $C$ is the matrix with elements:
 \[
-\psi\left(\left(A\otimes{s}\right)\left(B\otimes{t}\right)\right)=\psi\left(AB\otimes{s}t\right)=H,
+C_{ij}=\left(\sum_{r=i}^jA_{ir}B_{rj}\right)\otimes{s}t=\sum_{r=i}^j\left(A_{ir}\otimes{s}\right)\left(B_{rj}\otimes{t}\right),
 \]
-where $H$ is the matrix with elements:
-\[
-H_{ij}=\left(\sum_{r=i}^jA_{ir}B_{rj}\right)\otimes{s}t=\sum_{r=i}^j\left(A_{ir}\otimes{s}\right)\left(B_{rj}\otimes{t}\right),
-\]
-which implies that $H=\psi\left(A\otimes{s}\right)\psi\left(B\otimes{t}\right)$.
+which implies that $C=\psi\left(A\otimes{s}\right)\psi\left(B\otimes{t}\right)$.
 It is clear that $\psi$ is surjective and that $\ker\psi=0$, hence $\psi$ is a ring isomorphism between $L_n(R)\otimes_\mathbb{Z}S$ and $L_n\left(R\otimes_\mathbb{Z}S\right)$. 
 \end{proof}
 \begin{corollary4}
