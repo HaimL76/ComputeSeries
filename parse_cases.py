@@ -186,6 +186,9 @@ def check_input_files(input_folder: str, dict_output: dict[str,dict[str, (dict[s
 
     if isinstance(list_files, list) and len(list_files) > 0:
         for file_path in list_files:
+            if file_path.endswith(".pdf"):
+                continue
+
             str_indices_file: str = file_path.replace(".txt", "")
 
             file_path = os.path.join(input_folder, file_path)
