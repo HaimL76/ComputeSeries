@@ -122,8 +122,8 @@ We may denote this $R$-algebra by $L_n$ when $R$ is implied from the context.
 Let $\e_{ij}\in{L}_{n}(R)$ be the matrix with $1$ in the $(i,j)$ entry and $0$ elsewhere. Then $B:=\{\e_{ij} : 1\leq{i}<{j}\leq{n}\}$ is an $R$-basis of $L_n(R)$, which we order as follows: $(\e_{12},\dots,\e_{n-1,n},\e_{13},\dots,\e_{n-2,n},\e_{14},\dots,\e_{n-3,n},\dots,\e_{1n})$, that is, $\e_{ij}<\e_{kl}$ if either $j-i<l-k$ or if $j-i=l-k$ and $i<k$. We will usually write $\e_i$ to denote $\e_{i,i+1}$, and we shall denote by $B_1:=\{\e_1,\e_2,\dots,\e_{n-1}\}$ the set of elements of this form. The cardinality of $B$ is $\binom{n}{2}$, thus we denote by $d=\text{rank}{L}_n=\binom{n}{2}$ the rank of $L_n$ as a free $R$-module. Note that the elements of the lower central series $\gamma_{1}L_{n},\dots,\gamma_{n-1}L_{n}$ are spanned by final segments of $B$. 
 \begin{lemma4}
 \label{lem:multiplication-rule}
-The standard Lie brackets operation on the basis elements of $L$ gives the following multiplication rule:
-\[[\e_{ij},\e_{kl}]=\begin{cases}
+The standard Lie brackets operation on the basis elements of $L$ yields the following multiplication rule:
+\[[\e_{ij},\e_{kl}]=\e_{ij}\e_{kl}-\e_{kl}\e_{ij}=\begin{cases}
 \e_{il},&j=k\\
 -\e_{kj},&i=l\\
 0,&\text{otherwise}\\
@@ -132,18 +132,17 @@ The standard Lie brackets operation on the basis elements of $L$ gives the follo
 \begin{proof}
 We observe that $\e_{ij}\e_{kl}$ has $1$ in the $(i,l)$ entry if and only if $j=k$, hence, if $j=k$ we have:
 \[
-[\e_{ij},\e_{kl}]=\e_{ij}\e_{kl}-\e_{kl}\e_{ij}=\e_{il}-0=\e_{il},
+[\e_{ij},\e_{kl}]=\e_{il}-0=\e_{il},
 \]
 because $i<j=k<l$. if $l=i$ we have:
 \[
-[\e_{ij},\e_{kl}]=\e_{ij}\e_{kl}-\e_{kl}\e_{ij}=0-\e_{kj}=\e_{kj},
+[\e_{ij},\e_{kl}]=0-\e_{kj}=-\e_{kj},
 \]
 because $k<l=i<j$.
 If both $j\neq{k}$ and $l\neq{i}$, we have:
 \[
-[\e_{ij},\e_{kl}]=0,
+[\e_{ij},\e_{kl}]=0-0=0.
 \]
-because $\e_{ij}\e_{kl}=\e_{kl}\e_{ij}=0$.
 \end{proof}
 \subsubsection{Direct product of $L_n$}
 \begin{lemma4}
