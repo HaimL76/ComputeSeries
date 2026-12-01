@@ -1100,9 +1100,10 @@ p^{\min\{\alpha,\beta\}},&\text{if}\,\,\,\,v_p(a)\geq-\max\{\alpha,\beta\}. \\
 \end{cases}
 \]
 But $\max\{\alpha,\beta\}=\max\{v_1+v_2+v_3,v_2+v_3+v_4\}=v_2+v_3+\max\{v_1,v_4\}$, hence we multiply our integral by $\mu(b_{11})$, to obtain:
-\[
-\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2a_1+4a_2+4a_3+2a_4}p^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\]\[=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2a_1+5a_2+5a_3+2a_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
-\]
+\begin{align*}
+\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2a_1+4a_2+4a_3+2a_4}p^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
+=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2a_1+5a_2+5a_3+2a_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
+\end{align*}
 with the constraint $v_p(a_{11}a_{22})=v_p(a_{11})+v_p(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
 We denote: $a_{11}=v_p(a_{11})$, $a_{22}=v_p(a_{22})$ and $\delta=\min\{v_1,v_4\}$.
 \subsection{Computation of constraints on the $a$ elements}
@@ -1134,8 +1135,10 @@ But $-a_{11}-v_2-v_3-v_4\geq{-v_3-v_4}\iff{-a_{11}-v_2}\geq{0}\iff{a_{11}\leq-v_
 And $-a_{11}-v_2-v_3-v_4<{-v_3-v_4}\iff{-a_{11}-v_2}<{0}\iff{a_{11}>-v_2}$.
 
 Hence, $v_p(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply out integral by $\mu(a_{33})$, to obtain:
-\[\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi{p}^{6a_1+9a_2+6a_3+6a_4+\delta}p^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})=\]\[=\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi{p}^{6a_1+9a_2+10a_3+7a_4+\delta}p^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21}).
-\]
+\begin{align*}
+\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}p^{2a_1+5a_2+5a_3+2a_4+\delta}p^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}=\\
+=\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}p^{2a_1+5a_2+6a_3+3a_4+\delta}p^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}.
+\end{align*}
 We denote: $\gamma=\min\{0,v_2+a_{11}\}$.
 \paragraph{Integration by $a_{21}$}
 We integrate by $a_{21}$ considering $a_{22}$ as a constant. We have the following constraints:
