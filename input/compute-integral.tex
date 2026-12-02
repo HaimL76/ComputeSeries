@@ -118,12 +118,12 @@ We show in this paper how all this applies to the particular $\mathbb{Z}_p$-Lie 
 \label{R-algebra-basic-definition}
 Let $R$ be a commutative ring, and let $L_{n}(R)$ be the set of strictly upper triangular $n\times{n}$ matrices with elements in $R$. The standard commutator bracket $[X,Y]=XY-YX$ for every $X,Y\in{L}_n(R)$ gives $L_{n}(R)$ the structure of a nilpotent $R$-Lie algebra.
 We may denote this $R$-algebra by $L_n$ when $R$ is implied from the context.
-\subsubsection{The $R$-Basis of $L_n$}
+\subsubsection{The $R$-Basis of $L_n(R)$}
 \label{R-algebra-basis}
-Let $\e_{ij}\in{L}_{n}(R)$ be the matrix with $1$ in the $(i,j)$ entry and $0$ elsewhere. Then $B:=\{\e_{ij} : 1\leq{i}<{j}\leq{n}\}$ is an $R$-basis of $L_n(R)$, which we order as follows: $(\e_{12},\dots,\e_{n-1,n},\e_{13},\dots,\e_{n-2,n},\e_{14},\dots,\e_{n-3,n},\dots,\e_{1n})$, that is, $\e_{ij}<\e_{kl}$ if either $j-i<l-k$ or if $j-i=l-k$ and $i<k$. We will usually write $\e_i$ to denote $\e_{i,i+1}$, and we shall denote by $B_1:=\{\e_1,\e_2,\dots,\e_{n-1}\}$ the set of elements of this form. The cardinality of $B$ is $\binom{n}{2}$, thus we denote by $d=\text{rank}{L}_n=\binom{n}{2}$ the rank of $L_n$ as a free $R$-module. Note that the elements of the lower central series $\gamma_{1}L_{n},\dots,\gamma_{n-1}L_{n}$ are spanned by final segments of $B$. 
+Let $\e_{ij}\in{L}_{n}(R)$ be the matrix with $1$ in the $(i,j)$ entry and $0$ elsewhere. Then $B:=\{\e_{ij} : 1\leq{i}<{j}\leq{n}\}$ is an $R$-basis of $L_n(R)$, which we order as follows: $(\e_{12},\dots,\e_{n-1,n},\e_{13},\dots,\e_{n-2,n},\e_{14},\dots,\e_{n-3,n},\dots,\e_{1n})$, that is, $\e_{ij}<\e_{kl}$ if either $j-i<l-k$ or if $j-i=l-k$ and $i<k$. We will usually write $\e_i$ to denote $\e_{i,i+1}$, and we shall denote by $B_1:=\{\e_1,\e_2,\dots,\e_{n-1}\}$ the set of elements of this form. The cardinality of $B$ is $\binom{n}{2}$, thus we denote by $d=\text{rank}L_n(R)=\binom{n}{2}$ the rank of $L_n(R)$ as a free $R$-module. Note that the elements of the lower central series $\gamma_{1}L_{n},\dots,\gamma_{n-1}L_n(R)$ are spanned by final segments of $B$. 
 \begin{lemma4}
 \label{lem:multiplication-rule}
-The standard Lie brackets operation on the basis elements of $L$ yields the following multiplication rule:
+The standard Lie brackets operation on the basis elements of $L_n(R)$ yields the following multiplication rule:
 \[[\e_{ij},\e_{kl}]=\e_{ij}\e_{kl}-\e_{kl}\e_{ij}=\begin{cases}
 \e_{il},&j=k\\
 -\e_{kj},&i=l\\
