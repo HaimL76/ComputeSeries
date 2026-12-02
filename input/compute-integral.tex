@@ -181,11 +181,10 @@ a_{m,11}&a_{m,12}&\cdots&a_{m,1n}\\
 \end{bmatrix}\right),\]
 where $a_{k,ij}\in{R}_k$.
 We define the map \[\psi:L_n(R)\longrightarrow\prod_{k=1}^mL_n(R_k)\] 
-by $A\overset{\psi}{\mapsto}\overline{A}=\left(A_1,\dots,A_m\right)$,
+by $\psi(A):=\overline{A}=\left(A_1,\dots,A_m\right)$,
 where $(A_k)_{ij}=a_{ij,k}=\pi_k(A_{ij})$.
 For every $A,B\in{L}_n(R)$, their sum $A+B$ is the matrix with elements of the form $(A+B)_{ij}=\left(a_{ij,1},\dots,a_{ij,m}\right)+\left(b_{ij,1},\dots,b_{ij,m}\right)=\left(a_{ij,1}+b_{ij,1},\dots,a_{ij,m}+b_{ij,m}\right)$, and hence if $C=(C_1,\dots,C_m)=\psi(A+B)$ then $(C_k)_{ij}=a_{ij,k}+b_{ij,k}$
-which implies that $C_k=G_k+F_k$, where $(G_k)_{ij}=a_{ij,k}$ and $(F_k)_{ij}=b_{ij,k}$, but then $G=\left(G_1,\dots,G_m\right)=\psi(A)$ and $F=\left(F_1,\dots,F
-_m\right)=\psi(B)$ by the construction, which shows that $\psi(A+B)=\psi(A)+\psi(B)$.
+which implies that $\psi(A+B)=\psi(A)+\psi(B)$.
 The product $AB$ is the matrix with elements of the form:
 \begin{align*}
 (AB)_{ij}=\\
@@ -193,13 +192,13 @@ The product $AB$ is the matrix with elements of the form:
 &=\sum_{r=i}^j\left(a_{ir,1}b_{rj,1},\dots,a_{ir,m}b_{rj,m}\right)=\\
 &=\left(\sum_{r=i}^ja_{ir,1}b_{rj,1},\dots,\sum_{r=i}^ja_{ir,m}b_{rj,m}\right),
 \end{align*}
-hence if $D=\left(D_1,\dots,D_m\right)=\psi(AB)$ then $(D_k)_{ij}=\sum_{r=i}^ja_{ir,k}b_{rj,k}$ which implies that $D_k=H_kM_k$ where $(H_k)_{ij}=a_{ij,k}$ and $(M_k)_{ij}=b_{ij,k}$, but then $H_k=\psi(A)$ and $M_k=\psi(B)$ by the construction, which implies that $\psi(AB)=\psi(A)\psi(B)$.
+hence if $D=\left(D_1,\dots,D_m\right)=\psi(AB)$ then $(D_k)_{ij}=\sum_{r=i}^ja_{ir,k}b_{rj,k}$ which implies that $\psi(AB)=\psi(A)\psi(B)$.
 By the identity $(A_k)_{ij}=\pi_k(A_{ij})$, it is clear that for every $\overline{A}\in\prod_{k=1}^mL_n(R_k)$ there exists $A\in{L}_n(R)$ such that $\psi(A)=\overline{A}$, and also that $\ker\psi=0$, hence $\psi$ is a ring isomorphism between $L_n(R)$ and $\prod_{k=1}^mL_n(R_k)$.
 We define the operation of $R$ on $L_n(R)$ by defining, for every $\overline{r}=\left(r_1,\dots,r_m\right)$, the product $D=\overline{r}A$ as the matrix with elements: 
 \begin{align*}
 D_{ij}=\\
-&=\overline{r}A_{ij}=\overline{r}\left(a_{ij,1},\dots,a_{ij,m}\right)=\left(r_1,\dots,r_m\right)\left(a_{ij,1},\dots,a_{ij,m}\right)=\\
-&=\left(\pi_1(\overline{r})a_{ij,1},\dots,\pi_m(\overline{r})a_{ij,m}\right)=\left(r_1a_{ij,1},\dots,r_ma_{ij,m}\right)\in{R}.
+&=\overline{r}A_{ij}=\overline{r}\left(a_{ij,1},\dots,a_{ij,m}\right)=\left(r_1,\dots,r_m\right)\left(a_{ij,1},\dots,a_{ij,m}\right):=\\
+&:=\left(\pi_1(\overline{r})a_{ij,1},\dots,\pi_m(\overline{r})a_{ij,m}\right)=\left(r_1a_{ij,1},\dots,r_ma_{ij,m}\right)\in{R}.
 \end{align*}
 We also define the operation of $R$ on $\prod_{k=1}^mL_n(R_k)$ by defining:
 \begin{align*}
