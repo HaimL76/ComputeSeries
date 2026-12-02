@@ -311,6 +311,7 @@ L_n(\mathcal{O}_K)\otimes_\mathbb{Z}\mathbb{Z}_p\cong{L}_n(\mathbb{Z}_p\otimes_\
 We denote by $\mathcal{L}_{n,p}:=L_{n,p}(\mathcal{O}_K)=L_n(\mathcal{O}_K)\otimes_\mathbb{Z}\mathbb{Z}_p$, the Lie algebra over $\mathcal{O}_K$.
 \end{notation}
 \subsection{The zeta functions $\zeta_{L_{n,p}}^{\wedge}(s)$}
+\label{zeta-functions}
 The aim of our research is to study the pro-isomorphic zeta function $\zeta_{L_n}^{\wedge}(s)$ of $L_{n}$ through the study of its local components $L_{n,p}$. 
 For $L_{3,p}$ the Heisenberg Lie lattice, the zeta function was computed by...:
 \[
@@ -993,9 +994,33 @@ We shall give this a more concrete form when we explain the computation for $\ze
 
 
 $z\mapsto{z}\otimes{1}$
-\section{Computation of the integral}
+\subsection{The computation of $\zeta_{L_{4,p}}^{\wedge}(s)$}
+As stated in \ref{zeta-functions}, the computation for $\zeta_{L_{4,p}}^{\wedge}(s)$ was originally done for $\mathbb{Z}_p$, and we will repeat it now for any $f$-dimensional base extension $\mathcal{O}_K$, that is
+$\zeta_{L_{4,p}}^{\wedge}(s)=\displaystyle\int_{G_4^+(K)}|\det{\varphi}|_p^sd\mu_{G_4(\mathcal{O}_K)\varphi}$.
+Since the automorphism matrix of $L_{4,p}$ is of the form:
+\[M=\begin{bmatrix}
+1 & & & a_{11} & a_{12} & b_1\\ 
+ & 1 & & a_{21} & a_{22} & b_2\\ 
+ & & 1 & a_{31} & -a_{11} & b_3\\ 
+ & & & 1 & \\ 
+  & & & & 1 & \\ 
+ & & & & & 1\\ 
+\end{bmatrix}\begin{bmatrix}
+\lambda_1 & & & & & \\ 
+ & \lambda_1 & & & &\\ 
+ & & \lambda_1 & & & \\ 
+ & & & \lambda_1\lambda_1 & \\ 
+  & & & & \lambda_1\lambda_1 & \\ 
+ & & & & & \lambda_1\lambda_1\lambda_1\\ 
+\end{bmatrix},\]
+then by rigidity, we compute the measure $\mu(b_i)$ for every $i\in\{1,2,3\}$ as the measure $\mu(\overline{b_i})$, where $\overline{b_i}\in\mathbb{Z}_p^f$.
+We denote $v_1:=v_p(\lambda_1)$, $v_2:=v_p(\lambda_2)$ and $v_3:=v_p(\lambda_3)$.
+Since $\det{M}$ is the product of the elements on the main diagonal, then we have that $|\det{M}|_p^s=|\lambda_1^3\lambda_2^4\lambda_3^3|_p^s=p^{-(3v_1+4v_2+3v_3)s}$.
+Since each component of $\overline{b_i}$ is greater or equal to $-v_p(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then denoting $\p=p^f$, we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain
+$p^{-(3v_1+4v_2+3v_3)s}p^{3f(v_1+v_2+v_3)}=p^{-(3v_1+4v_2+3v_3)s}\p^{3(v_1+v_2+v_3)}$
+\section{The computation of $\zeta_{L_{5,p}}^{\wedge}(s)$}
 We want to integrate the function $\psi:=|\det{M}|_p^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_p^{s}$ over the monoid $G^+(K)$.
-We denote by $v_1=v_p(\lambda_1),v_2=v_p(\lambda_2),v_3=v_p(\lambda_3),v_4=v_p(\lambda_4)$ the $p$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
+We denote by $v_1:=v_p(\lambda_1),v_2:=v_p(\lambda_2),v_3:=v_p(\lambda_3),v_4:=v_p(\lambda_4)$ the $p$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
 We denote by $t:=p^{-s}$, where $s$ is the complex parameter of our zeta-function.
 And we denote by $\p:=p^f$ the variable that factors the measure of the $c$ variables, that is, the elements in the top-right block $M_{14}$ of $M$, along with the measures of the other variables.
 Notice that if we compute the zeta function of the algebra $L_{n,4}$ over $\mathbb{Z}_p$ itself, then $f=1$ and hence $\p=p$.
