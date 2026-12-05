@@ -1002,8 +1002,8 @@ Since the automorphism matrix of $L_{4,p}$ is of the form:
 1 & & & a_{11} & a_{12} & b_1\\ 
  & 1 & & a_{21} & a_{22} & b_2\\ 
  & & 1 & a_{31} & -a_{11} & b_3\\ 
- & & & 1 & \\ 
-  & & & & 1 & \\ 
+ & & & 1 & & a_{22}\\ 
+  & & & & 1 & a_{21}\\ 
  & & & & & 1\\ 
 \end{bmatrix}\begin{bmatrix}
 \lambda_1 & & & & & \\ 
@@ -1016,8 +1016,32 @@ Since the automorphism matrix of $L_{4,p}$ is of the form:
 then by rigidity, we compute the measure $\mu(b_i)$ for every $i\in\{1,2,3\}$ as the measure $\mu(\overline{b_i})$, where $\overline{b_i}\in\mathbb{Z}_p^f$.
 We denote $v_1:=v_p(\lambda_1)$, $v_2:=v_p(\lambda_2)$ and $v_3:=v_p(\lambda_3)$.
 Since $\det{M}$ is the product of the elements on the main diagonal, then we have that $|\det{M}|_p^s=|\lambda_1^3\lambda_2^4\lambda_3^3|_p^s=p^{-(3v_1+4v_2+3v_3)s}$.
-Since each component of $\overline{b_i}$ is greater or equal to $-v_p(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then denoting $\p=p^f$, we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain
-$p^{-(3v_1+4v_2+3v_3)s}p^{3f(v_1+v_2+v_3)}=p^{-(3v_1+4v_2+3v_3)s}\p^{3(v_1+v_2+v_3)}$
+Since each component of $\overline{b_i}$ is greater or equal to $-v_p(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain:
+\[\int_{\underline\lambda,\underline{a}}p^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)}d\mu(\underline{a})d\mu(\underline{\lambda}).\]
+Considering all the constraints of the $a$ variables, we multiply by 
+\[p^{-v_p(a_{11})-v_p(a_{12})-v_p(a_{21})-v_p(a_{22})-v_p(a_{31})}=p^{2(v_1+v_2)+2(v_2+v_3)+v_2+\min\{v_1,v_3\}}\]
+to obtain:
+\begin{align*}
+\int_{\underline\lambda}p^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)=\\
+=\int_{\underline\lambda}p^{(3f+2-3s)v_1+(3f+5-4s)v_2+(3f+2-3s)v_3}p^{\min\{v_1,v_3\}}d\mu(\underline\lambda)\\
+=\int_{v_2\geq0}p^{(3f+5-4s)v_2}d\mu(v_2)\int_{(v_1,v_3)}p^{(3f+2-3s)v_1+(3f+2-3s)v_3}p^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)=\\
+=\frac{1}{1-p^{3f-4s}}\int_{(v_1,v_3)}p^{(3f+2-3s)v_1+(3f+2-3s+2)v_3}p^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)
+.
+\end{align*}
+To compute this integral, we need to consider three cases: 
+\begin{enumerate}
+    \item $v_1<v_3$
+    \item $v_1>v_3$
+    \item $v_1=v_3$
+\end{enumerate}
+For the first case we transition $v_1\longmapsto{a}$ and $v_3-v_1\longmapsto{b}\Longrightarrow{v}_3\longmapsto{a}+b$, where $a,b\in\mathbb{Z}$, since they are differences of $p$-adic valuations.
+for this case, $p^{\min\{v_1,v_3\}}=p^{v_1}$, and we compute the integral as:
+\begin{align*}
+\frac{1}{1-p^{3f+5-4s}}\sum_{a\geq0,b\geq1}p^{(3f+3-3s)a}p^{(3f+2-3s)(a+b)}=\\
+\frac{1}{1-p^{3f+5-4s}}\sum_{a\geq0}p^{(6f+5-6s)a}\sum_{b\geq1}p^{(3f-3s+2)b}=\\
+=\frac{1}{1-p^{3f+5-4s}}\cdot\frac{1}{1-p^{6f+5-6s}}\cdot\frac{p^{3f+2-3s}}{1-p^{3f+2-3s}}.
+\end{align*}
+The second case is symmetric, hence the result is identical.
 \section{The computation of $\zeta_{L_{5,p}}^{\wedge}(s)$}
 We want to integrate the function $\psi:=|\det{M}|_p^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_p^{s}$ over the monoid $G^+(K)$.
 We denote by $v_1:=v_p(\lambda_1),v_2:=v_p(\lambda_2),v_3:=v_p(\lambda_3),v_4:=v_p(\lambda_4)$ the $p$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
