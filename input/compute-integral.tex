@@ -320,7 +320,7 @@ For $L_{3,p}$ the Heisenberg Lie lattice, the zeta function was computed by...:
 see \cite[\S{5.12}]{BermanGlazerSchein}.
 Berman has computed $\zeta_{L_{4,p}}^{\wedge}(s)$ explicitly for all $p$ \cite[\S{3.3.7}]{BermanThesis}:
 \[
-\zeta_{L_{4,p}}^{\wedge}(s)=\frac{1}{1-p^{8-4s}}\cdot\frac{1}{1-p^{11-6s}}\cdot\frac{p^{5-3s}}{1-p^{5-3s}},
+\zeta_{L_{4,p}}^{\wedge}(s)=\frac{1}{1-p^{8-4s}}\cdot\frac{1}{1-p^{11-6s}}\cdot\frac{1+p^{5-3s}}{1-p^{5-3s}},
 \]
 and has also shown that $\zeta_{L_{5,p}}^{\wedge}(s)$ are uniform \cite[Proposition 3.12]{BermanThesis}.
 Notice that this computation of $\zeta_{L_{4,p}}^{\wedge}(s)$ was made for $L_{4,p}(\mathbb{Z}_p)$ the Lie algebra over $\mathbb{Z}_p$, we show later in this paper how this computation extends easily to $L_{4,p}(\mathcal{O}_K)$ a Lie algebra over any finite base extension.
@@ -1038,10 +1038,24 @@ For the first case we transition $v_1\longmapsto{a}$ and $v_3-v_1\longmapsto{b}\
 for this case, $p^{\min\{v_1,v_3\}}=p^{v_1}$, and we compute the integral as:
 \begin{align*}
 \frac{1}{1-p^{3f+5-4s}}\sum_{a\geq0,b\geq1}p^{(3f+3-3s)a}p^{(3f+2-3s)(a+b)}=\\
-\frac{1}{1-p^{3f+5-4s}}\sum_{a\geq0}p^{(6f+5-6s)a}\sum_{b\geq1}p^{(3f-3s+2)b}=\\
+\frac{1}{1-p^{3f+5-4s}}\sum_{a\geq0}p^{(6f+5-6s)a}\sum_{b\geq1}p^{(3f+2-3s)b}=\\
 =\frac{1}{1-p^{3f+5-4s}}\cdot\frac{1}{1-p^{6f+5-6s}}\cdot\frac{p^{3f+2-3s}}{1-p^{3f+2-3s}}.
 \end{align*}
 The second case is symmetric, hence the result is identical.
+For the third case we have:
+\begin{align*}
+\frac{1}{1-p^{3f+5-4s}}\sum_{v_1=v_3\geq0}p^{(3f+3-3s)v_1}p^{(3f+2-3s)v_3}=\\
+\frac{1}{1-p^{3f+5-4s}}\sum_{v_1\geq0}p^{(6f+5-6s)v_1}=\\
+=\frac{1}{1-p^{3f+5-4s}}\cdot\frac{1}{1-p^{6f+5-6s}}.
+\end{align*}
+We sum up everything to obtain:
+\begin{align*}
+=\frac{1}{1-p^{3f+5-4s}}\cdot\frac{1}{1-p^{6f+5-6s}}\cdot\left(\frac{2p^{3f+2-3s}}{1-p^{3f+2-3s}}+1\right)=\\
+=\frac{1}{1-p^{3f+5-4s}}\cdot\frac{1}{1-p^{6f+5-6s}}\cdot\left(\frac{2p^{3f+2-3s}+1-p^{3f+2-3s}}{1-p^{3f+2-3s}}\right)=\\
+=\frac{1}{1-p^{3f+5-4s}}\cdot\frac{1}{1-p^{6f+5-6s}}\cdot\frac{1+p^{3f+2-3s}}{1-p^{3f+2-3s}}
+.
+\end{align*}
+We observe that for $f=1$ we obtain precisely the same function computed by Bemran, as shown in \ref{zeta-functions}.
 \section{The computation of $\zeta_{L_{5,p}}^{\wedge}(s)$}
 We want to integrate the function $\psi:=|\det{M}|_p^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_p^{s}$ over the monoid $G^+(K)$.
 We denote by $v_1:=v_p(\lambda_1),v_2:=v_p(\lambda_2),v_3:=v_p(\lambda_3),v_4:=v_p(\lambda_4)$ the $p$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
