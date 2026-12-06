@@ -1261,15 +1261,15 @@ a_{22}={-(v_3+2)}&p^{\beta}=p^{\min\{0,v_3-(v_3+2)\}}=p^{-2}&\mu(a_{22})=p^{v_3+
 \vdots&\vdots&\vdots\\
 a_{22}={-(v_3+\alpha)}&p^{\beta}=p^{\min\{0,v_3-(v_3+\alpha)\}}=p^{-\alpha}&\mu(a_{22})=p^{v_3+\alpha}-p^{v_3+\alpha-1}=p^{v_3+\alpha}(1-p^{-1})\\
 \end{matrix}\]
-All this yields the polynomial: \\
-$p^{v_3}+\sum_{i=1}^{\alpha}p^{-i}p^{v_3+i}(1-p^{-1})=p^{3}+\alpha{p}^{v_3}(1-p^{-1})=p^{v_3}(1+\alpha(1-p^{-1}))$, hence we multiply our integral by $\mu(a_{22})$, to obtain:
+All this yields the polynomial: 
+\[p^{v_3}+\sum_{i=1}^{\alpha}p^{-i}p^{v_3+i}(1-p^{-1})=p^{3}+\alpha{p}^{v_3}(1-p^{-1})=p^{v_3}(1+\alpha(1-p^{-1})),\] hence we multiply our integral by $\mu(a_{22})$, to obtain:
 \begin{align*}
-\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}p^{3v_1+6v_2+6v_3+3v_4+\delta}p^{\gamma}p^{v_3}(1+\alpha(1-p^{-1}))d\mu(\underline\lambda)}{d\mu(a_{11})}=\\
+\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}p^{3v_1+6v_2+6v_3+3v_4+\delta}p^{\gamma}p^{v_3}(1+\alpha(1-p^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}=\\
 =\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}p^{3v_1+6v_2+7v_3+3v_4+\delta}p^{\gamma}(1+\alpha(1-p^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}.
 \end{align*}
 \paragraph{Integration by $a_{11}$}
 Constraint $m_{1,5}$ and $m_{3,6}$ together imply that $a_{11}\geq-(v_2+\min\{v_1,v_3\})$. Considering the constraint $a_{11}+a_{22}\geq-(v_2+v_3+\delta)$, we check that this is already implied by $a_{11}\geq-(v_2+\min\{v_1,v_3\})$. Thus, we integrate by $a_{11}$ under this constraint, where $a_{11}$ depends on $v_1,v_2,v_3,v_4$, to obtain:
-\[\underset{a_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi{p}^{7a_1+10a_2+11a_3+7a_4+\delta}p^{\gamma}(1+\alpha(1-p^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
+\[\underset{a_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}p^{3a_1+6a_2+7a_3+3a_4+\delta}p^{\gamma}(1+\alpha(1-p^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
 We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-p^{-1}$.\\
 Since $v_1,v_2,v_3,v_4\geq{0}$, we consider the domain of integration $G^{+}(K)$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
 \begin{enumerate}
