@@ -1299,7 +1299,7 @@ We also compute $\alpha=\min\{\epsilon,a_{11}+v_2+\tilde\delta\}=\begin{cases}
     v_2,&a_{11}\geq-v_1\\
     v_2-1,v_2-2,\dots,&-v_1-v_2\leq{a_{11}}<-v_1.
 \end{cases}$.\\
-Also, $p^{7a_1+10a_2+11a_3+7a_4+\delta}=p^{7a_1+10a_2+11a_3+8a_4}$.\\
+Also, $p^{3a_1+6a_2+7a_3+3a_4+\delta}=p^{3a_1+6a_2+7a_3+4a_4}$.\\
 We notice that $v_1\geq{v_4}>v_2\implies{v_1}>v_2\iff-v_2>-v_1$, and also that $v_2\geq{0}\iff-v_2\geq-v_2-v_1$, hence we break the integral into three:
 \begin{enumerate}
     \item $a_{11}\geq-v_2>-v_1$\\
@@ -1307,7 +1307,10 @@ We notice that $v_1\geq{v_4}>v_2\implies{v_1}>v_2\iff-v_2>-v_1$, and also that $
     $\alpha=\min\{v_2,v_2+a_{11}+v_1\}=\min\{v_2,\xi\}$, where $\xi\geq{v_2-v_2+v_1=v_1}>v_2\implies\alpha=v_2$.\\
     $\mu(a_{11})=\mu(p^{-v_2}\mathbb{Z}_p)=p^{-v_2}$.\\
     Putting all the above together yields the following integral:
-\[\int_{v_3>v_1\geq{v_4}>v_2}\psi{p}^{7a_1+10a_2+11a_3+8a_4}p^{v_2}(1+v_2\varphi)=\int_{v_3>v_1\geq{v_4}>v_2}\psi{p}^{7a_1+11a_2+11a_3+8a_4}(1+v_2\varphi).\]
+\begin{align*}
+\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+6v_2+7v_3+4v_4}p^{v_2}(1+v_2\varphi)=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+7v_2+7v_3+4v_4}(1+v_2\varphi).
+\end{align*}
 \item $-v_1\leq{a_{11}}\leq-v_2-1$\\
 This means $a_{11}=-(v_2+i)$, where $1\leq{i}\leq{v_1}-v_2$.\\
 $p^{\gamma}=p^{\min\{v_2-(v_2+i),0\}}=p^{\min\{-i,0\}}$, but $i\geq{1}\iff-i\leq-1\implies{p^{\gamma}}=p^{-i}$, where $i$ is in the said range.\\
@@ -1315,7 +1318,10 @@ $\alpha=\min\{v_2,v_2-(v_2+i)+v_1\}=\min\{v_2,v_1-i\}$, but $i\leq{v_1-v_2}\impl
 The measure $\mu(a_{11}=-(v_2+i))=\mu(p^{-(v_2+i)}\mathbb{Z}_p)-\mu(p^{-(v_2+i-1)}\mathbb{Z}_p)=p^{v_2+i}-p^{v_2+i-1}=p^{v_2+i}(1-p^{-1})=p^{v_2+i}\varphi$, hence
 \[p^{\gamma}\mu(a_{11})=\sum_{i=1}^{v_1-v_2}p^{-i}p^{v_2+i}\varphi=\sum_{i=1}^{v_1-v_2}p^{v_2}\varphi=(v_1-v_2)p^{v_2}\varphi.\]
 Thus, we have the following integral:
-\[\int_{v_3>v_1\geq{v_4}>v_2}\psi{p}^{7a_1+10a_2+11a_3+8a_4}p^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\]\[=\int_{v_3>v_1\geq{v_4}>v_2}\psi{p}^{7a_1+11a_2+11a_3+8a_4}(v_1-v_2)(\varphi+v_2\varphi^2).\]
+\begin{align*}
+\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+6v_2+7v_3+4v_4}p^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+7v_2+7v_3+4v_4}(v_1-v_2)(\varphi+v_2\varphi^2).
+\end{align*}
 \item $-v_1-v_2\leq{a_{11}}\leq{-v_1-1}$\\
 This means $a_{11}=-(v_1+i)$, where $1\leq{i}\leq{v_2}$.\\
 $v_1>v_2\iff{v_2-v_1<0}$ and $i\geq{1}$ imply that $v_2-(v_1-i)<0\implies{p^{\gamma}}=p^{v_2-(v_1+i)}$, for all $i$ in the said range.\\
