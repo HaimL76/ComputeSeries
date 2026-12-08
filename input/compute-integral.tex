@@ -1425,96 +1425,107 @@ But this integral breaks again into the sum of the integrals on all the differen
 For each cone we compute a different substitution of variables and the series product that is formed by it, taking their sum yields the rational function for this sub-case.
 \paragraph{Sub-case 2.2: $v_2+v_3>v_1\iff-v_1>-v_2+v_3$}
 \[\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\omega_4\left(1+v_2\varphi+v_3\varphi-\frac{v_2^2}{2}\varphi^2+a_2a_1\varphi^2-\frac{v_3^2}{2}\varphi^2+a_3a_1\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_2}{2}\varphi^2-\frac{v_3}{2}\varphi^2+\frac{v_1}{2}\varphi^2\right)\]
-$v_2+v_3>v_1\geq{v}_3\geq{v}_4>v_2$\\
-$v_2+v_3>v_1\geq{v}_4>v_3>v_2$\\
-$v_2+v_3>v_1\geq{v}_4>v_2\geq{v_3}$\\
+\begin{enumerate}
+\item $v_2+v_3>v_1\geq{v}_3\geq{v}_4>v_2$\\
+\item $v_2+v_3>v_1\geq{v}_4>v_3>v_2$\\
+\item $v_2+v_3>v_1\geq{v}_4>v_2\geq{v_3}$\\
+\end{enumerate}
 \subsubsection{Case 3}
 $v_3>v_1$\\
 $v_4>v_1$\\
 $v_4>v_2$\\
 \paragraph{Sub case 3.1: $-v_2-v_1>-v_4\iff{v_4>v_2+v_1}$}
 \[\int_{\substack{v_3>v_1\\v_4>v_1\\v_4>v_2}}\psi\omega_1\left(1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2\right)\]
-$v_4>v_1+v_2\geq{v}_3>{v_2}>v_1$\\
-$v_4>v_1+v_2\geq{v}_2\geq{v_3}>v_1$\\
-$v_4>v_1+v_2\geq{v}_3>{v_1}\geq{v}_2$\\
-$v_4>v_3>v_1+v_2\geq{v_1}\geq{v}_2$\\
-$v_4>v_3>v_1+v_2\geq{v_2}>v_1$\\
-$v_3\geq{v}_4>v_1+v_2\geq{v_2}>v_1$\\
-$v_3\geq{v}_4>v_1+v_2\geq{v_1}\geq{v}_2$\\
+\begin{enumerate}
+\item $v_4>v_1+v_2\geq{v}_3>{v_2}>v_1$
+\item $v_4>v_1+v_2\geq{v}_2\geq{v_3}>v_1$
+\item $v_4>v_1+v_2\geq{v}_3>{v_1}\geq{v}_2$
+\item $v_4>v_3>v_1+v_2\geq{v_1}\geq{v}_2$
+\item $v_4>v_3>v_1+v_2\geq{v_2}>v_1$
+\item $v_3\geq{v}_4>v_1+v_2\geq{v_2}>v_1$
+\item $v_3\geq{v}_4>v_1+v_2\geq{v_1}\geq{v}_2$
+\end{enumerate}
 \paragraph{Sub case 3.2: $-v_4\geq-v_2-v_1\iff{v_2+v_1\geq{v}_4}$}
 \[\int_{\substack{v_3>v_1\\v_4>v_1\\v_4>v_2}}\psi\omega_1\left(1+v_1\varphi+v_2\varphi-\frac{v_1^2}{2}\varphi^2+a_4a_1\varphi^2-\frac{v_2^2}{2}\varphi^2+a_4a_2\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2-\frac{v_2}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
-$v_1+v_2\geq{v}_4>v_3>{v_2}>v_1$\\
-$v_1+v_2\geq{v}_4>v_2\geq{v_3}>v_1$\\
-$v_1+v_2\geq{v}_4>v_3>{v_1}\geq{v}_2$\\
-$v_1+v_2>v_3\geq{v}_4>{v_2}>v_1$\\
-$v_1+v_2>v_3\geq{v}_4>{v_1}\geq{v}_2$\\
-$v_3\geq{v}_1+v_2\geq{v}_4>{v_2}>v_1$\\
-$v_3\geq{v}_1+v_2\geq{v}_4>{v_1}\geq{v}_2$\\
-    \end{enumerate}
+\begin{enumerate}
+\item $v_1+v_2\geq{v}_4>v_3>{v_2}>v_1$
+\item $v_1+v_2\geq{v}_4>v_2\geq{v_3}>v_1$
+\item $v_1+v_2\geq{v}_4>v_3>{v_1}\geq{v}_2$
+\item $v_1+v_2>v_3\geq{v}_4>{v_2}>v_1$
+\item $v_1+v_2>v_3\geq{v}_4>{v_1}\geq{v}_2$
+\item $v_3\geq{v}_1+v_2\geq{v}_4>{v_2}>v_1$
+\item $v_3\geq{v}_1+v_2\geq{v}_4>{v_1}\geq{v}_2$
+\end{enumerate}
     \subsubsection{Case 4}
 $v_4>v_1\geq{v_3}$\\
 $v_4>v_2$\\
-\begin{enumerate}
-    \item Sub case 4.1: ${v_4>v_2+v_3}\iff-v_2-v_3>-v_4$\\
+\paragraph{Sub case 4.1: ${v_4>v_2+v_3}\iff-v_2-v_3>-v_4$}
     \[\int_{\substack{v_4>v_1\geq{v_3}\\
 v_4>v_2}}\psi\omega_1\left(1+a_2a_4\varphi^2+v_2\varphi+v_3\varphi+a_3a_2\varphi^2-a_4a_2\varphi^2-\frac{v_2^2}{2}\varphi^2-a_2a_3\varphi^2+a_2a_4\varphi^2-\frac{v_3^2}{2}\varphi^2+a_3a_4\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_2}{2}\varphi^2-\frac{v_3}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
-$v_4>v_2+v_3>v_1\geq{v_3}>v_2$\\
-$v_4>v_2+v_3>v_1\geq{v_2}\geq{v}_3$\\
-$v_4>v_2+v_3\geq{v}_2>{v_1}\geq{v}_3$\\
-$v_4>v_1\geq{v}_2+v_3\geq{v_2}\geq{v}_3$\\
-$v_4>v_1\geq{v}_2+v_3\geq{v_3}>v_2$\\
-    \item Sub case 4.2: $-v_4\geq-v_2-v_3\iff{v_2+v_3\geq{v_4}}$\\
+\begin{enumerate}
+\item $v_4>v_2+v_3>v_1\geq{v_3}>v_2$
+\item $v_4>v_2+v_3>v_1\geq{v_2}\geq{v}_3$
+\item $v_4>v_2+v_3\geq{v}_2>{v_1}\geq{v}_3$
+\item $v_4>v_1\geq{v}_2+v_3\geq{v_2}\geq{v}_3$
+\item $v_4>v_1\geq{v}_2+v_3\geq{v_3}>v_2$
+\end{enumerate}
+\paragraph{Sub case 4.2: $-v_4\geq-v_2-v_3\iff{v_2+v_3\geq{v_4}}$}
     \[\int_{\substack{v_4>v_1\geq{v_3}\\
 v_4>v_2}}\psi\omega_1\left(1+v_1\varphi+v_2\varphi-\frac{v_1^2}{2}\varphi^2+a_4a_1\varphi^2-\frac{v_2^2}{2}\varphi^2+a_4a_2\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2-\frac{v_2}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
-$v_2+v_3\geq{v}_4>v_1\geq{v_2}\geq{v}_3$\\
-$v_2+v_3\geq{v}_4>v_1\geq{v_3}>v_2$\\
-$v_2+v_3\geq{v}_4>v_2>{v_1}\geq{v}_3$\\
-    \end{enumerate}
-    \subsubsection{Case 5}
+\begin{enumerate}
+\item $v_2+v_3\geq{v}_4>v_1\geq{v_2}\geq{v}_3$
+\item $v_2+v_3\geq{v}_4>v_1\geq{v_3}>v_2$
+\item $v_2+v_3\geq{v}_4>v_2>{v_1}\geq{v}_3$
+\end{enumerate}
+\subsubsection{Case 5}
 $v_2\geq{v_4}>v_1\geq{v_3}$\\
 \[\int_{\substack{v_4>v_1\geq{v_3}\\
 v_4>v_2}}\psi\omega_1\left(1+v_4\varphi+v_3\varphi+a_3a_4\varphi^2-\frac{v_3^2}{2}\varphi^2-\frac{v_3}{2}\varphi^2\right)\]
 The only possible arrangement here is\\
 $v_2\geq{v_4}>v_1\geq{v_3}$\\
-
 \subsubsection{Case 6}
 $v_2\geq{v_4}>v_1$\\
 $v_3>v_1$\\
 \[\int_{\substack{v_2\geq{v_4}>v_1\\v_3>v_1}}\psi\omega_1\left(1+v_4\varphi+v_1\varphi+a_1a_4\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2\right)\]
-$v_2\geq{v}_4>v_3>{v_1}$\\
-$v_2\geq{v}_3\geq{v}_4>{v_1}$\\
-$v_3>v_2\geq{v}_4>{v_1}$\\
-
+\begin{enumerate}
+\item $v_2\geq{v}_4>v_3>{v_1}$
+\item $v_2\geq{v}_3\geq{v}_4>{v_1}$
+\item $v_3>v_2\geq{v}_4>{v_1}$
+\end{enumerate}
 \subsubsection{Case 7}
 $v_2\geq{v_4}$\\
 $v_3>v_1\geq{v_4}$\\
 \[\int_{\substack{v_2\geq{v_4}\\v_3>v_1\geq{v_4}}}\psi\omega_4\left(1+v_4\varphi+v_1\varphi+a_1a_4\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_4}{2}\varphi^2\right)\]
-$v_2\geq{v}_3>{v}_1\geq{v_4}$\\
-$v_3>v_2>v_1\geq{v_4}$\\
-$v_3>v_1\geq{v}_2\geq{v_4}$\\
+\begin{enumerate}
+\item $v_2\geq{v}_3>{v}_1\geq{v_4}$
+\item $v_3>v_2>v_1\geq{v_4}$
+\item $v_3>v_1\geq{v}_2\geq{v_4}$
+\end{enumerate}
 \subsubsection{Case 8}
 $v_2\geq{v_4}$\\
 $v_1\geq{v_4}$\\
 $v_1\geq{v_3}$\\
+\paragraph{Sub-case 8.1: $v_1\geq{v_3+v_4}\iff-v_3-v_4\geq{v}_1$}
+\[\int_{\substack{v_2\geq{v_4}\\v_1\geq{v_4}\\v_1\geq{v_3}}}\psi\omega_4\left(1+v_4\varphi+v_3\varphi+a_3a_4\varphi^2\right)\]
 \begin{enumerate}
-    \item  Sub-case 8.1: $v_1\geq{v_3+v_4}\iff-v_3-v_4\geq{v}_1$
-    \[\int_{\substack{v_2\geq{v_4}\\v_1\geq{v_4}\\v_1\geq{v_3}}}\psi\omega_4\left(1+v_4\varphi+v_3\varphi+a_3a_4\varphi^2\right)\]
-$v_1\geq{v}_3+v_4\geq{v}_3>{v_2}\geq{v}_4$\\
-$v_1\geq{v}_3+v_4\geq{v}_2\geq{v_3}\geq{v}_4$\\
-$v_1\geq{v}_3+v_4\geq{v}_2\geq{v_4}>v_3$\\
-$v_1\geq{v}_2>v_3+v_4\geq{v_4}>v_3$\\
-$v_1\geq{v}_2>v_3+v_4\geq{v_3}\geq{v_4}$\\
-$v_2>v_1\geq{v}_3+v_4\geq{v_3}\geq{v_4}$\\
-$v_2>v_1\geq{v}_3+v_4\geq{v_4}>{v_3}$\\
-\item Sub-case 8.2: $v_3+v_4>v_1\iff-v_1>-v_3-v_4$
+\item $v_1\geq{v}_3+v_4\geq{v}_3>{v_2}\geq{v}_4$
+\item $v_1\geq{v}_3+v_4\geq{v}_2\geq{v_3}\geq{v}_4$
+\item $v_1\geq{v}_3+v_4\geq{v}_2\geq{v_4}>v_3$
+\item $v_1\geq{v}_2>v_3+v_4\geq{v_4}>v_3$
+\item $v_1\geq{v}_2>v_3+v_4\geq{v_3}\geq{v_4}$
+\item $v_2>v_1\geq{v}_3+v_4\geq{v_3}\geq{v_4}$
+\item $v_2>v_1\geq{v}_3+v_4\geq{v_4}>{v_3}$
+\end{enumerate}
+\paragraph{Sub-case 8.2: $v_3+v_4>v_1\iff-v_1>-v_3-v_4$}
 \[\int_{\substack{v_2\geq{v_4}\\v_1\geq{v_4}\\v_1\geq{v_3}}}\psi\omega_4\left(1+v_3\varphi+v_4\varphi-\frac{v_3^2}{2}\varphi^2+a_1a_3\varphi^2-\frac{v_4^2}{2}\varphi^2+a_1a_4\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_3}{2}\varphi^2-\frac{v_4}{2}\varphi^2+\frac{v_1}{2}\varphi^2\right)\]
-$v_3+v_4>v_1\geq{v}_3>{v_2}\geq{v}_4$\\
-$v_3+v_4>v_1\geq{v}_2\geq{v_3}\geq{v}_4$\\
-$v_3+v_4>v_1\geq{v}_2\geq{v_4}>v_3$\\
-$v_3+v_4\geq{v}_2>v_1\geq{v_4}>v_3$\\
-$v_3+v_4>v_2>v_1\geq{v_3}\geq{v}_4$\\
-$v_2>v_3+v_4>v_1\geq{v_4}>v_3$\\
-$v_2\geq{v}_3+v_4>v_1\geq{v_3}\geq{v}_4$\\
+\begin{enumerate}
+\item $v_3+v_4>v_1\geq{v}_3>{v_2}\geq{v}_4$
+\item $v_3+v_4>v_1\geq{v}_2\geq{v_3}\geq{v}_4$
+\item $v_3+v_4>v_1\geq{v}_2\geq{v_4}>v_3$
+\item $v_3+v_4\geq{v}_2>v_1\geq{v_4}>v_3$
+\item $v_3+v_4>v_2>v_1\geq{v_3}\geq{v}_4$
+\item $v_2>v_3+v_4>v_1\geq{v_4}>v_3$
+\item $v_2\geq{v}_3+v_4>v_1\geq{v_3}\geq{v}_4$
 \end{enumerate}
 \pagebreak
 \[
