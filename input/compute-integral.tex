@@ -970,30 +970,6 @@ For $d_i$, we observe that since $b_{ki}=b_{i+1,l}=0$ for every $1\leq{k}<i$ and
 \end{flalign*}
 But all this implies that if $B=\{b_{kl} : 1\leq{k}<l\leq{n},\,l\neq{i},\,k\neq{i+1}\}$, then any $z\in{C}_L(B)$ must have $d_{lh}=0$ for all $1\leq{l}<h\leq{n}$, unless $(l,h)=(i,i+1)$, but then $z=d_i\e_{i,i+1}=ca_i\e_{i,i+1}=cx$ for some $c=\frac{d_i}{a_i}\in{K}$, and all the computation above is up to the center $Z(L)$, hence $z\in{K}x+Z(L
 )$. But this is true for all $1\leq{i}\leq{n-1}$, which shows that if $E=\{\e_{i,i+1},\e_{i+1,i+2},\dots,\e_{n-1,n}\}$ is the generating set of $L$, then $E\subseteq\mathcal{Y}$, but then we conclude from both criteria $\mathcal{X}$ and $\mathcal{Y}$ that ${L}$ is rigid.
-\subsection{Rigidity and Base Extension}
-We apply the general discussion in \ref{x-criterion} and \ref{y-criterion} to number fields of the form $K=\mathbb{Q}_p[\lambda_1,\lambda_2,\dots,\lambda_{f-1}]$, that is, $f$-dimensional algebraic extensions of $\mathbb{Q}_p$, including the case $f=1$, that is, $K=\mathbb{Q}_p$. 
-For any $K$, denote by $\mathcal{O}_K$ its ring of integers.
-Denote by ${L}={L}_{n,p}\otimes{K}$ the extension of scalars of our $\mathbb{Q}_p$-algebra to a $K$-algebra, and by $L=L_{n,p}\otimes\mathcal{O}_K$ the extension of scalars of our $\mathbb{Z}_p$-algebra to an $\mathcal{O}_K$-algebra, and denote, as above, $d=\binom{n}{2}$, the rank of ${L}$ and $L$. 
-Also denote $Z=Z_{n,p}\otimes\mathcal{O}_K$ where $Z_{n,p}$ is the center of our algebra over $\mathbb{Q}_p$ and $\mathbb{Z}_p$, which immediately identifies as the center of the extended ${L}$ and $L$, then the rigidity of $L$ shown above implies the following (see \cite[\S{3.7}]{BermanGlazerSchein}):\\
-Let $\psi:\text{Aut}_{\mathbb{Q}_p}(L)\rightarrow\text{Aut}_{\mathbb{Q}_p}(\sfrac{L}{Z})$ be the canonical map from $G_n(K)$ to the automorphisms on $\sfrac{L}{Z}$, and denote $J=\ker\psi$, then $\text{Aut}_{\mathbb{Q}_p}(L)=(J\cdot\text{Aut}_{\mathcal{O}_K}(L))\rtimes\text{Aut}_{\mathbb{Q}_p}(L_{n,p})$. This decomposition shows that instead of constructing a $\mathbb{Z}_p$-linear automorphism over $L$ where $\dim{L}_{/\mathbb{Z}_p}=\dim{L}_{n,p}\otimes_{\mathbb{Z}_p}\mathcal{O}_K=\dim{{L}_{n,p}}_{/\mathbb{Z}_p}\times\dim(\mathcal{O}_K)_{/\mathbb{Z}_p}=d\times{f}$, we construct first an $\mathcal{O}_K$-linear automorphism over $L$ where $\dim{L}_{/\mathcal{O}_K}=d$, and we take its product with $J$, as both $\text{Aut}_{\mathcal{O}_K}(L)$ and $J$ contain $d\times{d}$ matrices operating on the same basis elements.
-But $\ker\psi$ consists of all the automorphisms $\varphi$ that fix every basis element not in the center of $L$, that is, $\varphi(\e_{ij})\in\e_{ij}+Z$, for every $\e_{ij}\in{B}\setminus\{\e_{1n}\}$, which implies that
-the matrix $\varphi=(m_{ij})$ has $m_{kk}=1$ for all $1\leq{k}\leq{d-1}$, and $m_{ld}$ is any scalar in $K$ for all $1\leq{l}\leq{d}$, and all the other elements are zero:
-\[
-\varphi=(m_{ij})=\begin{bmatrix*}[l]
-1&\cdots&\cdots&\cdots&\cdots&\cdots&m_{1d}\\
-&1&\cdots&\cdots&\cdots&\cdots&m_{2d}\\
-&&\ddots&&&&\vdots\\
-&&&1&\cdots&\cdots&m_{n-1,d}\\
-&&&&\ddots&\cdots&\vdots\\
-&&&&&1&m_{d-1,d}\\
-&&&&&&m_{dd}\\
-\end{bmatrix*}.\]
-We shall display a more accurate structure for the matrices in $J$ once we establish the general form of the matrices representing the $L$-automorphisms.
-This construction enables us to compute our zeta functions over any number field $K$ and its ring of integers $\mathcal{O}_K$ in a similar way to the computation over $\mathbb{Q}_p$ and $\mathbb{Z}_p$.
-We shall give this a more concrete form when we explain the computation for $\zeta_{L_{5,p}}^{\wedge}(s)$.
-
-
-$z\mapsto{z}\otimes{1}$
 \subsection{The computation of $\zeta_{L_{4,p}}^{\wedge}(s)$}
 As stated in \ref{zeta-functions}, the computation for $\zeta_{L_{4,p}}^{\wedge}(s)$ was originally done for $\mathbb{Z}_p$, and we will repeat it now for any $f$-dimensional base extension $\mathcal{O}_K$, that is
 $\zeta_{L_{4,p}}^{\wedge}(s)=\displaystyle\int_{G_4^+(K)}|\det{\varphi}|_p^sd\mu_{G_4(\mathcal{O}_K)\varphi}$.
