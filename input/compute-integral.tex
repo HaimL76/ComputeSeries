@@ -43,6 +43,7 @@
 \newcommand{\e}{\mathfrak{e}}
 \newcommand{\p}{r}
 \newcommand{\qp}{q_\mathfrak{p}}
+\newcommand{\LL}{\mathcal{L}}
 
 \title{ComputeIntegral}
 \author{haiml76 }
@@ -971,7 +972,7 @@ For $d_i$, we observe that since $b_{ki}=b_{i+1,l}=0$ for every $1\leq{k}<i$ and
 \end{flalign*}
 But all this implies that if $B=\{b_{kl} : 1\leq{k}<l\leq{n},\,l\neq{i},\,k\neq{i+1}\}$, then any $z\in{C}_L(B)$ must have $d_{lh}=0$ for all $1\leq{l}<h\leq{n}$, unless $(l,h)=(i,i+1)$, but then $z=d_i\e_{i,i+1}=ca_i\e_{i,i+1}=cx$ for some $c=\frac{d_i}{a_i}\in{K}$, and all the computation above is up to the center $Z(L)$, hence $z\in{K}x+Z(L
 )$. But this is true for all $1\leq{i}\leq{n-1}$, which shows that if $E=\{\e_{i,i+1},\e_{i+1,i+2},\dots,\e_{n-1,n}\}$ is the generating set of $L$, then $E\subseteq\mathcal{Y}$, but then we conclude from both criteria $\mathcal{X}$ and $\mathcal{Y}$ that ${L}$ is rigid.
-\subsection{The computation of $\zeta_{L_{4,p}}^{\wedge}(s)$}
+\subsection{The computation of $\zeta_{\LL_{4,p}}^{\wedge}(s)$}
 As stated in \ref{zeta-functions}, the computation for $\zeta_{L_{4,p}}^{\wedge}(s)$ was originally done for $\mathbb{Z}_p$, and we will repeat it now for any $f$-dimensional base extension $\mathcal{O}_K$, that is
 $\zeta_{L_{4,p}}^{\wedge}(s)=\displaystyle\int_{G_4^+(K)}|\det{\varphi}|_p^sd\mu_{G_4(\mathcal{O}_K)\varphi}$.
 Since the automorphism matrix of $L_{4,p}$ is of the form:
@@ -1027,13 +1028,13 @@ For the third case we have:
 \end{align*}
 We sum up everything to obtain:
 \begin{align*}
-=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\left(\frac{2\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}+1\right)=\\
-=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\left(\frac{2\qp^{3f+2-3s}+1-\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}\right)=\\
-=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\frac{1+\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}
-.
+\zeta_{\LL_{5,\qp}}^{\wedge}(s)=\\
+&=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\left(\frac{2\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}+1\right)=\\
+&=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\left(\frac{2\qp^{3f+2-3s}+1-\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}\right)=\\
+&=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\frac{1+\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}.
 \end{align*}
 Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L_{4,\mathfrak{p}}(\mathcal{O}_K)}^{\wedge}(s)$, the full computation of $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)$ depends on the structure of the ring of integers $\mathcal{O}_K$, and we observe that for $f=1$, that is $\mathcal{O}_K=\mathbb{Z}_p$, we have only one factor computed with $p$ instead of $\qp$, thus we obtain precisely the same function computed by Berman, as shown in \ref{zeta-functions}.
-\section{The computation of $\zeta_{L_{5,p}}^{\wedge}(s)$}
+\section{The computation of $\zeta_{\LL_{5,p}}^{\wedge}(s)$}
 \subsection{Preliminaries}
 Before the integration itself, we hereby present a lemma:
 \begin{lemma}
