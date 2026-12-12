@@ -812,7 +812,7 @@ where each $\mu_{\mathcal{N}_{i}}$ is Haar measure on $\mathcal{N}_{i}(\mathbb{Q
 
 \subsection{The Computation Algorithm}
 This decomposition gives us the following recipe for computing our integral:\\
-Denote by $v_i=v_p(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
+Denote by $v_i=v_{\qp}(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
 \begin{enumerate}
     \item Set $\psi=|h|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^s=\prod_{i=1}^{n-1}p^{i(n-i)sv_i}$, the integrand function.
     \item Starting from $j=d$, fix the elements of $\mathcal{N}_k$ for all $k<j$ as constants, and compute the $p$-adic valuations of the elements of $\mathcal{N}_j$ as constrained by the valuations of the fixed constants.\\
@@ -992,12 +992,12 @@ Since the automorphism matrix of $L_{4,p}$ is of the form:
  & & & & & \lambda_1\lambda_1\lambda_1\\ 
 \end{bmatrix},\]
 then by rigidity, we compute the measure $\mu(b_i)$ for every $i\in\{1,2,3\}$ as the measure $\mu(\overline{b_i})$, where $\overline{b_i}\in\mathbb{Z}_p^f$.
-We denote $v_1:=v_p(\lambda_1)$, $v_2:=v_p(\lambda_2)$ and $v_3:=v_p(\lambda_3)$.
+We denote $v_1:=v_{\qp}(\lambda_1)$, $v_2:=v_{\qp}(\lambda_2)$ and $v_3:=v_{\qp}(\lambda_3)$.
 Since $\det{M}$ is the product of the elements on the main diagonal, then we have that $|\det{M}|_p^s=|\lambda_1^3\lambda_2^4\lambda_3^3|_p^s=p^{-(3v_1+4v_2+3v_3)s}$.
-Since each component of $\overline{b_i}$ is greater or equal to $-v_p(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain:
+Since each component of $\overline{b_i}$ is greater or equal to $-v_{\qp}(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain:
 \[\int_{\underline\lambda,\underline{a}}p^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)}d\mu(\underline{a})d\mu(\underline{\lambda}).\]
 Considering all the constraints of the $a$ variables, we multiply by 
-\[p^{-v_p(a_{11})-v_p(a_{12})-v_p(a_{21})-v_p(a_{22})-v_p(a_{31})}=p^{2(v_1+v_2)+2(v_2+v_3)+v_2+\min\{v_1,v_3\}}\]
+\[p^{-v_{\qp}(a_{11})-v_{\qp}(a_{12})-v_{\qp}(a_{21})-v_{\qp}(a_{22})-v_{\qp}(a_{31})}=p^{2(v_1+v_2)+2(v_2+v_3)+v_2+\min\{v_1,v_3\}}\]
 to obtain:
 \begin{align*}
 \int_{\underline\lambda}p^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)=\\
@@ -1045,7 +1045,7 @@ Let $n,m\in\mathbb{N}$ and $x,y\in\mathbb{Z}_p$, then
 \end{cases}
 \]
 \end{lemma}
-Let $z$ be an element in the intersection, that is, $z\in{x}+p^n\mathbb{Z}_p$ and $z\in{y}+p^m\mathbb{Z}_p$, in other words, $z=x+a=y+b$, where $a\in{p}^n\mathbb{Z}_p$ and $b\in{p}^m\mathbb{Z}_p$, which implies that $v_p(x-y)=v_p(a-b)\geq\min\{v_p(a),v_p(b)\}\geq\min\{n,m\}$.
+Let $z$ be an element in the intersection, that is, $z\in{x}+p^n\mathbb{Z}_p$ and $z\in{y}+p^m\mathbb{Z}_p$, in other words, $z=x+a=y+b$, where $a\in{p}^n\mathbb{Z}_p$ and $b\in{p}^m\mathbb{Z}_p$, which implies that $v_{\qp}(x-y)=v_{\qp}(a-b)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{n,m\}$.
 
 
 
@@ -1054,30 +1054,29 @@ then $(x-y)\in{p}^n\mathbb{Z}_p\cap{p}^m\mathbb{Z}_p$.
 
 We have the following cases:
 \begin{enumerate}
-    \item $\alpha\geq\beta$ and $\alpha\geq-v_p(a)$.
+    \item $\alpha\geq\beta$ and $\alpha\geq-v_{\qp}(a)$.
 
-Let $x\in{\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}}$ be some element in the intersection, but if $x\in{a+p^{-\beta}\mathbb{Z}_p}$ then $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v_p(b)\geq{-\beta}}$, but then $v_p(x)\geq\min\{v_p(a),v_p(b)\}\geq\min\{v_p(a),-\beta\}$.
+Let $x\in{\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}}$ be some element in the intersection, but if $x\in{a+p^{-\beta}\mathbb{Z}_p}$ then $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v_{\qp}(b)\geq{-\beta}}$, but then $v_{\qp}(x)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$.
 
-But $\alpha\geq-v_p(a)\iff{v_p(a)\geq-\alpha}\Rightarrow\min\{v_p(a),-\beta\}\geq\min\{-\alpha,-\beta\}$,
+But $\alpha\geq-v_{\qp}(a)\iff{v_{\qp}(a)\geq-\alpha}\Rightarrow\min\{v_{\qp}(a),-\beta\}\geq\min\{-\alpha,-\beta\}$,
 
-and $\alpha\geq\beta\iff-\beta\geq-\alpha\Rightarrow{v_p(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\Rightarrow{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
+and $\alpha\geq\beta\iff-\beta\geq-\alpha\Rightarrow{v_{\qp}(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\Rightarrow{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
 
 But all this shows that $\left(a+p^{-\beta}\mathbb{Z}_p\right)\subseteq{p^{-\alpha}\mathbb{Z}_p}$, which means that \\
 $\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\left(a+p^{-\beta}\mathbb{Z}_p\right)$.
 
 Hence $\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\right)=\mu(p^{-\beta}\mathbb{Z}_p)=p^{\beta}=p^{v_2+v_3+v_4}$.\\
-\item $\alpha\geq\beta$ and $\alpha<-v_p(a)$.
-Let $x=a+b$ be an element in the intersection as before, hence $v_p(x)=v_p(a+b)\geq\min\{v_p(a),v_p(b)\}\geq\min\{v_p(a),-\beta\}$ and $v_p(x)\geq-\alpha$.
+\item $\alpha\geq\beta$ and $\alpha<-v_{\qp}(a)$.
+Let $x=a+b$ be an element in the intersection as before, hence $v_{\qp}(x)=v_{\qp}(a+b)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$ and $v_{\qp}(x)\geq-\alpha$.
 
-But $\alpha<-v_p(a)\iff{v_p(a)<-\alpha}$ and $\alpha\geq\beta\iff-\beta\geq-\alpha$, hence $v_p(x)\geq\min\{v_p(a),-\beta\}\geq\min\{v_p(a),-\alpha\}=v_p(a)$. But $v_p(a)<-\alpha$ is a strong inequality, thus by a known fact for non-Archimedean valuations $v_p(x)=\min\{v_p(a),-\alpha\}=v_p(a)$.\\
+But $\alpha<-v_{\qp}(a)\iff{v_{\qp}(a)<-\alpha}$ and $\alpha\geq\beta\iff-\beta\geq-\alpha$, hence $v_{\qp}(x)\geq\min\{v_{\qp}(a),-\beta\}\geq\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$. But $v_{\qp}(a)<-\alpha$ is a strong inequality, thus by a known fact for non-Archimedean valuations $v_{\qp}(x)=\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$.\\
 But all this shows that $x$ cannot be both in $p^{-\alpha}\mathbb{Z}_p$ and in $\left(a+p^{-\beta}\mathbb{Z}_p\right)$, hence $p^{-\alpha}\mathbb{Z}_p\cap\left(a+p^{-\beta}\mathbb{Z}_p\right)=\phi$.
 \end{enumerate}
 
-We want to integrate the function $\psi:=|\det{M}|_p^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_p^{s}$ over the monoid $G^+(K)$.
-We denote by $v_1:=v_p(\lambda_1),v_2:=v_p(\lambda_2),v_3:=v_p(\lambda_3),v_4:=v_p(\lambda_4)$ the $p$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
-We denote by $t:=p^{-s}$, where $s$ is the complex parameter of our zeta-function.
-And we denote by $\p:=p^f$ the variable that factors the measure of the $c$ variables, that is, the elements in the top-right block $M_{14}$ of $M$, along with the measures of the other variables.
-Notice that if we compute the zeta function of the algebra $L_{n,4}$ over $\mathbb{Z}_p$ itself, then $f=1$ and hence $\p=p$.
+We want to integrate the function $\psi:=|\det{M}|_{\qp}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s$ over the monoid $G^+(K)$.
+We denote by $v_1:=v_{\qp}(\lambda_1),v_2:=v_{\qp}(\lambda_2),v_3:=v_{\qp}(\lambda_3),v_4:=v_{\qp}(\lambda_4)$ the $\qp$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
+We denote by $t:=\qp^{-s}$, where $s$ is the complex parameter of our zeta-function.
+And we denote by $\p:=\qp^f$ the variable that factors the measure of the $c$ variables, that is, the elements in the top-right block $M_{14}$ of $M$, along with the measures of the other variables.
 
 Thus,\\ $\psi=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_p^s=(|\lambda_1|_p^4|\lambda_2|_p^6|\lambda_3|_p^6|\lambda_4|_p^4)^s=(p^{-v_1})^{4s}(p^{-v_2})^{6s}(p^{-v_3})^{6s}(p^{-v_4})^{4s}=(p^{-s})^{4v_1}(p^{-s})^{6v_2}(p^{-s})^{6v_3}(p^{-s})^{4v_4}=t^{4v_1}t^{6v_2}t^{6v_3}t^{4v_4}$.
 
@@ -1085,14 +1084,14 @@ Now we need to define our domain of integration, and calculate its Haar measure.
 \subsection{Computation of constraints on $c_1,c_2,c_3,c_4$}
 We compute the constraints on $c_1,c_2,c_3,c_4$ by considering the following product matrix elements:
 \begin{flalign*}
-m_{1,10}&=c_1\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_p(c_1\lambda_2\lambda_3\lambda_1\lambda_1)=v_p(c_1)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{2,10}&=c_2\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_p(c_2\lambda_2\lambda_3\lambda_1\lambda_1)=v_p(c_2)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{3,10}&=c_3\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_p(c_3\lambda_2\lambda_3\lambda_1\lambda_1)=v_p(c_3)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{4,10}&=c_4\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_p(c_4\lambda_2\lambda_3\lambda_1\lambda_1)=v_p(c_4)+v_1+v_2+v_3+v_4\geq{0}}&
+m_{1,10}&=c_1\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_1\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_1)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{2,10}&=c_2\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_2\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_2)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{3,10}&=c_3\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_3\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_3)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{4,10}&=c_4\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_4\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_4)+v_1+v_2+v_3+v_4\geq{0}}&
 \end{flalign*}
 Hence we obtain the following constraints:
 \begin{align*}
-v_p(c_1),v_p(c_2),v_p(c_3),v_p(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
+v_{\qp}(c_1),v_{\qp}(c_2),v_{\qp}(c_3),v_{\qp}(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
 \implies\mu(c_1),\mu(c_2),\mu(c_3),\mu(c_4)=\p^{v_1+v_2+v_3+v_4}.
 \end{align*}
 Hence we multiply our integral $4$ times by the same measure $\p^{v_1+v_2+v_3+v_4}$, to obtain:
@@ -1152,30 +1151,30 @@ $\beta=v_2+v_3+v_4$.
 
 We have the following cases:
 \begin{enumerate}
-    \item $\alpha\geq\beta$ and $\alpha\geq-v_p(a)$.
+    \item $\alpha\geq\beta$ and $\alpha\geq-v_{\qp}(a)$.
 
-Let $x\in{\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}}$ be some element in the intersection, but if $x\in{a+p^{-\beta}\mathbb{Z}_p}$ then $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v_p(b)\geq{-\beta}}$, but then $v_p(x)\geq\min\{v_p(a),v_p(b)\}\geq\min\{v_p(a),-\beta\}$.
+Let $x\in{\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}}$ be some element in the intersection, but if $x\in{a+p^{-\beta}\mathbb{Z}_p}$ then $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v_{\qp}(b)\geq{-\beta}}$, but then $v_{\qp}(x)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$.
 
-But $\alpha\geq-v_p(a)\iff{v_p(a)\geq-\alpha}\Rightarrow\min\{v_p(a),-\beta\}\geq\min\{-\alpha,-\beta\}$,
+But $\alpha\geq-v_{\qp}(a)\iff{v_{\qp}(a)\geq-\alpha}\Rightarrow\min\{v_{\qp}(a),-\beta\}\geq\min\{-\alpha,-\beta\}$,
 
-and $\alpha\geq\beta\iff-\beta\geq-\alpha\Rightarrow{v_p(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\Rightarrow{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
+and $\alpha\geq\beta\iff-\beta\geq-\alpha\Rightarrow{v_{\qp}(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\Rightarrow{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
 
 But all this shows that $\left(a+p^{-\beta}\mathbb{Z}_p\right)\subseteq{p^{-\alpha}\mathbb{Z}_p}$, which means that \\
 $\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\left(a+p^{-\beta}\mathbb{Z}_p\right)$.
 
 Hence $\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\right)=\mu(p^{-\beta}\mathbb{Z}_p)=p^{\beta}=p^{v_2+v_3+v_4}$.\\
-\item $\alpha\geq\beta$ and $\alpha<-v_p(a)$.
-Let $x=a+b$ be an element in the intersection as before, hence $v_p(x)=v_p(a+b)\geq\min\{v_p(a),v_p(b)\}\geq\min\{v_p(a),-\beta\}$ and $v_p(x)\geq-\alpha$.
+\item $\alpha\geq\beta$ and $\alpha<-v_{\qp}(a)$.
+Let $x=a+b$ be an element in the intersection as before, hence $v_{\qp}(x)=v_{\qp}(a+b)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$ and $v_{\qp}(x)\geq-\alpha$.
 
-But $\alpha<-v_p(a)\iff{v_p(a)<-\alpha}$ and $\alpha\geq\beta\iff-\beta\geq-\alpha$, hence $v_p(x)\geq\min\{v_p(a),-\beta\}\geq\min\{v_p(a),-\alpha\}=v_p(a)$. But $v_p(a)<-\alpha$ is a strong inequality, thus by a known fact for non-Archimedean valuations $v_p(x)=\min\{v_p(a),-\alpha\}=v_p(a)$.\\
+But $\alpha<-v_{\qp}(a)\iff{v_{\qp}(a)<-\alpha}$ and $\alpha\geq\beta\iff-\beta\geq-\alpha$, hence $v_{\qp}(x)\geq\min\{v_{\qp}(a),-\beta\}\geq\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$. But $v_{\qp}(a)<-\alpha$ is a strong inequality, thus by a known fact for non-Archimedean valuations $v_{\qp}(x)=\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$.\\
 But all this shows that $x$ cannot be both in $p^{-\alpha}\mathbb{Z}_p$ and in $\left(a+p^{-\beta}\mathbb{Z}_p\right)$, hence $p^{-\alpha}\mathbb{Z}_p\cap\left(a+p^{-\beta}\mathbb{Z}_p\right)=\phi$.
 \end{enumerate}
-The above is symmetrical to $\beta\geq\alpha\iff-\alpha\geq-\beta$, because if $\beta\geq-v_p(a)\iff{v_p(a)}\geq-\beta$, then $v_p(x)\geq\min\{v_p(a),-\beta\}=-\beta$, but $x\in{p}^{-\alpha}\mathbb{Z}_p\iff{v(x)}\geq-\alpha\geq-\beta\implies{p}^{}$.\\
+The above is symmetrical to $\beta\geq\alpha\iff-\alpha\geq-\beta$, because if $\beta\geq-v_{\qp}(a)\iff{v_{\qp}(a)}\geq-\beta$, then $v_{\qp}(x)\geq\min\{v_{\qp}(a),-\beta\}=-\beta$, but $x\in{p}^{-\alpha}\mathbb{Z}_p\iff{v(x)}\geq-\alpha\geq-\beta\implies{p}^{}$.\\
 Thus, we claim that:
 \[\mu(b_{11})=
 \begin{cases}
-p^{\min\{\alpha,\beta\}},&\text{if}\,\,\,\,v_p(a)\geq-\max\{\alpha,\beta\}. \\
-0,&\text{if}\,\,\,\,v_p(a)<-\max\{\alpha,\beta\}.
+p^{\min\{\alpha,\beta\}},&\text{if}\,\,\,\,v_{\qp}(a)\geq-\max\{\alpha,\beta\}. \\
+0,&\text{if}\,\,\,\,v_{\qp}(a)<-\max\{\alpha,\beta\}.
 \end{cases}
 \]
 But $\max\{\alpha,\beta\}=\max\{v_1+v_2+v_3,v_2+v_3+v_4\}=v_2+v_3+\max\{v_1,v_4\}$, hence we multiply our integral by $\mu(b_{11})$, to obtain:
@@ -1183,22 +1182,22 @@ But $\max\{\alpha,\beta\}=\max\{v_1+v_2+v_3,v_2+v_3+v_4\}=v_2+v_3+\max\{v_1,v_4\
 \int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2v_1+4v_2+4v_3+2v_4}p^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
 =\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{align*}
-with the constraint $v_p(a_{11}a_{22})=v_p(a_{11})+v_p(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
-We denote: $a_{11}=v_p(a_{11})$, $a_{22}=v_p(a_{22})$ and $\delta=\min\{v_1,v_4\}$.
+with the constraint $v_{\qp}(a_{11}a_{22})=v_{\qp}(a_{11})+v_{\qp}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
+We denote: $a_{11}=v_{\qp}(a_{11})$, $a_{22}=v_{\qp}(a_{22})$ and $\delta=\min\{v_1,v_4\}$.
 \subsection{Computation of constraints on the $a$ elements}
 We have the following constraints:
 \begin{flalign*}
-m_{1,5}&=a_{11}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_p(a_{11}\lambda_1\lambda_2)\geq{0}}\implies{a_{11}}\geq-(v_1+v_2)&\\
-m_{2,5}&=a_{21}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_p(a_{21}\lambda_1\lambda_2)\geq{0}}\implies{v_p(a_{21})}\geq-(v_1+v_2)&\\
-m_{2,6}&=a_{22}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_p(a_{22}\lambda_2\lambda_3)\geq{0}}\implies{a_{22}}\geq-(v_2+v_3)&\\
-m_{3,6}&=-a_{11}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_p(a_{11}\lambda_2\lambda_3)\geq{0}}\implies{a_{11}}\geq-(v_2+v_3)&\\
-m_{3,7}&=a_{33}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_p(a_{33}\lambda_3\lambda_4)\geq{0}}\implies{v_p(a_{33})}\geq-(v_3+v_4)&\\
-m_{4,7}&=-a_{22}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_p(a_{22}\lambda_3\lambda_4)\geq{0}}\implies{a_{22}}\geq-(v_3+v_4)&\\
-m_{7,9}&=-a_{11}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_p(-a_{11}\lambda_2\lambda_3\lambda_4)}\geq{0}\implies{v_p}(-a_{11})=a_{11}\geq-(v_2+v_3+v_4)&\\
-m_{5,8}&=a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_p(a_{22}\lambda_1\lambda_2\lambda_3)}\geq{0}\implies{v_p}(a_{22})\geq-(v_1+v_2+v_3)&\\
-m_{6,10}&=-a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_p(a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{v_p(a_{21})+v_p(a_{33})}\geq-(v_1+v_2+v_3+v_4)\\
-m_{2,8}&=a_{21}a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_p(a_{21}a_{22}\lambda_1\lambda_2\lambda_3)\geq{0}}\implies{a_{22}+v_p(a_{21})}\geq-(v_1+v_2+v_3)&\\
-m_{3,9}&=-a_{11}a_{33}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_p(a_{11}a_{33}\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{a_{11}+v_p(a_{33})}\geq-(v_2+v_3+v_4)&\\
+m_{1,5}&=a_{11}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\qp}(a_{11}\lambda_1\lambda_2)\geq{0}}\implies{a_{11}}\geq-(v_1+v_2)&\\
+m_{2,5}&=a_{21}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\qp}(a_{21}\lambda_1\lambda_2)\geq{0}}\implies{v_{\qp}(a_{21})}\geq-(v_1+v_2)&\\
+m_{2,6}&=a_{22}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{22}\lambda_2\lambda_3)\geq{0}}\implies{a_{22}}\geq-(v_2+v_3)&\\
+m_{3,6}&=-a_{11}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{11}\lambda_2\lambda_3)\geq{0}}\implies{a_{11}}\geq-(v_2+v_3)&\\
+m_{3,7}&=a_{33}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{33}\lambda_3\lambda_4)\geq{0}}\implies{v_{\qp}(a_{33})}\geq-(v_3+v_4)&\\
+m_{4,7}&=-a_{22}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{22}\lambda_3\lambda_4)\geq{0}}\implies{a_{22}}\geq-(v_3+v_4)&\\
+m_{7,9}&=-a_{11}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(-a_{11}\lambda_2\lambda_3\lambda_4)}\geq{0}\implies{v_{\qp}}(-a_{11})=a_{11}\geq-(v_2+v_3+v_4)&\\
+m_{5,8}&=a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{22}\lambda_1\lambda_2\lambda_3)}\geq{0}\implies{v_{\qp}}(a_{22})\geq-(v_1+v_2+v_3)&\\
+m_{6,10}&=-a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{v_{\qp}(a_{21})+v_{\qp}(a_{33})}\geq-(v_1+v_2+v_3+v_4)\\
+m_{2,8}&=a_{21}a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{21}a_{22}\lambda_1\lambda_2\lambda_3)\geq{0}}\implies{a_{22}+v_{\qp}(a_{21})}\geq-(v_1+v_2+v_3)&\\
+m_{3,9}&=-a_{11}a_{33}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{11}a_{33}\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{a_{11}+v_{\qp}(a_{33})}\geq-(v_2+v_3+v_4)&\\
 \end{flalign*}
 We notice that the constraint $m_{6,10}$ is already implied by the constraints $m_{2,5}$ and $m_{3,7}$.
 \subsubsection{Computation of constraints on $a_{21}$ and $a_{33}$}
@@ -1206,14 +1205,14 @@ We notice that the constraint $m_{6,10}$ is already implied by the constraints $
 \paragraph{Integration by $a_{33}$}
 We integrate by $a_{33}$ considering $a_{11}$ as a constant. We have the following constraints:
 \begin{enumerate}
-    \item $v_p(a_{33})\geq-v_3-v_4$.
-\item $v_p(a_{33})\geq-a_{11}-v_2-v_3-v_4$.
+    \item $v_{\qp}(a_{33})\geq-v_3-v_4$.
+\item $v_{\qp}(a_{33})\geq-a_{11}-v_2-v_3-v_4$.
 \end{enumerate}
 But $-a_{11}-v_2-v_3-v_4\geq{-v_3-v_4}\iff{-a_{11}-v_2}\geq{0}\iff{a_{11}\leq-v_2\leq{0}}$.
 
 And $-a_{11}-v_2-v_3-v_4<{-v_3-v_4}\iff{-a_{11}-v_2}<{0}\iff{a_{11}>-v_2}$.
 
-Hence, $v_p(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply out integral by $\mu(a_{33})$, to obtain:
+Hence, $v_{\qp}(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply out integral by $\mu(a_{33})$, to obtain:
 \begin{align*}
 \underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}p^{2v_1+5v_2+5v_3+2v_4+\delta}p^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}=\\
 =\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}p^{2v_1+5v_2+6v_3+3v_4+\delta}p^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}.
@@ -1222,14 +1221,14 @@ We denote: $\gamma=\min\{0,v_2+a_{11}\}$.
 \paragraph{Integration by $a_{21}$}
 We integrate by $a_{21}$ considering $a_{22}$ as a constant. We have the following constraints:
 \begin{enumerate}
-\item $v_p(a_{21})\geq-v_1-v_2$.
-    \item $v_p(a_{21})\geq-a_{22}-v_1-v_2-v_3$.
+\item $v_{\qp}(a_{21})\geq-v_1-v_2$.
+    \item $v_{\qp}(a_{21})\geq-a_{22}-v_1-v_2-v_3$.
     \end{enumerate}
 But $-a_{22}-v_1-v_2-v_3\geq{-v_1-v_2}\iff{-a_{22}-v_3}\geq{0}\iff{a_{22}\leq-v_3\leq{0}}$.
 
 And $-a_{22}-v_1-v_2-v_3<{-v_1-v_2}\iff{-a_{22}-v_3}<{0}\iff{a_{22}>-v_3}$.
 
-And hence, $v_p(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu(a_{21})$, to obtain:
+And hence, $v_{\qp}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu(a_{21})$, to obtain:
 \begin{align*}
 \underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}p^{2v_1+5v_2+6v_3+3v_4+\delta}p^{v_1+v_2+\min\{0,v_3+a_{22}\}}p^{\gamma}d\mu(\underline\lambda)}{d\mu(a_{11})\mu(a_{22})}=\\
 =\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}p^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}p^{\gamma}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})}.
@@ -1238,9 +1237,9 @@ We denote: $\beta=\min\{0,v_3+a_{22}\}$.
 \subsubsection{Computation of constraints on $a_{11}$ and $a_{22}$}
 As seen above, we have the constraint 
 $m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p$, which implies after previous computation that \\
-$v_p(a_{11}a_{22}-b_{11})\geq-(v_2+v_3+\min\{v_1,v_4\})$ if \\
-$v_p({a_{11})+v_p(a_{22}})\geq-(v_2+v_3+\max\{v_1,v_4\})\implies$ \\
-$\implies{v_p}(a_{22})\geq-(a_{11}+v_2+v_3+\max\{v_1,v_4\})$.
+$v_{\qp}(a_{11}a_{22}-b_{11})\geq-(v_2+v_3+\min\{v_1,v_4\})$ if \\
+$v_{\qp}({a_{11})+v_{\qp}(a_{22}})\geq-(v_2+v_3+\max\{v_1,v_4\})\implies$ \\
+$\implies{v_{\qp}}(a_{22})\geq-(a_{11}+v_2+v_3+\max\{v_1,v_4\})$.
 
 Hence, to compute the integral we consider $a_{11}$ as constant, and we integrate by $a_{22}$.
 \paragraph{Integration by $a_{22}$}
@@ -1249,7 +1248,7 @@ $v(a_{22})\geq\max\{-(v_2+v_3),-(v_3+v_4)\}\geq-(v_3+\min\{v_2,v_4\})$, and it i
 
 hence, we have the following constraints:
 \begin{enumerate}
-    \item $a_{22}\geq-(v_p(a_{11}+v_2+v_3+\max\{v_1,v_4\})$
+    \item $a_{22}\geq-(v_{\qp}(a_{11}+v_2+v_3+\max\{v_1,v_4\})$
     \item $a_{22}\geq-(v_3+\min\{v_2,v_4\})$
 \end{enumerate}
 Hence, $a_{22}\geq-(v_3+\min\{\min\{v_2,v_4\},a_{11}+v_2+\max\{v_1,v_4\}\})=$ \\
