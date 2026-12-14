@@ -847,8 +847,8 @@ Define the canonical map $\varepsilon:G\longrightarrow{G'}$ where $G':=\Aut(Z)$.
 \]
 where $K_\mathfrak{p}:=\sfrac{\mathcal{O}_K}{\mathfrak{p}}$ is the residue field for $\mathfrak{p}$.
 We now show how this proposition applies to our algebra $\LL_{n,p}$.
-The factor $|\det{h}|_\mathfrak{p}^s$ is the function under the integral as seen in \ref{lem:automorphism-determinant} for $L_{n,p}$, only we take $|\lambda_i|_\mathfrak{p}$ instead of $|\lambda_i|_p$.
-Since $Z(\LL_{n,p})=\langle\e_{1n}\rangle$, then the $\varepsilon$ maps: 
+The factor $|\det{h}|_\mathfrak{p}^s$ is the expression known to us as the function under the integral in the computation for $L_{n,p}$ as seen in \ref{lem:automorphism-determinant}, only we take $|\lambda_i|_\mathfrak{p}$ instead of $|\lambda_i|_p$ for every $1\leq{i}\leq{n-1}$.
+For the factor $|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}$, we observe that $n'=\dim_\mathbb{Z}\sfrac{L}{\gamma_2}=|\langle\e_1+\gamma_2,\dots,\e_{n-1}+\gamma_2\rangle|=n-1$, and since $Z(\LL_{n,p})=\langle\e_{1n}\rangle$, then $\varepsilon$ maps: 
 \[\begin{bmatrix}
     \lambda_1&&&\\
     &\lambda_2&&\\
@@ -860,8 +860,11 @@ Since $Z(\LL_{n,p})=\langle\e_{1n}\rangle$, then the $\varepsilon$ maps:
     &1&&\\
     &&\ddots&\\
     &&&\prod_{i=1}^{n-1}\lambda_i
-\end{bmatrix}
+\end{bmatrix},
 \]
+and hence:
+\[|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}=|1\cdots1\cdot\prod_{i=1}^{n-1}|_\mathfrak{p}^{-f(n-1)}=\left(\prod_{i=1}^{n-1}|\lambda_i|_\mathfrak{p}\right)^{-f(n-1)}.\]
+
 
 
 
