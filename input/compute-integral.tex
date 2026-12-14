@@ -1038,6 +1038,18 @@ Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L
 \subsection{Preliminaries}
 Before the integration itself, we hereby present a lemma:
 \begin{lemma}
+Let $\alpha,\beta\in\mathbb{Z}_p$, and let $a,b\in\mathbb{Q}_p$, then denoting
+$B_\alpha(a):=\{x\in\mathbb{Q}_p:v_p(x-a)\geq\alpha\}$ and $B_\beta(b):=\{x\in\mathbb{Q}_p:v_p(x-b)\geq\beta\}$, we have that: $B_\alpha(a)\cap{B}_\beta(b)=\begin{cases}
+B_\alpha(a),&\alpha\geq\beta\\
+B_\beta(b),&\beta>\alpha\\
+\end{cases}$
+\end{lemma}
+\begin{proof}
+Let $B:=B_\alpha(a)\cap{B}_\beta(b)$ be the intersection, there exists $z\in{B}$, that is $v_p(z-a)\geq\alpha$ and $v_p(z-b)\geq\beta$.
+If $\beta<\alpha$, then for every $x\in{B}_\alpha(a)$ we have $v_p(x-z)=v_p(x-a+a-z)\geq\min\{v_p(x-a),v_p(z-a)\}\geq\alpha$.
+But $v_p(x-b)=v_p(x-z+z-b)\geq\min\{v_p(x-z),v_p(z-b)\}\geq\min\{\alpha,\beta\}$, but $\beta<\alpha$, hence $v_p(x-b)=\min\{\alpha,\beta\}=\beta$, which implies that $x\in{B}_\beta(b)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\alpha(a)$. If $\alpha<\beta$, then for every $x\in{B}_\beta(b)$ we have $v_p(x-z)\geq\min\{v_p(x-b),v_p(z-b)\}\geq\beta$. But then $v_p(x-a)\geq\{v_p(x-z),v_p(z-a)\}\geq\min\{\alpha,\beta\}$, but $\alpha<\beta$ hence $v_p(x-a)=\alpha$, which implies that $x\in{B}_\alpha(a)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\alpha(a)$
+\end{proof}
+\begin{lemma}
 Let $n,m\in\mathbb{N}$ and $x,y\in\mathbb{Z}_p$, then
 \[
 \left(x+p^n\mathbb{Z}_p\right)\cap\left(y+p^m\mathbb{Z}_p\right)=\begin{cases}
