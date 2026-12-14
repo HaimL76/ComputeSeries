@@ -44,6 +44,8 @@
 \newcommand{\p}{r}
 \newcommand{\qp}{q_\mathfrak{p}}
 \newcommand{\LL}{\mathcal{L}}
+\newcommand{\Aut}{\text{Aut}}
+\newcommand{\rank}{\text{rank}}
 
 \title{ComputeIntegral}
 \author{haiml76 }
@@ -829,8 +831,23 @@ Let $L_{n,p}(\mathcal{O}_K)$ be a Lie-algebra over an extension field $K$ of $\m
 Since every scalar $a\in\mathcal{O}_K$ is a vector $(a_1,\dots,a_r)\in\mathbb{Z}_p^r$, that is, the $\mathbb{Z}_p$-basis of $L_n(\mathcal{O}_K)$ consists of element of the form $\e_{ij}\otimes\lambda_h$, where $1\leq{i}<j\leq{n}$ and $1\leq{h}\leq{r}$, then every $\mathbb{Z}$-automorphism is operating on $rd$ basis elements, hence it is an $rd\times{r}d$ invertible matrix which complies with the ring multiplication, this matrix being also an $(n-1)\times(n-1)$ block matrix, where block $(i,j)$ is of size $f(n-i)\times{f}(n-j)$.
 This implies that transferring the method of zeta-function computation for an arbitrary $\mathbb{Z}_p$-Lie algebra $L$ through $p$-adic integration to the computation of the zeta-function for an extension algebra $L\otimes_\mathbb{Z}\mathcal{O}_K$ is not necessarily immediate.
 However, for our algebra $L_n$ transferring the computation of $\zeta_{L_{n,p}}^{\wedge}(s)$ to the computation of $\zeta_{L_{n,p}(\mathcal{O}_K)}^{\wedge}(s)$ can be done straight forward, by the following claim:
+
+
+We have the following proposition as presented in \cite[\S{3.14}]{BermanGlazerSchein} (in slightly different notations):
 \begin{proposition4}
-Let $L$ be a finite-dimensional nilpotent $\mathbb{Z}_p$-Lie algebra \textbf{which satisfies the rigidity criteria}, then 
+Let $L$ be a nilpotent $\mathbb{Z}$-Lie Lattice and let $Z:=Z(L)$ be its center, such that $Z(L)<\gamma_2{L}$ and $L$ is $Z$-rigid. Let $\LL:=L\otimes_\mathbb{Z}\mathcal{O}_K$ where $\mathcal{O}_K$ is the ring of integers of some number field $K$ of dimension $f$ over $\mathbb{Q}$.
+Let $L_p$ be a local component of $L$ for some prime $p$, and let $\LL_p$ be a local component of $\LL$. 
+Let $G$ be the group of $L$-automorphisms, with the decomposition $G=N\rtimes{H}$, and $G^+,N^+,H^+$.
+Let $\tilde{G}:=\Aut(\sfrac{L}{Z})$, and let $\tilde\pi:G\longrightarrow\tilde{G}$ be the canonical map from $G$ onto $\tilde{G}$, and let $\overline{N}:=\sfrac{N}{J}$ where $J:=\ker\tilde\pi$,
+and define the map $\tilde\theta_\mathfrak{p}:H\longrightarrow\mathbb{R}$ by $\tilde\theta_\mathfrak{p}(h):=\mu_{\overline{N}}(\overline{\mathcal{N}})$, where $\overline{\mathcal{N}}:=\{\nu\in\overline{N}:\nu{h}\in{M}_{\overline{n}}(\mathcal{O}_K)\}$, where $\overline{n}:=\rank(\overline{\mathcal{N}})$.
+Let $n':=\dim_\mathbb{Z}\sfrac{L}{\gamma_2}$, then:
+\[
+\zeta_{\LL_p}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\int_{H^+(K_\mathfrak{p})}\theta(h)|\det\varepsilon_\mathfrak{p}(h)|_p^{-fn'}|\det{h}|_\mathfrak{p}^sd\mu_{H(K_\mathfrak{p})}(h).
+\]
+
+
+
+\textbf{which satisfies the rigidity criteria}, then 
 \[
 \text{Aut}_{\mathbb{Z}_p}L\otimes_\mathbb{Z}\mathcal{O}_K=\left(J\cdot\text{Aut}_{\mathcal{O}_K}L\otimes_\mathbb{Z}\mathcal{O}_K\right)\rtimes\text{Aut}_{\mathbb{Z}_p}\mathcal{O}_K,
 \]
@@ -1047,10 +1064,10 @@ B_\beta(b),&\beta>\alpha\\
 \begin{proof}
 Let $B:=B_\alpha(a)\cap{B}_\beta(b)$ be the intersection, there exists $z\in{B}$, that is $v_p(z-a)\geq\alpha$ and $v_p(z-b)\geq\beta$.
 If $\beta<\alpha$, then for every $x\in{B}_\alpha(a)$ we have $v_p(x-z)=v_p(x-a+a-z)\geq\min\{v_p(x-a),v_p(z-a)\}\geq\alpha$.
-But $v_p(x-b)=v_p(x-z+z-b)\geq\min\{v_p(x-z),v_p(z-b)\}\geq\min\{\alpha,\beta\}$, but $\beta<\alpha$, hence $v_p(x-b)=\min\{\alpha,\beta\}=\beta$, which implies that $x\in{B}_\beta(b)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\alpha(a)$. If $\alpha<\beta$, then for every $x\in{B}_\beta(b)$ we have $v_p(x-z)\geq\min\{v_p(x-b),v_p(z-b)\}\geq\beta$. But then $v_p(x-a)\geq\{v_p(x-z),v_p(z-a)\}\geq\min\{\alpha,\beta\}$, but $\alpha<\beta$ hence $v_p(x-a)=\alpha$, which implies that $x\in{B}_\alpha(a)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\beta(b)$
+But $v_p(x-b)=v_p(x-z+z-b)\geq\min\{v_p(x-z),v_p(z-b)\}\geq\min\{\alpha,\beta\}$, but $\beta<\alpha$, hence $v_p(x-b)=\min\{\alpha,\beta\}=\beta$, which implies that $x\in{B}_\beta(b)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\alpha(a)$. If $\alpha<\beta$, then for every $x\in{B}_\beta(b)$ we have $v_p(x-z)\geq\min\{v_p(x-b),v_p(z-b)\}\geq\beta$. But then $v_p(x-a)\geq\{v_p(x-z),v_p(z-a)\}\geq\min\{\alpha,\beta\}$, but $\alpha<\beta$ hence $v_p(x-a)=\alpha$, which implies that $x\in{B}_\alpha(a)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\beta(b)$.
 \end{proof}
 \begin{lemma}
-Let $n,m\in\mathbb{N}$ and $x,y\in\mathbb{Z}_p$, then
+Let $n,m\in\mathbb{Z}$ and $x,y\in\mathbb{Z}_p$, then
 \[
 \left(x+p^n\mathbb{Z}_p\right)\cap\left(y+p^m\mathbb{Z}_p\right)=\begin{cases}
     
