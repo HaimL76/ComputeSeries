@@ -781,10 +781,11 @@ The subgroup $N_n(\mathbb{Z}_p)$ has the decomposition $N=\tilde{N}_{n-1}\rtimes
 \subsection{Full Decomposition of the Zeta-Function}
 We aim at computing $\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_{n}^{+}(\mathbb{Q}_p)}|\det{\varphi}|_p^sd\mu_{G_{n}(\mathbb{Z}_p)\varphi}$, which is the product of the function $|det\varphi|_p^s$ by the measure of domain of integration.\\
 \subsection{The function Under the integral}
-\begin{proposition}
-\label{prop:automorphism-determinant}
-Let $\varphi$ be an ${L}$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, then $|\det\varphi|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^{i(n-i)s}$.
-\end{proposition}
+\begin{lemma}
+\label{lem:automorphism-determinant}
+Let $\varphi$ be an ${L}$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, then:
+\[|\det\varphi|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^{i(n-i)s}.\]
+\end{lemma}
 \begin{proof}
 By the structure of the main diagonal of $\varphi$ given in $\ref{lem:automorphism-diagonal}$, the determinant  $\det\varphi$ is the product of all the occurrences of $\lambda_1,\lambda_2,\dots,\lambda_{n-1}$ on the diagonal, which is $\#\lambda_i(n)=i(n-i)$. We prove this formula by induction, for $n=4$ the diagonal of $\varphi$ is $\mathrm{diag}(\lambda_1,\lambda_2,\lambda_3,\lambda_1\lambda_2,\lambda_2\lambda_3,\lambda_1\lambda_2\lambda_3)$, and we count the elements:
 \begin{flalign*}
@@ -840,15 +841,12 @@ Let $L_p$ be a local component of $L$ for some prime $p$, and let $\LL_p$ be a l
 Let $G$ be the group of $L$-automorphisms, with the decomposition $G=N\rtimes{H}$, and $G^+,N^+,H^+$.
 Let $\tilde{G}:=\Aut(\sfrac{L}{Z})$, and let $\tilde\pi:G\longrightarrow\tilde{G}$ be the canonical map from $G$ onto $\tilde{G}$, and let $\overline{N}:=\sfrac{N}{J}$ where $J:=\ker\tilde\pi$,
 and define the map $\tilde\theta_\mathfrak{p}:H\longrightarrow\mathbb{R}$ by $\tilde\theta_\mathfrak{p}(h):=\mu_{\overline{N}}(\overline{\mathcal{N}})$, where $\overline{\mathcal{N}}:=\{\nu\in\overline{N}:\nu{h}\in{M}_{\overline{n}}(\mathcal{O}_K)\}$, where $\overline{n}:=\rank(\overline{\mathcal{N}})$.
-Define the canonical map $\varepsilon:G\longrightarrow{G'}$ where $G':=\Aut(Z)$
-
-
-$\varepsilon_\mathfrak{p}(h)\in\Aut(Z)$
-Let $n':=\dim_\mathbb{Z}\sfrac{L}{\gamma_2}$, then:
+Define the canonical map $\varepsilon:G\longrightarrow{G'}$ where $G':=\Aut(Z)$. Let $n':=\dim_\mathbb{Z}\sfrac{L}{\gamma_2}$, then:
 \[
-\zeta_{\LL_p}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\int_{H^+(K_\mathfrak{p})}\tilde\theta(h)|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}|\det{h}|_\mathfrak{p}^sd\mu_{H(K_\mathfrak{p})}(h).
+\zeta_{\LL_p}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\int_{H^+(K_\mathfrak{p})}\tilde\theta(h)|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}|\det{h}|_\mathfrak{p}^sd\mu_{H(K_\mathfrak{p})}(h),
 \]
-
+where $K_\mathfrak{p}:=\sfrac{\mathcal{O}_K}{\mathfrak{p}}$ is the residue field for $\mathfrak{p}$.
+The factor $|\det{h}|\mathfrak{p}^s$ is already known to us as the function under the integral for the computation of $\zeta_{L_{n,p}}^{\wedge}(s)$, see \ref{lem:automorphism-determinant}, the change here is that we take $|\lambda_i|_\mathfrak{p}$ instead of $|\lambda_i|_p$.
 
 
 
