@@ -846,19 +846,26 @@ Define the canonical map $\varepsilon:G\longrightarrow{G'}$ where $G':=\Aut(Z)$.
 \zeta_{\LL_p}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\int_{H^+(K_\mathfrak{p})}\tilde\theta(h)|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}|\det{h}|_\mathfrak{p}^sd\mu_{H(K_\mathfrak{p})}(h),
 \]
 where $K_\mathfrak{p}:=\sfrac{\mathcal{O}_K}{\mathfrak{p}}$ is the residue field for $\mathfrak{p}$.
-The factor $|\det{h}|\mathfrak{p}^s$ is already known to us as the function under the integral for the computation of $\zeta_{L_{n,p}}^{\wedge}(s)$, see \ref{lem:automorphism-determinant}, the change here is that we take $|\lambda_i|_\mathfrak{p}$ instead of $|\lambda_i|_p$.
-
-
-
-\textbf{which satisfies the rigidity criteria}, then 
-\[
-\text{Aut}_{\mathbb{Z}_p}L\otimes_\mathbb{Z}\mathcal{O}_K=\left(J\cdot\text{Aut}_{\mathcal{O}_K}L\otimes_\mathbb{Z}\mathcal{O}_K\right)\rtimes\text{Aut}_{\mathbb{Z}_p}\mathcal{O}_K,
+We now show how this proposition applies to our algebra $\LL_{n,p}$.
+The factor $|\det{h}|_\mathfrak{p}^s$ is the function under the integral as seen in \ref{lem:automorphism-determinant} for $L_{n,p}$, only we take $|\lambda_i|_\mathfrak{p}$ instead of $|\lambda_i|_p$.
+Since $Z(\LL_{n,p})=\langle\e_{1n}\rangle$, then the $\varepsilon$ maps: 
+\[\begin{bmatrix}
+    \lambda_1&&&\\
+    &\lambda_2&&\\
+    &&\ddots&\\
+    &&&\prod_{i=1}^{n-1}\lambda_i
+\end{bmatrix}\overset{\varepsilon}{\longmapsto}
+\begin{bmatrix}
+    1&&&\\
+    &1&&\\
+    &&\ddots&\\
+    &&&\prod_{i=1}^{n-1}\lambda_i
+\end{bmatrix}
 \]
-where $J=\ker\pi$ is the kernel of the map \[
-\pi:\text{Aut}_{\mathbb{Z}_p}(L\otimes_\mathbb{Z}\mathcal{O}_K)\longrightarrow\text{Aut}_{\mathbb{Z}_p}\left(\sfrac{\left(L\otimes_\mathbb{Z}\mathcal{O}_K\right)}{\left(Z\otimes_\mathbb{Z}\mathcal{O}_K\right)}\right),\]
-where $Z<L$ is the center of $L$.
-\end{proposition4}
-Every matrix $\psi\in{J}$ is essentially an $rd\times{rd}$ matrix with $1$ on the main diagonal, $f(n-1)$ arbitrary elements of $\mathbb{Z}_p$ in the upper-right block $(1,n-1)$, and $0$ elsewhere:
+
+
+
+
 \[
 \begin{bmatrix}
 1&&&&&&*&\cdots&*\\
