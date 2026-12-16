@@ -1062,12 +1062,12 @@ Now suppose that $v_p(x)<\max\{\alpha,\beta\}$, then $y\in{x}+p^\alpha\mathbb{Z}
 \end{proof}
 \begin{corollary}
 \label{cor:intersection-measure}
-Let $\alpha,\beta\in\mathbb{Z}$ and $a\in\mathbb{Q}_p$, then:
+Let $\alpha,\beta\in\mathbb{Z}$ and $x\in\mathbb{Q}_p$, then:
 \[
-\mu_p\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\begin{cases}
-p^\beta,&\alpha\geq\beta,\,\,\,\,\alpha\geq-v_p(a)\\
-p^\alpha,&\beta\geq\alpha,\,\,\,\,\beta\geq-v_p(a)\\
-0,&-v_p(a)>\max\{\alpha,\beta\}
+\mu_p\left(\left(x+p^\alpha\mathbb{Z}_p\right)\cap{p^\beta\mathbb{Z}_p}\right)=\begin{cases}
+p^{-\alpha},&v_p(x)\geq\alpha\geq\beta\\
+p^{-\beta},&v_p(x)\geq\beta\geq\alpha\\
+0,&v_p(x)<\max\{\alpha,\beta\}
 \end{cases}
 \]
 \end{corollary}
