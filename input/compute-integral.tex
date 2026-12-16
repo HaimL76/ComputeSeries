@@ -1051,21 +1051,14 @@ Let $\alpha,\beta\in\mathbb{Z}$ and $x\in\mathbb{Q}_p$, then:
 \left(x+p^\alpha\mathbb{Z}_p\right)\cap{p^\beta\mathbb{Z}_p}=\begin{cases}
 x+p^\alpha\mathbb{Z}_p,&v_p(x)\geq\alpha\geq\beta\\
 p^\beta\mathbb{Z}_p,&v_p(x)\geq\beta\geq\alpha\\
-\phi,&-v_p(a)>\max\{\alpha,\beta\}
+\phi,&v_p(x)<\max\{\alpha,\beta\}
 \end{cases}
 \]
 \end{lemma}
 \begin{proof}
-Suppose that $v_p(x)\geq\alpha\geq\beta$, then let $z\in{x}+p^\alpha\mathbb{Z}_p$, that is, $z=x+y$, where $y\in{p^\alpha\mathbb{Z}_p}\iff{v}_p(y)\geq\alpha$, but then $v_p(z)\geq\min\{v_p(x),v_p(y)\}\geq\min\{v_p(x),\alpha\}=\alpha\geq\beta$, hence $v_p(z)\geq\beta\iff{z}\in{p}^\beta\mathbb{Z}_p$, hence $x+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p$.
-Suppose that $v_p(x)\geq\beta\geq\alpha$, then let $z\in{p}^\beta\mathbb{Z}_p\iff{v}_p(z)\geq\beta\alpha$, but then $\min\{\}$
-
-
-
-But $\alpha\geq-v_p(a)\iff{v_p(a)\geq-\alpha}\implies\min\{v_p(a),-\beta\}\geq\min\{-\alpha,-\beta\}$, and $\alpha\geq\beta\iff-\beta\geq-\alpha\implies{v_p(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\implies{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
-But all this shows that $\left(a+p^{-\beta}\mathbb{Z}_p\right)\subseteq{p^{-\alpha}\mathbb{Z}_p}\iff\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\left(a+p^{-\beta}\mathbb{Z}_p\right)$.
-If $\beta\geq\alpha$, then let $x\in{p}^{-\alpha}\mathbb{Z}_p\iff{v}_p(x)\geq-\alpha\geq-\beta$, and since $v_p(a)\geq-\beta$, then $v_p(x)\geq-\beta=\min\{v_p(a),-\beta\}$, which means that $x\in{a}+p^{-\beta}\mathbb{Z}_p\iff\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p}^{-\alpha}\mathbb{Z}_p=a+p^{-\beta}\mathbb{Z}_p$.
-Now assume that $-v_p(a)>\max\{\alpha,\beta\}\iff{v}_p(a)<\min\{-\alpha,-\beta\}$, then let $x\in{a}+p^{-\beta}\mathbb{Z}_p$, that is $v_p(x)\geq\min\{v_p(a),-\beta\}$, but since $v_p(a)<-\beta$, we have that $v_p(x)=\min\{v_p(a),\beta\}=v_p(a)<-\alpha\implies{x}\notin{p}^{-\alpha}\mathbb{Z}_p$. Conversely, if $x\in{p}^{-\alpha}\mathbb{Z}_p$, that is,
-$v_p(x)\geq-\alpha>v_p(a)=\min\{v_p(a),-\beta\}=v_p(a+p^{-\beta\mathbb{Z}_p})$, because $v_p(a)<-\beta$, which implies that $x\notin{a}+p^{\beta}\mathbb{Z}_p$.
+Suppose that $v_p(x)\geq\alpha\geq\beta$, then let $y\in{x}+p^\alpha\mathbb{Z}_p$, then $v_p(y)\geq\min\{v_p(x),\alpha\}=\alpha\geq\beta$, hence $v_p(y)\geq\beta\iff{y}\in{p}^\beta\mathbb{Z}_p$, thus $x+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p$.
+Suppose that $v_p(x)\geq\beta\geq\alpha$, then let $y\in{p}^\beta\mathbb{Z}_p\iff{v}_p(y)\geq\beta\geq\alpha=\min\{v_p(x),\alpha\}$, which implies that $y\in{x}+p^\alpha\mathbb{Z}_p$, hence $p^\beta\mathbb{Z}_p\subseteq{x}+p^\alpha\mathbb{Z}_p$.
+Now suppose that $v_p(x)<\max\{\alpha,\beta\}$, then $y\in{x}+p^\alpha\mathbb{Z}_p\iff{v}_p(y)\geq\min\{v_p(x),\alpha\}=v_p(x)$, but since $v_p(x)<\alpha$, then by a property of non-Archimedean valuations, $y\in{x}+p^\alpha\mathbb{Z}_p\iff{v}_p(y)=\min\{v_p(x),\alpha\}=v_p(x)<\beta\iff{y}\notin{p}^\beta\mathbb{Z}_p$.
 \end{proof}
 \begin{corollary}
 \label{cor:intersection-measure}
