@@ -1046,17 +1046,21 @@ Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L
 \subsection{Preliminaries}
 Before the integration itself, we hereby present a lemma:
 \begin{lemma}
-Let $\alpha,\beta\in\mathbb{Z}$ and $a\in\mathbb{Q}_p$, then:
+Let $\alpha,\beta\in\mathbb{Z}$ and $x\in\mathbb{Q}_p$, then:
 \[
-\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\begin{cases}
-a+p^{-\beta}\mathbb{Z}_p,&\alpha\geq\beta,\,\,\,\,\alpha\geq-v_p(a)\\
-p^{-\alpha}\mathbb{Z}_p,&\beta\geq\alpha,\,\,\,\,\beta\geq-v_p(a)\\
+\left(x+p^\alpha\mathbb{Z}_p\right)\cap{p^\beta\mathbb{Z}_p}=\begin{cases}
+x+p^\alpha\mathbb{Z}_p,&v_p(x)\geq\alpha\geq\beta\\
+p^\beta\mathbb{Z}_p,&v_p(x)\geq\beta\geq\alpha\\
 \phi,&-v_p(a)>\max\{\alpha,\beta\}
 \end{cases}
 \]
 \end{lemma}
 \begin{proof}
-Suppose that $-v_p(a)\leq\max\{\alpha,\beta\}$, then let $x\in{a+p^{-\beta}\mathbb{Z}_p}$, that is, $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v}_p(b)\geq{-\beta}$, but then $v_p(x)\geq\min\{v_p(a),v_p(b)\}\geq\min\{v_p(a),-\beta\}$.
+Suppose that $v_p(x)\geq\alpha\geq\beta$, then let $z\in{x}+p^\alpha\mathbb{Z}_p$, that is, $z=x+y$, where $y\in{p^\alpha\mathbb{Z}_p}\iff{v}_p(y)\geq\alpha$, but then $v_p(z)\geq\min\{v_p(x),v_p(y)\}\geq\min\{v_p(x),\alpha\}=\alpha\geq\beta$, hence $v_p(z)\geq\beta\iff{z}\in{p}^\beta\mathbb{Z}_p$, hence $x+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p$.
+Suppose that $v_p(x)\geq\beta\geq\alpha$, then let $z\in{p}^\beta\mathbb{Z}_p\iff{v}_p(z)\geq\beta\alpha$, but then $\min\{\}$
+
+
+
 But $\alpha\geq-v_p(a)\iff{v_p(a)\geq-\alpha}\implies\min\{v_p(a),-\beta\}\geq\min\{-\alpha,-\beta\}$, and $\alpha\geq\beta\iff-\beta\geq-\alpha\implies{v_p(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\implies{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
 But all this shows that $\left(a+p^{-\beta}\mathbb{Z}_p\right)\subseteq{p^{-\alpha}\mathbb{Z}_p}\iff\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\left(a+p^{-\beta}\mathbb{Z}_p\right)$.
 If $\beta\geq\alpha$, then let $x\in{p}^{-\alpha}\mathbb{Z}_p\iff{v}_p(x)\geq-\alpha\geq-\beta$, and since $v_p(a)\geq-\beta$, then $v_p(x)\geq-\beta=\min\{v_p(a),-\beta\}$, which means that $x\in{a}+p^{-\beta}\mathbb{Z}_p\iff\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p}^{-\alpha}\mathbb{Z}_p=a+p^{-\beta}\mathbb{Z}_p$.
@@ -1064,6 +1068,7 @@ Now assume that $-v_p(a)>\max\{\alpha,\beta\}\iff{v}_p(a)<\min\{-\alpha,-\beta\}
 $v_p(x)\geq-\alpha>v_p(a)=\min\{v_p(a),-\beta\}=v_p(a+p^{-\beta\mathbb{Z}_p})$, because $v_p(a)<-\beta$, which implies that $x\notin{a}+p^{\beta}\mathbb{Z}_p$.
 \end{proof}
 \begin{corollary}
+\label{cor:intersection-measure}
 Let $\alpha,\beta\in\mathbb{Z}$ and $a\in\mathbb{Q}_p$, then:
 \[
 \mu_p\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\begin{cases}
@@ -1155,20 +1160,10 @@ $\alpha=v_1+v_2+v_3$.
 
 $\beta=v_2+v_3+v_4$.
 
-We have the following cases:
+Then by \ref{cor:intersection-measure}, we have the following cases:
 \begin{enumerate}
     \item $\alpha\geq\beta$ and $\alpha\geq-v_{\qp}(a)$.
-
-Let $x\in{\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}}$ be some element in the intersection, but if $x\in{a+p^{-\beta}\mathbb{Z}_p}$ then $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v_{\qp}(b)\geq{-\beta}}$, but then $v_{\qp}(x)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$.
-
-But $\alpha\geq-v_{\qp}(a)\iff{v_{\qp}(a)\geq-\alpha}\Rightarrow\min\{v_{\qp}(a),-\beta\}\geq\min\{-\alpha,-\beta\}$,
-
-and $\alpha\geq\beta\iff-\beta\geq-\alpha\Rightarrow{v_{\qp}(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\Rightarrow{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
-
-But all this shows that $\left(a+p^{-\beta}\mathbb{Z}_p\right)\subseteq{p^{-\alpha}\mathbb{Z}_p}$, which means that \\
-$\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\left(a+p^{-\beta}\mathbb{Z}_p\right)$.
-
-Hence $\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\right)=\mu(p^{-\beta}\mathbb{Z}_p)=p^{\beta}=p^{v_2+v_3+v_4}$.\\
+    $\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\right)=\mu(p^{-\beta}\mathbb{Z}_p)=p^{\beta}=p^{v_2+v_3+v_4}$.\\
 \item $\alpha\geq\beta$ and $\alpha<-v_{\qp}(a)$.
 Let $x=a+b$ be an element in the intersection as before, hence $v_{\qp}(x)=v_{\qp}(a+b)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$ and $v_{\qp}(x)\geq-\alpha$.
 
