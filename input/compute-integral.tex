@@ -46,6 +46,7 @@
 \newcommand{\LL}{\mathcal{L}}
 \newcommand{\Aut}{\text{Aut}}
 \newcommand{\rank}{\text{rank}}
+\newcommand{\myand}{\text{\,and\,}}
 
 \title{ComputeIntegral}
 \author{haiml76 }
@@ -826,7 +827,7 @@ Denote by $v_i=v_{\qp}(\lambda_i)$ the $p$-adic valuation of each of the $\lambd
     \[\sum_{v_1\geq{0}}\sum_{v_2\geq{0}}\cdots\sum_{v_{n-1}\geq{0}}I(v_1,v_2,\dots,v_{n-1})=\sum_{v_1\geq{0}}I(v_1)\sum_{v_2\geq{0}}I(v_2)\cdots\sum_{v_{n-1}\geq{0}}I(v_{n-1}),\]
     where $I(v_i)$ is the part of the inner integral which depends only on $v_i$.
     \end{enumerate}
-\subsection{The $L_{n,p}(\mathcal{O}_K)$-automorphisms}
+\subsection{The $\LL_{n,p}$-automorphisms}
 \subsubsection{Basic construction}
 Let $L_{n,p}(\mathcal{O}_K)$ be a Lie-algebra over an extension field $K$ of $\mathbb{Q}_p$, as constructed in \ref{zp-base-extension}, then every $L_n(\mathcal{O}_K)$-automorphism is a $d\times{d}$ invertible matrix which complies with the multiplication rule of the algebra.
 Since every scalar $a\in\mathcal{O}_K$ is a vector $(a_1,\dots,a_r)\in\mathbb{Z}_p^r$, that is, the $\mathbb{Z}_p$-basis of $L_n(\mathcal{O}_K)$ consists of element of the form $\e_{ij}\otimes\lambda_h$, where $1\leq{i}<j\leq{n}$ and $1\leq{h}\leq{r}$, then every $\mathbb{Z}$-automorphism is operating on $rd$ basis elements, hence it is an $rd\times{r}d$ invertible matrix which complies with the ring multiplication, this matrix being also an $(n-1)\times(n-1)$ block matrix, where block $(i,j)$ is of size $f(n-i)\times{f}(n-j)$.
@@ -846,6 +847,7 @@ Define the canonical map $\varepsilon:G\longrightarrow{G'}$ where $G':=\Aut(Z)$.
 \zeta_{\LL_p}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\int_{H^+(K_\mathfrak{p})}\tilde\theta(h)|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}|\det{h}|_\mathfrak{p}^sd\mu_{H(K_\mathfrak{p})}(h),
 \]
 where $K_\mathfrak{p}:=\sfrac{\mathcal{O}_K}{\mathfrak{p}}$ is the residue field for $\mathfrak{p}$.
+\end{proposition4}
 We now show how this proposition applies to our algebra $\LL_{n,p}$.
 The factor $|\det{h}|_\mathfrak{p}^s$ is the expression known to us as the function under the integral in the computation for $L_{n,p}$ as seen in \ref{lem:automorphism-determinant}, only we take $|\lambda_i|_\mathfrak{p}$ instead of $|\lambda_i|_p$ for every $1\leq{i}\leq{n-1}$.
 For the factor $|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}$, we observe that $n'=\dim_\mathbb{Z}\sfrac{L}{\gamma_2}=|\langle\e_1+\gamma_2,\dots,\e_{n-1}+\gamma_2\rangle|=n-1$, and since $Z(\LL_{n,p})=\langle\e_{1n}\rangle$, then $\varepsilon$ maps: 
@@ -864,30 +866,6 @@ For the factor $|\det\varepsilon(h)|_\mathfrak{p}^{-fn'}$, we observe that $n'=\
 \]
 and hence:
 \[\left|\det\varepsilon(h)\right|_\mathfrak{p}^{-fn'}=\left|1\cdots1\cdot\prod_{i=1}^{n-1}\right|_\mathfrak{p}^{-f(n-1)}=\left(\prod_{i=1}^{n-1}|\lambda_i|_\mathfrak{p}\right)^{-f(n-1)}.\]
-
-
-
-
-
-\[
-\begin{bmatrix}
-1&&&&&&*&\cdots&*\\
-&1&&&&&*&\cdots&*\\
-&&\ddots&&&&\vdots&\cdots&\vdots\\
-&&&1&&&*&\cdots&*\\
-&&&&1&&&&\\
-&&&&&&\ddots&&\\
-&&&&&&&1&\\
-&&&&&&&&1\\
-\end{bmatrix},
-\]
-that is 
-\[\psi(\e_{ij}\otimes\lambda_h)=\begin{cases}
-\e_{ij}\otimes\lambda_h+a_{ij,h},&j-i=1\\
-\e_{ij}\otimes\lambda_h,&\text{otherwise}\\
-\end{cases},
-\]
-where $a_{ij,h}\in\mathbb{Z}_p$.
 \subsubsection{The rigidity criteria}
 We generalize this discussion to an arbitrary ring $R$ and an arbitrary $R$-algebra $L$.
 Let $L$ be some $R$-algebra, and let $I<L$ be an ideal of $L$, We denote by $C_{\sfrac{L}{I}}(x):=\{y\in{L} : [x,y]\in{I}\}$ the centralizer of $x$ relative to $I$. 
@@ -1068,53 +1046,33 @@ Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L
 \subsection{Preliminaries}
 Before the integration itself, we hereby present a lemma:
 \begin{lemma}
-Let $\alpha,\beta\in\mathbb{Z}_p$, and let $a,b\in\mathbb{Q}_p$, then denoting
-$B_\alpha(a):=\{x\in\mathbb{Q}_p:v_p(x-a)\geq\alpha\}$ and $B_\beta(b):=\{x\in\mathbb{Q}_p:v_p(x-b)\geq\beta\}$, we have that: $B_\alpha(a)\cap{B}_\beta(b)=\begin{cases}
-B_\alpha(a),&\alpha\geq\beta\\
-B_\beta(b),&\beta>\alpha\\
-\end{cases}$
-\end{lemma}
-\begin{proof}
-Let $B:=B_\alpha(a)\cap{B}_\beta(b)$ be the intersection, there exists $z\in{B}$, that is $v_p(z-a)\geq\alpha$ and $v_p(z-b)\geq\beta$.
-If $\beta<\alpha$, then for every $x\in{B}_\alpha(a)$ we have $v_p(x-z)=v_p(x-a+a-z)\geq\min\{v_p(x-a),v_p(z-a)\}\geq\alpha$.
-But $v_p(x-b)=v_p(x-z+z-b)\geq\min\{v_p(x-z),v_p(z-b)\}\geq\min\{\alpha,\beta\}$, but $\beta<\alpha$, hence $v_p(x-b)=\min\{\alpha,\beta\}=\beta$, which implies that $x\in{B}_\beta(b)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\alpha(a)$. If $\alpha<\beta$, then for every $x\in{B}_\beta(b)$ we have $v_p(x-z)\geq\min\{v_p(x-b),v_p(z-b)\}\geq\beta$. But then $v_p(x-a)\geq\{v_p(x-z),v_p(z-a)\}\geq\min\{\alpha,\beta\}$, but $\alpha<\beta$ hence $v_p(x-a)=\alpha$, which implies that $x\in{B}_\alpha(a)$, thus $B_\alpha(a)\cap{B}_\beta(b)=B_\beta(b)$.
-\end{proof}
-\begin{lemma}
-Let $n,m\in\mathbb{Z}$ and $x,y\in\mathbb{Z}_p$, then
+Let $\alpha,\beta\in\mathbb{Z}$ and $a\in\mathbb{Q}_p$, then:
 \[
-\left(x+p^n\mathbb{Z}_p\right)\cap\left(y+p^m\mathbb{Z}_p\right)=\begin{cases}
-    
+\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\begin{cases}
+a+p^{-\beta}\mathbb{Z}_p,&\alpha\geq\beta,\,\,\,\,\alpha\geq-v_p(a)\\
+p^{-\alpha}\mathbb{Z}_p,&\beta\geq\alpha,\,\,\,\,\beta\geq-v_p(a)\\
+\phi,&-v_p(a)>\max\{\alpha,\beta\}
 \end{cases}
 \]
 \end{lemma}
-Let $z$ be an element in the intersection, that is, $z\in{x}+p^n\mathbb{Z}_p$ and $z\in{y}+p^m\mathbb{Z}_p$, in other words, $z=x+a=y+b$, where $a\in{p}^n\mathbb{Z}_p$ and $b\in{p}^m\mathbb{Z}_p$, which implies that $v_{\qp}(x-y)=v_{\qp}(a-b)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{n,m\}$.
-
-
-
-
-then $(x-y)\in{p}^n\mathbb{Z}_p\cap{p}^m\mathbb{Z}_p$.
-
-We have the following cases:
-\begin{enumerate}
-    \item $\alpha\geq\beta$ and $\alpha\geq-v_{\qp}(a)$.
-
-Let $x\in{\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}}$ be some element in the intersection, but if $x\in{a+p^{-\beta}\mathbb{Z}_p}$ then $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v_{\qp}(b)\geq{-\beta}}$, but then $v_{\qp}(x)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$.
-
-But $\alpha\geq-v_{\qp}(a)\iff{v_{\qp}(a)\geq-\alpha}\Rightarrow\min\{v_{\qp}(a),-\beta\}\geq\min\{-\alpha,-\beta\}$,
-
-and $\alpha\geq\beta\iff-\beta\geq-\alpha\Rightarrow{v_{\qp}(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\Rightarrow{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
-
-But all this shows that $\left(a+p^{-\beta}\mathbb{Z}_p\right)\subseteq{p^{-\alpha}\mathbb{Z}_p}$, which means that \\
-$\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\left(a+p^{-\beta}\mathbb{Z}_p\right)$.
-
-Hence $\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\right)=\mu(p^{-\beta}\mathbb{Z}_p)=p^{\beta}=p^{v_2+v_3+v_4}$.\\
-\item $\alpha\geq\beta$ and $\alpha<-v_{\qp}(a)$.
-Let $x=a+b$ be an element in the intersection as before, hence $v_{\qp}(x)=v_{\qp}(a+b)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$ and $v_{\qp}(x)\geq-\alpha$.
-
-But $\alpha<-v_{\qp}(a)\iff{v_{\qp}(a)<-\alpha}$ and $\alpha\geq\beta\iff-\beta\geq-\alpha$, hence $v_{\qp}(x)\geq\min\{v_{\qp}(a),-\beta\}\geq\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$. But $v_{\qp}(a)<-\alpha$ is a strong inequality, thus by a known fact for non-Archimedean valuations $v_{\qp}(x)=\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$.\\
-But all this shows that $x$ cannot be both in $p^{-\alpha}\mathbb{Z}_p$ and in $\left(a+p^{-\beta}\mathbb{Z}_p\right)$, hence $p^{-\alpha}\mathbb{Z}_p\cap\left(a+p^{-\beta}\mathbb{Z}_p\right)=\phi$.
-\end{enumerate}
-
+\begin{proof}
+Suppose that $-v_p(a)\leq\max\{\alpha,\beta\}$, then let $x\in{a+p^{-\beta}\mathbb{Z}_p}$, that is, $x=a+b$, where $b\in{p^{-\beta}\mathbb{Z}_p}\iff{v}_p(b)\geq{-\beta}$, but then $v_p(x)\geq\min\{v_p(a),v_p(b)\}\geq\min\{v_p(a),-\beta\}$.
+But $\alpha\geq-v_p(a)\iff{v_p(a)\geq-\alpha}\implies\min\{v_p(a),-\beta\}\geq\min\{-\alpha,-\beta\}$, and $\alpha\geq\beta\iff-\beta\geq-\alpha\implies{v_p(x)\geq\min\{-\alpha,-\beta\}=-\alpha}\implies{x\in{p^{-\alpha}\mathbb{Z}_p}}$.
+But all this shows that $\left(a+p^{-\beta}\mathbb{Z}_p\right)\subseteq{p^{-\alpha}\mathbb{Z}_p}\iff\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}=\left(a+p^{-\beta}\mathbb{Z}_p\right)$.
+If $\beta\geq\alpha$, then let $x\in{p}^{-\alpha}\mathbb{Z}_p\iff{v}_p(x)\geq-\alpha\geq-\beta$, and since $v_p(a)\geq-\beta$, then $v_p(x)\geq-\beta=\min\{v_p(a),-\beta\}$, which means that $x\in{a}+p^{-\beta}\mathbb{Z}_p\iff\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p}^{-\alpha}\mathbb{Z}_p=a+p^{-\beta}\mathbb{Z}_p$.
+Now assume that $-v_p(a)>\max\{\alpha,\beta\}\iff{v}_p(a)<\min\{-\alpha,-\beta\}$, then let $x\in{a}+p^{-\beta}\mathbb{Z}_p$, that is $v_p(x)\geq\min\{v_p(a),-\beta\}$, but since $v_p(a)<-\beta$, we have that $v_p(x)=\min\{v_p(a),\beta\}=v_p(a)<-\alpha\implies{x}\notin{p}^{-\alpha}\mathbb{Z}_p$. Conversely, if $x\in{p}^{-\alpha}\mathbb{Z}_p$, that is,
+$v_p(x)\geq-\alpha>v_p(a)=\min\{v_p(a),-\beta\}=v_p(a+p^{-\beta\mathbb{Z}_p})$, because $v_p(a)<-\beta$, which implies that $x\notin{a}+p^{\beta}\mathbb{Z}_p$.
+\end{proof}
+\begin{corollary}
+Let $\alpha,\beta\in\mathbb{Z}$ and $a\in\mathbb{Q}_p$, then:
+\[
+\mu_p\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\begin{cases}
+p^\beta,&\alpha\geq\beta,\,\,\,\,\alpha\geq-v_p(a)\\
+p^\alpha,&\beta\geq\alpha,\,\,\,\,\beta\geq-v_p(a)\\
+0,&-v_p(a)>\max\{\alpha,\beta\}
+\end{cases}
+\]
+\end{corollary}
 We want to integrate the function $\psi:=|\det{M}|_{\qp}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s$ over the monoid $G^+(K)$.
 We denote by $v_1:=v_{\qp}(\lambda_1),v_2:=v_{\qp}(\lambda_2),v_3:=v_{\qp}(\lambda_3),v_4:=v_{\qp}(\lambda_4)$ the $\qp$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
 We denote by $t:=\qp^{-s}$, where $s$ is the complex parameter of our zeta-function.
