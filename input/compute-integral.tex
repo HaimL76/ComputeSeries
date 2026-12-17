@@ -1046,6 +1046,7 @@ Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L
 \subsection{Preliminaries}
 Before the integration itself, we hereby present a lemma:
 \begin{lemma}
+\label{lem:intersection}
 Let $\alpha,\beta\in\mathbb{Z}$ and $x\in\mathbb{Q}_p$, then:
 \[
 \left(x+p^\alpha\mathbb{Z}_p\right)\cap{p^\beta\mathbb{Z}_p}=\begin{cases}
@@ -1068,8 +1069,9 @@ Let $\alpha,\beta\in\mathbb{Z}$ and $x\in\mathbb{Q}_p$, then:
 p^{-\alpha},&v_p(x)\geq\alpha\geq\beta\\
 p^{-\beta},&v_p(x)\geq\beta\geq\alpha\\
 0,&v_p(x)<\max\{\alpha,\beta\}
-\end{cases}
+\end{cases}.
 \]
+Notice that if $v_p(x)\geq\alpha$ then $x+\p^\alpha\mathbb{Z}_p$ is a $p^\alpha\mathbb{Z}_p$-coset, hence their $p$-measures are equal.
 \end{corollary}
 We want to integrate the function $\psi:=|\det{M}|_{\qp}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s$ over the monoid $G^+(K)$.
 We denote by $v_1:=v_{\qp}(\lambda_1),v_2:=v_{\qp}(\lambda_2),v_3:=v_{\qp}(\lambda_3),v_4:=v_{\qp}(\lambda_4)$ the $\qp$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
