@@ -1073,17 +1073,18 @@ p^{-\beta},&v_p(x)\geq\beta\geq\alpha\\
 \]
 Notice that if $v_p(x)\geq\alpha$ then $x+\p^\alpha\mathbb{Z}_p$ is a $p^\alpha\mathbb{Z}_p$-coset, hence their $p$-measures are equal.
 \end{corollary}
-\begin{lemma}
+\begin{corollary}
 \label{cor:intersection}
 Let $\alpha,\beta\in\mathbb{Z}$ and $x,y\in\mathbb{Q}_p$, then:
 \[
-\left(x+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p=\begin{cases}
-x+p^\alpha\mathbb{Z}_p,&v_p(x)\geq\alpha\geq\beta\\
-p^\beta\mathbb{Z}_p,&v_p(x)\geq\beta\geq\alpha\\
-\phi,&v_p(x)<\max\{\alpha,\beta\}
-\end{cases}
+\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\begin{cases}
+x+p^\alpha\mathbb{Z}_p,&v_p(x-y)\geq\alpha\geq\beta\\
+y+p^\beta\mathbb{Z}_p,&v_p(x-y)\geq\beta\geq\alpha\\
+\phi,&v_p(x-y)<\max\{\alpha,\beta\}
+\end{cases}.
 \]
-\end{lemma}
+We notice that $\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\left((x-y)+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p$, hence we have the same construction as in \ref{cor:intersection}. 
+\end{corollary}
 We want to integrate the function $\psi:=|\det{M}|_{\qp}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s$ over the monoid $G^+(K)$.
 We denote by $v_1:=v_{\qp}(\lambda_1),v_2:=v_{\qp}(\lambda_2),v_3:=v_{\qp}(\lambda_3),v_4:=v_{\qp}(\lambda_4)$ the $\qp$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
 We denote by $t:=\qp^{-s}$, where $s$ is the complex parameter of our zeta-function.
