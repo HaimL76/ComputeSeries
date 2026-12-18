@@ -1047,43 +1047,34 @@ Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L
 Before the integration itself, we hereby present a lemma:
 \begin{lemma}
 \label{lem:intersection}
-Let $\alpha,\beta\in\mathbb{Z}$ and $x\in\mathbb{Q}_p$, then:
-\[
-\left(x+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p=\begin{cases}
-x+p^\alpha\mathbb{Z}_p,&v_p(x)\geq\alpha\geq\beta\\
-p^\beta\mathbb{Z}_p,&v_p(x)\geq\beta\geq\alpha\\
-\phi,&v_p(x)<\max\{\alpha,\beta\}
-\end{cases}
-\]
-\end{lemma}
-\begin{proof}
-Suppose that $v_p(x)\geq\alpha\geq\beta$, then let $y\in{x}+p^\alpha\mathbb{Z}_p$, then $v_p(y)\geq\min\{v_p(x),\alpha\}=\alpha\geq\beta$, hence $v_p(y)\geq\beta\iff{y}\in{p}^\beta\mathbb{Z}_p$, thus $x+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p$.
-Suppose that $v_p(x)\geq\beta\geq\alpha$, then let $y\in{p}^\beta\mathbb{Z}_p\iff{v}_p(y)\geq\beta\geq\alpha=\min\{v_p(x),\alpha\}$, which implies that $y\in{x}+p^\alpha\mathbb{Z}_p$, hence $p^\beta\mathbb{Z}_p\subseteq{x}+p^\alpha\mathbb{Z}_p$.
-Now suppose that $v_p(x)<\max\{\alpha,\beta\}$, then $y\in{x}+p^\alpha\mathbb{Z}_p\iff{v}_p(y)\geq\min\{v_p(x),\alpha\}=v_p(x)$, but since $v_p(x)<\alpha$, then by a property of non-Archimedean valuations, $y\in{x}+p^\alpha\mathbb{Z}_p\iff{v}_p(y)=\min\{v_p(x),\alpha\}=v_p(x)<\beta\iff{y}\notin{p}^\beta\mathbb{Z}_p$.
-\end{proof}
-\begin{corollary}
-\label{cor:intersection-measure}
-Let $\alpha,\beta\in\mathbb{Z}$ and $x\in\mathbb{Q}_p$, then:
-\[
-\mu_p\left(\left(x+p^\alpha\mathbb{Z}_p\right)\cap{p^\beta\mathbb{Z}_p}\right)=\begin{cases}
-p^{-\alpha},&v_p(x)\geq\alpha\geq\beta\\
-p^{-\beta},&v_p(x)\geq\beta\geq\alpha\\
-0,&v_p(x)<\max\{\alpha,\beta\}
-\end{cases}.
-\]
-Notice that if $v_p(x)\geq\alpha$ then $x+\p^\alpha\mathbb{Z}_p$ is a $p^\alpha\mathbb{Z}_p$-coset, hence their $p$-measures are equal.
-\end{corollary}
-\begin{corollary}
-\label{cor:intersection}
 Let $\alpha,\beta\in\mathbb{Z}$ and $x,y\in\mathbb{Q}_p$, then:
 \[
 \left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\begin{cases}
 x+p^\alpha\mathbb{Z}_p,&v_p(x-y)\geq\alpha\geq\beta\\
 y+p^\beta\mathbb{Z}_p,&v_p(x-y)\geq\beta\geq\alpha\\
 \phi,&v_p(x-y)<\max\{\alpha,\beta\}
+\end{cases}
+\]
+\end{lemma}
+\begin{proof}
+Denote $z=x-y$. We notice that $\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\left(z+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p$.
+Suppose that $v_p(z)\geq\alpha\geq\beta$, then $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\alpha\}=\alpha\geq\beta$,
+but $v_p(w)\geq\beta\iff{w}\in{p}^\beta\mathbb{Z}_p$,
+thus $z+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p\iff{x}+p^\alpha\mathbb{Z}_p\subseteq{y}+p^\beta\mathbb{Z}_p$.
+Suppose that $v_p(z)\geq\beta\geq\alpha$, then $w\in{p}^\beta\mathbb{Z}_p\iff{v}_p(w)\geq\beta\geq\alpha=\min\{v_p(z),\alpha\}$, but then $v_p(w)\geq\min\{v_p(z),\alpha\}\iff{w}\in{z}+p^\alpha\mathbb{Z}_p$, thus $p^\beta\mathbb{Z}_p\subseteq{z}+p^\alpha\mathbb{Z}_p\iff{y}+p^\beta\mathbb{Z}_p\subseteq{x}+p^\alpha\mathbb{Z}_p$.
+Now suppose that $v_p(z)<\max\{\alpha,\beta\}$, then $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\alpha\}=v_p(z)$, but since $v_p(z)<\alpha$, then by a property of non-Archimedean valuations, $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)=\min\{v_p(z),\alpha\}=v_p(x)<\beta\iff{w}\notin{p}^\beta\mathbb{Z}_p$, which implies that $\left(z+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p=\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\phi$.
+\end{proof}
+\begin{corollary}
+\label{cor:intersection-measure}
+Let $\alpha,\beta\in\mathbb{Z}$ and $x,y\in\mathbb{Q}_p$, then:
+\[
+\mu_p\left(\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)\right)=\begin{cases}
+p^{-\alpha},&v_p(x-y)\geq\alpha\geq\beta\\
+p^{-\beta},&v_p(x-y)\geq\beta\geq\alpha\\
+0,&v_p(x-y)<\max\{\alpha,\beta\}
 \end{cases}.
 \]
-We notice that $\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\left((x-y)+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p$, hence we have the same construction as in \ref{cor:intersection}. 
+Notice that if $v_p(x-y)\geq\alpha\geq\beta$, then $v_p(x)\geq\alpha$ then $x+p^\alpha\mathbb{Z}_p$ is a $p^\alpha\mathbb{Z}_p$-coset, hence their $p$-measures are equal.
 \end{corollary}
 We want to integrate the function $\psi:=|\det{M}|_{\qp}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s$ over the monoid $G^+(K)$.
 We denote by $v_1:=v_{\qp}(\lambda_1),v_2:=v_{\qp}(\lambda_2),v_3:=v_{\qp}(\lambda_3),v_4:=v_{\qp}(\lambda_4)$ the $\qp$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
@@ -1161,11 +1152,13 @@ the Haar measure of the intersection.
 
 Denote:
 
-$a=a_{11}a_{22}$.
+$x=a_{11}a_{22}$.
 
-$\alpha=v_1+v_2+v_3$.
+$y=0$.
 
-$\beta=v_2+v_3+v_4$.
+$\alpha=-(v_1+v_2+v_3)$.
+
+$\beta=-(v_2+v_3+v_4)$.
 
 Then by \ref{cor:intersection-measure}, we have the following cases:
 \begin{enumerate}
