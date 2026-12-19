@@ -1069,12 +1069,10 @@ Now suppose that $v_p(z)<\min\{\alpha,\beta\}$, then $w\in{z}+p^\alpha\mathbb{Z}
 Let $\alpha,\beta\in\mathbb{Z}$ and $x,y\in\mathbb{Q}_p$, then:
 \[
 \mu_p\left(\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)\right)=\begin{cases}
-p^{-\alpha},&v_p(x-y)\geq\alpha\geq\beta\\
-p^{-\beta},&v_p(x-y)\geq\beta\geq\alpha\\
-0,&v_p(x-y)<\max\{\alpha,\beta\}
+p^{-\max\{\alpha,\beta\}},&v_p(x-y)\geq\min\{\alpha,\beta\}\\
+0,&v_p(x-y)<\min\{\alpha,\beta\}
 \end{cases}.
 \]
-Notice that if $v_p(x-y)\geq\alpha\geq\beta$, then $v_p(x)\geq\alpha$ then $x+p^\alpha\mathbb{Z}_p$ is a $p^\alpha\mathbb{Z}_p$-coset, hence their $p$-measures are equal.
 \end{corollary}
 We want to integrate the function $\psi:=|\det{M}|_{\qp}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s$ over the monoid $G^+(K)$.
 We denote by $v_1:=v_{\qp}(\lambda_1),v_2:=v_{\qp}(\lambda_2),v_3:=v_{\qp}(\lambda_3),v_4:=v_{\qp}(\lambda_4)$ the $\qp$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
@@ -1151,40 +1149,26 @@ We compute $\mu\left(p^{-(v_1+v_2+v_3)}\mathbb{Z}_p\cap\left(a_{11}a_{22}+p^{-(v
 the Haar measure of the intersection.
 
 Denote:
-
-$x=a_{11}a_{22}$.
-
-$y=0$.
-
-$\alpha=-(v_1+v_2+v_3)$.
-
-$\beta=-(v_2+v_3+v_4)$.
-
-Then by \ref{cor:intersection-measure}, we have the following cases:
-\begin{enumerate}
-    \item $\alpha\geq\beta$ and $\alpha\geq-v_{\qp}(a)$.
-    $\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\cap{p^{-\alpha}\mathbb{Z}_p}\right)=\mu\left(\left(a+p^{-\beta}\mathbb{Z}_p\right)\right)=\mu(p^{-\beta}\mathbb{Z}_p)=p^{\beta}=p^{v_2+v_3+v_4}$.\\
-\item $\alpha\geq\beta$ and $\alpha<-v_{\qp}(a)$.
-Let $x=a+b$ be an element in the intersection as before, hence $v_{\qp}(x)=v_{\qp}(a+b)\geq\min\{v_{\qp}(a),v_{\qp}(b)\}\geq\min\{v_{\qp}(a),-\beta\}$ and $v_{\qp}(x)\geq-\alpha$.
-
-But $\alpha<-v_{\qp}(a)\iff{v_{\qp}(a)<-\alpha}$ and $\alpha\geq\beta\iff-\beta\geq-\alpha$, hence $v_{\qp}(x)\geq\min\{v_{\qp}(a),-\beta\}\geq\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$. But $v_{\qp}(a)<-\alpha$ is a strong inequality, thus by a known fact for non-Archimedean valuations $v_{\qp}(x)=\min\{v_{\qp}(a),-\alpha\}=v_{\qp}(a)$.\\
-But all this shows that $x$ cannot be both in $p^{-\alpha}\mathbb{Z}_p$ and in $\left(a+p^{-\beta}\mathbb{Z}_p\right)$, hence $p^{-\alpha}\mathbb{Z}_p\cap\left(a+p^{-\beta}\mathbb{Z}_p\right)=\phi$.
-\end{enumerate}
-The above is symmetrical to $\beta\geq\alpha\iff-\alpha\geq-\beta$, because if $\beta\geq-v_{\qp}(a)\iff{v_{\qp}(a)}\geq-\beta$, then $v_{\qp}(x)\geq\min\{v_{\qp}(a),-\beta\}=-\beta$, but $x\in{p}^{-\alpha}\mathbb{Z}_p\iff{v(x)}\geq-\alpha\geq-\beta\implies{p}^{}$.\\
-Thus, we claim that:
-\[\mu(b_{11})=
+\begin{align*}
+&x=a_{11}a_{22}.\\
+&y=0.\\
+&\alpha=-(v_2+v_3+v_4).\\
+&\beta=-(v_1+v_2+v_3).
+\end{align*}
+Then by \ref{cor:intersection-measure}, we have that:
+\[\mu_{\qp}(b_{11})=
 \begin{cases}
-p^{\min\{\alpha,\beta\}},&\text{if}\,\,\,\,v_{\qp}(a)\geq-\max\{\alpha,\beta\}. \\
-0,&\text{if}\,\,\,\,v_{\qp}(a)<-\max\{\alpha,\beta\}.
+p^{-\max\{\alpha,\beta\}},&v_{\qp}(x)\geq\min\{\alpha,\beta\}. \\
+0,&v_{\qp}(x)<\min\{\alpha,\beta\}.
 \end{cases}
 \]
-But $\max\{\alpha,\beta\}=\max\{v_1+v_2+v_3,v_2+v_3+v_4\}=v_2+v_3+\max\{v_1,v_4\}$, hence we multiply our integral by $\mu(b_{11})$, to obtain:
+But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\qp}(b_{11})=p^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
 \begin{align*}
 \int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2v_1+4v_2+4v_3+2v_4}p^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
 =\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{align*}
 with the constraint $v_{\qp}(a_{11}a_{22})=v_{\qp}(a_{11})+v_{\qp}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
-We denote: $a_{11}=v_{\qp}(a_{11})$, $a_{22}=v_{\qp}(a_{22})$ and $\delta=\min\{v_1,v_4\}$.
+We denote: $v_{11}:=v_{\qp}(a_{11})$, $v_{22}:=v_{\qp}(a_{22})$ and $\delta:=\min\{v_1,v_4\}$.
 \subsection{Computation of constraints on the $a$ elements}
 We have the following constraints:
 \begin{flalign*}
