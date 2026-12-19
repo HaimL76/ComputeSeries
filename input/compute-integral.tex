@@ -1213,10 +1213,10 @@ But $-a_{22}-v_1-v_2-v_3\geq{-v_1-v_2}\iff{-a_{22}-v_3}\geq{0}\iff{a_{22}\leq-v_
 
 And $-a_{22}-v_1-v_2-v_3<{-v_1-v_2}\iff{-a_{22}-v_3}<{0}\iff{a_{22}>-v_3}$.
 
-And hence, $v_{\qp}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu(a_{21})$, to obtain:
+And hence, $v_{\qp}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu_{\qp}(a_{21})$, to obtain:
 \begin{align*}
-\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}p^{2v_1+5v_2+6v_3+3v_4+\delta}p^{v_1+v_2+\min\{0,v_3+a_{22}\}}p^{\gamma}d\mu(\underline\lambda)}{d\mu(a_{11})\mu(a_{22})}=\\
-=\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}p^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}p^{\gamma}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})}.
+\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\qp^{2v_1+5v_2+6v_3+3v_4+\delta}\qp^{v_1+v_2+\min\{0,v_3+a_{22}\}}\qp^{\gamma}d\mu(\underline\lambda)}{d\mu(a_{11})\mu(a_{22})}=\\
+=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\qp^{\gamma}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})}.
 \end{align*}
 We denote: $\beta=\min\{0,v_3+a_{22}\}$.
 \subsubsection{Computation of constraints on $a_{11}$ and $a_{22}$}
@@ -1228,50 +1228,45 @@ $\implies{v_{\qp}}(a_{22})\geq-(a_{11}+v_2+v_3+\max\{v_1,v_4\})$.
 
 Hence, to compute the integral we consider $a_{11}$ as constant, and we integrate by $a_{22}$.
 \paragraph{Integration by $a_{22}$}
-The constraints $m_{2,6}$ and $m_{4,7}$ together imply that\\
-$v(a_{22})\geq\max\{-(v_2+v_3),-(v_3+v_4)\}\geq-(v_3+\min\{v_2,v_4\})$, and it is readily seen that the constraint $m_{5,8}$ is already implied by the constraint $m_{2,6}$.
+The constraints $m_{2,6}$ and $m_{4,7}$ together imply that $v_{22}\geq\max\{-(v_2+v_3),-(v_3+v_4)\}\geq-(v_3+\min\{v_2,v_4\})$, and it is readily seen that the constraint $m_{5,8}$ is already implied by the constraint $m_{2,6}$.
 
 hence, we have the following constraints:
 \begin{enumerate}
-    \item $a_{22}\geq-(v_{\qp}(a_{11}+v_2+v_3+\max\{v_1,v_4\})$
-    \item $a_{22}\geq-(v_3+\min\{v_2,v_4\})$
+    \item $v_{22}\geq-(v_{\qp}(a_{11}+v_2+v_3+\max\{v_1,v_4\})$
+    \item $v_{22}\geq-(v_3+\min\{v_2,v_4\})$
 \end{enumerate}
 Hence, $a_{22}\geq-(v_3+\min\{\min\{v_2,v_4\},a_{11}+v_2+\max\{v_1,v_4\}\})=$ \\
 $=-(v_3+\min\{v_2,v_4,a_{11}+v_2+\max\{v_1,v_4\}\})$.
-We denote $\alpha=\min\{v_2,v_4,a_{11}+v_2+\max\{v_1,v_4\}\}$, and we integrate the expression that is dependent on $a_{22}$ found above, i.e., the measure \\
-$\mu(a_{21})=p^{\min\{0,v_3+a_{22}\}}$:
-
-\[\int_{a_{22}\geq-(v_3+\alpha)}p^{\min\{0,v_3+a_{22}\}}.\]
-
+We denote $\alpha=\min\{v_2,v_4,a_{11}+v_2+\max\{v_1,v_4\}\}$, and we integrate the expression that is dependent on $v_{22}$ found above, that is, the measure $\mu_{\qp}(a_{21})=\qp^{\min\{0,v_3+a_{22}\}}$:
+\[\int_{v_{22}\geq-(v_3+\alpha)}p^{\min\{0,v_3+a_{22}\}}.\]
 \[
 \beta=\begin{cases}
     0,&v_3+a_{22}\geq{0}\iff{a_{22}}\geq{-v_3}\iff\alpha\geq{0}\\
     v_3+a_{22},&v_3+a_{22}<{0}\iff{a_{22}}<{-v_3}\iff\alpha<{0}
 \end{cases}
 \]
+Hence $\qp^{v_3+(-(v_3+\alpha))}=\qp^{-\alpha}\leq\qp^{\beta}\leq\qp^0=1$.
 
-Hence $p^{v_3+(-(v_3+\alpha))}=p^{-\alpha}\leq{p}^{\beta}\leq{p}^0=1$.
-
-We compute all the possible values for $p^{\beta}$ and $\mu(a_{22})$:
+We compute all the possible values for $\qp^{\beta}$ and $\mu(a_{22})$:
 
 \[\begin{matrix}
-a_{22}\geq{-v_3}&p^{\beta}=p^{\min\{0,\geq({v_3}-v_3)\}}=p^0=1&\mu(a_{22})=p^{v_3}\\
-a_{22}={-(v_3+1)}&p^{\beta}=p^{\min\{0,v_3-(v_3+1)\}}=p^{-1}&\mu(a_{22})=p^{v_3+1}-p^{v_3}=p^{v_3+1}(1-p^{-1})\\
-a_{22}={-(v_3+2)}&p^{\beta}=p^{\min\{0,v_3-(v_3+2)\}}=p^{-2}&\mu(a_{22})=p^{v_3+2}-p^{v_3}=p^{v_3+2}(1-p^{-1})\\
+v_{22}\geq{-v_3}&\qp^{\beta}=\qp^{\min\{0,\geq({v_3}-v_3)\}}=\qp^0=1&\mu_{\qp}(a_{22})=\qp^{v_3}\\
+v_{22}={-(v_3+1)}&\qp^{\beta}=\qp^{\min\{0,v_3-(v_3+1)\}}=\qp^{-1}&\mu_{\qp}(a_{22})=\qp^{v_3+1}-\qp^{v_3}=\qp^{v_3+1}(1-\qp^{-1})\\
+v_{22}={-(v_3+2)}&\qp^{\beta}=\qp^{\min\{0,v_3-(v_3+2)\}}=\qp^{-2}&\mu_{\qp}(a_{22})=\qp^{v_3+2}-\qp^{v_3}=\qp^{v_3+2}(1-\qp^{-1})\\
 \vdots&\vdots&\vdots\\
-a_{22}={-(v_3+\alpha)}&p^{\beta}=p^{\min\{0,v_3-(v_3+\alpha)\}}=p^{-\alpha}&\mu(a_{22})=p^{v_3+\alpha}-p^{v_3+\alpha-1}=p^{v_3+\alpha}(1-p^{-1})\\
+v_{22}={-(v_3+\alpha)}&\qp^{\beta}=\qp^{\min\{0,v_3-(v_3+\alpha)\}}=\qp^{-\alpha}&\mu_{\qp}(a_{22})=\qp^{v_3+\alpha}-\qp^{v_3+\alpha-1}=\qp^{v_3+\alpha}(1-\qp^{-1})\\
 \end{matrix}\]
 All this yields the polynomial: 
-\[p^{v_3}+\sum_{i=1}^{\alpha}p^{-i}p^{v_3+i}(1-p^{-1})=p^{3}+\alpha{p}^{v_3}(1-p^{-1})=p^{v_3}(1+\alpha(1-p^{-1})),\] hence we multiply our integral by $\mu(a_{22})$, to obtain:
+\[\qp^{v_3}+\sum_{i=1}^{\alpha}\qp^{-i}\qp^{v_3+i}(1-\qp^{-1})=\qp^3+\alpha\qp^{v_3}(1-\qp^{-1})=\qp^{v_3}(1+\alpha(1-\qp^{-1})),\] hence we multiply our integral by $\mu(a_{22})$, to obtain:
 \begin{align*}
-\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}p^{3v_1+6v_2+6v_3+3v_4+\delta}p^{\gamma}p^{v_3}(1+\alpha(1-p^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}=\\
-=\underset{a_{11}+a_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}p^{3v_1+6v_2+7v_3+3v_4+\delta}p^{\gamma}(1+\alpha(1-p^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}.
+\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+6v_3+3v_4+\delta}\qp^{\gamma}\qp^{v_3}(1+\alpha(1-\qp^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}=\\
+=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+3v_4+\delta}\qp^{\gamma}(1+\alpha(1-\qp^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}.
 \end{align*}
 \paragraph{Integration by $a_{11}$}
-Constraint $m_{1,5}$ and $m_{3,6}$ together imply that $a_{11}\geq-(v_2+\min\{v_1,v_3\})$. Considering the constraint $a_{11}+a_{22}\geq-(v_2+v_3+\delta)$, we check that this is already implied by $a_{11}\geq-(v_2+\min\{v_1,v_3\})$. Thus, we integrate by $a_{11}$ under this constraint, where $a_{11}$ depends on $v_1,v_2,v_3,v_4$, to obtain:
-\[\underset{a_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}p^{3a_1+6a_2+7a_3+3a_4+\delta}p^{\gamma}(1+\alpha(1-p^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
-We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-p^{-1}$.\\
-Since $v_1,v_2,v_3,v_4\geq{0}$, we consider the domain of integration $G^{+}(K)$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
+Constraint $m_{1,5}$ and $m_{3,6}$ together imply that $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Considering the constraint $v_{11}+v_{22}\geq-(v_2+v_3+\delta)$, we check that this is already implied by $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Thus, we integrate by $a_{11}$ under this constraint, where $a_{11}$ depends on $v_1,v_2,v_3,v_4$, to obtain:
+\[\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\qp^{3a_1+6a_2+7a_3+3a_4+\delta}\qp^{\gamma}(1+\alpha(1-\qp^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
+We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-\qp^{-1}$.\\
+Since $v_1,v_2,v_3,v_4\geq0$, we consider the domain of integration $G^+(K)$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
 \begin{enumerate}
     \item $\delta=\min\{v_1,v_4\},\tilde\delta=\max\{v_1,v_4\}$.
     \item $\beta=\min\{v_1,v_3\}$.
