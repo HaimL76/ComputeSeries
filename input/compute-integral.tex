@@ -1124,10 +1124,10 @@ But since $v_1,v_2,v_3,v_4\geq{0}$, then $x\geq-(v_1+v_2+v_3)\implies{x}\geq-(v_
 \subsubsection{Integration by $b_{12},b_{22},b_{31},b_{41}$}
 By the listed constraints we obtain the measures:
 \begin{flalign*}
-\mu(b_{12})&=p^{v_2+v_3+v_4}.&\\
-\mu(b_{22})&=p^{v_2+v_3+v_4}.&\\
-\mu(b_{31})&=p^{v_1+v_2+v_3}.&\\
-\mu(b_{41})&=p^{v_1+v_2+v_3}.&\\
+\mu(b_{12})&=\qp^{v_2+v_3+v_4}.&\\
+\mu(b_{22})&=\qp^{v_2+v_3+v_4}.&\\
+\mu(b_{31})&=\qp^{v_1+v_2+v_3}.&\\
+\mu(b_{41})&=\qp^{v_1+v_2+v_3}.&\\
 \end{flalign*}
 Hence we multiply our integral by these measures, to obtain:
 \[
@@ -1135,16 +1135,16 @@ Hence we multiply our integral by these measures, to obtain:
 \subsubsection{Integration by $b_{11}$}
 We observe that $b_{11}$ appears also in the following product matrix element:
 
-$m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_{p}.$
+$m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_{\qp}.$
 
 Hence we have:
 \begin{flalign*}
-b_{11}&\in{p^{-(v_1+v_2+v_3)}}&\\
-a_{11}a_{22}-b_{11}&\in{p^{-(v_2+v_3+v_4)}}\implies{b_{11}\in{a_{11}a_{22}+p^{-(v_2+v_3+v_4)}}}&
+b_{11}&\in\qp^{-(v_1+v_2+v_3)}&\\
+a_{11}a_{22}-b_{11}&\in\qp^{-(v_2+v_3+v_4)}\implies{b_{11}\in{a_{11}a_{22}+\qp^{-(v_2+v_3+v_4)}}}&
 \end{flalign*}
-Which means that $b_{11}\in{p^{-(v_1+v_2+v_3)}\mathbb{Z}_p}\cap\left(a_{11}a_{22}+p^{-(v_2+v_3+v_4)}\mathbb{Z}_p\right)$.
+Which means that $b_{11}\in\qp^{-(v_1+v_2+v_3)}\mathbb{Z}_{\qp}\cap\left(a_{11}a_{22}+\qp^{-(v_2+v_3+v_4)}\mathbb{Z}_{\qp}\right)$.
 
-We compute $\mu\left(p^{-(v_1+v_2+v_3)}\mathbb{Z}_p\cap\left(a_{11}a_{22}+p^{-(v_2+v_3+v_4)}\mathbb{Z}_p\right)\right)$, 
+We compute $\mu_{\qp}\left(\qp^{-(v_1+v_2+v_3)}\mathbb{Z}_{\qp}\cap\left(a_{11}a_{22}+\qp^{-(v_2+v_3+v_4)}\mathbb{Z}_{\qp}\right)\right)$, 
 
 the Haar measure of the intersection.
 
@@ -1162,10 +1162,10 @@ p^{-\max\{\alpha,\beta\}},&v_{\qp}(a_{11}a_{22})\geq\min\{\alpha,\beta\}. \\
 0,&v_{\qp}(a_{11}a_{22})<\min\{\alpha,\beta\}.
 \end{cases}
 \]
-But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\qp}(b_{11})=p^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
+But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\qp}(b_{11})=\qp^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
 \begin{align*}
-\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2v_1+4v_2+4v_3+2v_4}p^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
-=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}p^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
+\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\qp^{2v_1+4v_2+4v_3+2v_4}\qp^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
+=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\qp^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{align*}
 with the constraint $v_{\qp}(a_{11}a_{22})=v_{\qp}(a_{11})+v_{\qp}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
 We denote: $v_{11}:=v_{\qp}(a_{11})$, $v_{22}:=v_{\qp}(a_{22})$ and $\delta:=\min\{v_1,v_4\}$.
