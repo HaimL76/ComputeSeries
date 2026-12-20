@@ -1058,11 +1058,14 @@ y+p^\beta\mathbb{Z}_p,&\alpha\leq\min\{v_p(x-y),\beta\}\\
 \end{lemma}
 \begin{proof}
 Denote $z=x-y$.
-Suppose that $\beta\leq\min\{v_p(z),\alpha\}$, then $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\alpha\}\geq\beta\iff{w}\in{p}^\beta\mathbb{Z}_p$,
-thus $z+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p\iff{x}+p^\alpha\mathbb{Z}_p\subseteq{y}+p^\beta\mathbb{Z}_p$.
-Suppose that $\alpha\leq\min\{v_p(z),\beta\}$, then $w\in-z+p^\beta\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\beta\}\geq\alpha\iff{w}\in{p}^\alpha\mathbb{Z}_p$, thus $-z+p^\beta\mathbb{Z}_p\subseteq{p}^\alpha\mathbb{Z}_p\iff{y}+p^\beta\mathbb{Z}_p\subseteq{x}+p^\alpha\mathbb{Z}_p$.
-Now suppose that $v_p(z)<\min\{\alpha,\beta\}$, then $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\alpha\}=v_p(z)$, but since $v_p(z)<\alpha$, then by a property of non-Archimedean valuations, $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)=\min\{v_p(z),\alpha\}=v_p(z)<\beta\iff{w}\notin{p}^\beta\mathbb{Z}_p$.
-Conversely, $w\in-z+p^\beta\mathbb{Z}_p\iff{v}_p(w)=\min\{v_p(z),\beta\}=v_p(z)<\alpha\iff{w}\notin{p}^\alpha\mathbb{Z}_p$.
+Suppose that $\beta\leq\min\{v_p(z),\alpha\}$, then for every $r\in\mathbb{Q}_p$, we have that
+$v_p(r)\geq\alpha$ if and only if $r\in{p}^\alpha\mathbb{Z}_p$ if and only if there exists some $s\in\mathbb{Z}_p$ such that $r=p^\alpha{s}$.
+Hence, for every $w\in\mathbb{Q}_p$, we have that $w\in{z}+p^\alpha\mathbb{Z}_p$ if and only $w=z+p^\alpha{s}$, for some $s\in\mathbb{Z}_p$. But then, $v_p(w)=v_p(z+p^\alpha{s})\geq\min\{v_p(z),v_p(p^\alpha{s})\}=\min\{v_p(z),v_p(p^\alpha)+v_p(s)\}=\min\{v_p(z),\alpha+v_p(s)\}$.
+But $s\in\mathbb{Z}_p$ if and only if $v_p(s)\geq0$ if and only if $\alpha+v_p(s)\geq\alpha$, hence $v_p(w)\geq\min\{v_p(z),\alpha\}\geq\beta$, but $v_p(w)\geq\beta$ if and only if $w\in{p}^\beta\mathbb{Z}_p$,
+thus $z+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p$, which implies that ${x}+p^\alpha\mathbb{Z}_p\subseteq{y}+p^\beta\mathbb{Z}_p$.
+Suppose that $\alpha\leq\min\{v_p(z),\beta\}$, then we show exactly in the same way that $y+p^\beta\mathbb{Z}_p\subseteq{x}+p^\alpha\mathbb{Z}_p$.
+Now suppose that $v_p(z)<\min\{\alpha,\beta\}$, then $w\in{z}+p^\alpha\mathbb{Z}_p$ if and only if $v_p(w)\geq\min\{v_p(z),\alpha\}=v_p(z)$, but since $v_p(z)<\alpha$, then by a property of non-Archimedean valuations, $w\in{z}+p^\alpha\mathbb{Z}_p$ if and only if $v_p(w)=\min\{v_p(z),\alpha\}=v_p(z)<\beta$, but $v_p(w)<\beta$ if and only if $w\notin{p}^\beta\mathbb{Z}_p$.
+Conversely, $w\in-z+p^\beta\mathbb{Z}_p$ if and only if ${v}_p(w)=\min\{v_p(z),\beta\}=v_p(z)<\alpha$, but $w\notin{p}^\alpha\mathbb{Z}_p$.
 But all this shows that in this case, $\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\phi$.
 \end{proof}
 \begin{corollary}
