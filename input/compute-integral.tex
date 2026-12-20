@@ -9,6 +9,7 @@
 \usepackage{xfrac} % For \sfrac
 \usepackage{arydshln} % For \hdashline
 \usepackage{tikz-cd}
+\usepackage[a4paper, total={6in, 8in}]{geometry}
 
 \newtheorem{theorem}{Theorem}[subsection]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -1277,11 +1278,12 @@ Since $v_1,v_2,v_3,v_4\geq0$, we consider the domain of integration $G^+(K)$ onl
     \item $\epsilon=\min\{v_2,v_4\}$.
 \end{enumerate}
 Hence we need to break the orthant into eight separate cones, created by the $2^3=8$ different choices for these pairs of elements.
-For each of the eight orthants we have $\alpha=
+For each of the eight orthants we have 
+\[\alpha=
 \begin{cases}
 \epsilon,&\epsilon\leq{v_2+a_{11}+\tilde\delta}\iff{a_{11}}\geq{\epsilon-(v_2+\tilde\delta)}\\
 v_2+a_{11}+\tilde\delta,&\epsilon>{v_2+a_{11}+\tilde\delta}\iff{a_{11}}<{\epsilon-(v_2+\tilde\delta)}\\
-\end{cases}$,
+\end{cases},\]
 hence the point $a_{11}=\epsilon-(v_2+\tilde\delta)$ forms a phase transition of $\alpha$ from the fixed value $\epsilon$ into the descending arithmetic sequence $\epsilon-1,\epsilon-2,\dots,v_2-(v_2+\beta)+\tilde\delta=\tilde\delta-\beta$. However, if the $-v_2-\beta>\epsilon-v_2-\tilde\delta\iff-\beta>\epsilon-\tilde\delta\iff\tilde\delta>\epsilon+\beta$, the point of phase transition is out of range. This implies that when both $\tilde\delta\neq\epsilon$ and $\tilde\delta\neq\beta$, we need to break the orthant into two distinct cones, for $\tilde\delta\leq\epsilon+\beta$ and for $\tilde\delta>\epsilon+\beta$. But in case of either $\tilde\delta=\epsilon=v_4$ or $\tilde\delta=\beta=v_1$, then $\tilde\delta\leq\epsilon+\beta$ (because $\tilde\delta,\epsilon,\beta\geq{0}$), hence there is no phase transition for $\alpha$.
 We next show our full computation on all these cones.
 \subsection{Computation of the Integral on the Cones}
@@ -1300,28 +1302,28 @@ We also compute $\alpha=\min\{\epsilon,a_{11}+v_2+\tilde\delta\}=\begin{cases}
     v_2,&a_{11}\geq-v_1\\
     v_2-1,v_2-2,\dots,&-v_1-v_2\leq{a_{11}}<-v_1.
 \end{cases}$.\\
-Also, $p^{3a_1+6a_2+7a_3+3a_4+\delta}=p^{3a_1+6a_2+7a_3+4a_4}$.\\
+Also, $\qp^{3a_1+6a_2+7a_3+3a_4+\delta}=\qp^{3a_1+6a_2+7a_3+4a_4}$.\\
 We notice that $v_1\geq{v_4}>v_2\implies{v_1}>v_2\iff-v_2>-v_1$, and also that $v_2\geq{0}\iff-v_2\geq-v_2-v_1$, hence we break the integral into three:
 \begin{enumerate}
-    \item $a_{11}\geq-v_2>-v_1$\\
-    $p^{\gamma}=p^{\min\{a_{11}+v_2,0\}}=p^{\min\{\xi,0\}}$, where $\xi\geq{v_2-v_2=0}\implies{p^{\gamma}}=p^0=1$.\\
-    $\alpha=\min\{v_2,v_2+a_{11}+v_1\}=\min\{v_2,\xi\}$, where $\xi\geq{v_2-v_2+v_1=v_1}>v_2\implies\alpha=v_2$.\\
-    $\mu(a_{11})=\mu(p^{-v_2}\mathbb{Z}_p)=p^{-v_2}$.\\
+    \item $v_{11}\geq-v_2>-v_1$\\
+    $\qp^{\gamma}=\qp^{\min\{v_{11}+v_2,0\}}=\qp^{\min\{\xi,0\}}$, where $\xi\geq{v_2-v_2=0}\implies\qp^{\gamma}=\qp^0=1$.\\
+    $\alpha=\min\{v_2,v_2+v_{11}+v_1\}=\min\{v_2,\xi\}$, where $\xi\geq{v_2-v_2+v_1=v_1}>v_2\implies\alpha=v_2$.\\
+    $\mu(a_{11})=\mu(\qp^{-v_2}\mathbb{Z}_{\qp})=\qp^{-v_2}$.\\
     Putting all the above together yields the following integral:
 \begin{align*}
-\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+6v_2+7v_3+4v_4}p^{v_2}(1+v_2\varphi)=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+7v_2+7v_3+4v_4}(1+v_2\varphi).
+\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+4v_4}\qp^{v_2}(1+v_2\varphi)=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+7v_2+7v_3+4v_4}(1+v_2\varphi).
 \end{align*}
-\item $-v_1\leq{a_{11}}\leq-v_2-1$\\
-This means $a_{11}=-(v_2+i)$, where $1\leq{i}\leq{v_1}-v_2$.\\
-$p^{\gamma}=p^{\min\{v_2-(v_2+i),0\}}=p^{\min\{-i,0\}}$, but $i\geq{1}\iff-i\leq-1\implies{p^{\gamma}}=p^{-i}$, where $i$ is in the said range.\\
+\item $-v_1\leq{v}_{11}\leq-v_2-1$\\
+This means $v_{11}=-(v_2+i)$, where $1\leq{i}\leq{v_1}-v_2$.\\
+$\qp^{\gamma}=\qp^{\min\{v_2-(v_2+i),0\}}=\qp^{\min\{-i,0\}}$, but $i\geq{1}\iff-i\leq-1\implies\qp^{\gamma}=\qp^{-i}$, where $i$ is in the said range.\\
 $\alpha=\min\{v_2,v_2-(v_2+i)+v_1\}=\min\{v_2,v_1-i\}$, but $i\leq{v_1-v_2}\implies\alpha=\min\{v_2,\xi\}$, where $\xi\geq{v_1}-(v_1-v_2)=v_2\implies\alpha=v_2$.\\
-The measure $\mu(a_{11}=-(v_2+i))=\mu(p^{-(v_2+i)}\mathbb{Z}_p)-\mu(p^{-(v_2+i-1)}\mathbb{Z}_p)=p^{v_2+i}-p^{v_2+i-1}=p^{v_2+i}(1-p^{-1})=p^{v_2+i}\varphi$, hence
-\[p^{\gamma}\mu(a_{11})=\sum_{i=1}^{v_1-v_2}p^{-i}p^{v_2+i}\varphi=\sum_{i=1}^{v_1-v_2}p^{v_2}\varphi=(v_1-v_2)p^{v_2}\varphi.\]
+The measure $\mu(a_{11}=-(v_2+i))=\mu_{\qp}(\qp^{-(v_2+i)}\mathbb{Z}_{\qp})-\mu_{\qp}(\qp^{-(v_2+i-1)}\mathbb{Z}_{\qp})=\qp^{v_2+i}-\qp^{v_2+i-1}=\qp^{v_2+i}(1-\qp^{-1})=\qp^{v_2+i}\varphi$, hence
+\[\qp^{\gamma}\mu_{\qp}(a_{11})=\sum_{i=1}^{v_1-v_2}\qp^{-i}\qp^{v_2+i}\varphi=\sum_{i=1}^{v_1-v_2}\qp^{v_2}\varphi=(v_1-v_2)\qp^{v_2}\varphi.\]
 Thus, we have the following integral:
 \begin{align*}
-\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+6v_2+7v_3+4v_4}p^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}p^{3v_1+7v_2+7v_3+4v_4}(v_1-v_2)(\varphi+v_2\varphi^2).
+\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+4v_4}\qp^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+7v_2+7v_3+4v_4}(v_1-v_2)(\varphi+v_2\varphi^2).
 \end{align*}
 \item $-v_1-v_2\leq{a_{11}}\leq{-v_1-1}$\\
 This means $a_{11}=-(v_1+i)$, where $1\leq{i}\leq{v_2}$.\\
