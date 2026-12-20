@@ -1057,11 +1057,10 @@ y+p^\beta\mathbb{Z}_p,&\alpha\leq\min\{v_p(x-y),\beta\}\\
 \]
 \end{lemma}
 \begin{proof}
-Denote $z=x-y$. We notice that $\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\left(z+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p$.
+Denote $z=x-y$.
 Suppose that $\beta\leq\min\{v_p(z),\alpha\}$, then $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\alpha\}\geq\beta\iff{w}\in{p}^\beta\mathbb{Z}_p$,
 thus $z+p^\alpha\mathbb{Z}_p\subseteq{p}^\beta\mathbb{Z}_p\iff{x}+p^\alpha\mathbb{Z}_p\subseteq{y}+p^\beta\mathbb{Z}_p$.
-Suppose that $\alpha\leq\min\{v_p(z),\beta\}$, then $w\in{p}^\beta\mathbb{Z}_p\iff{v}_p(w)\geq\beta$.
-For the two possible orders, $\alpha\leq{v}_p(z)\leq\beta$ or $\alpha\leq\beta\leq{v}_p(z)$, we have that $v_p(w)\geq\beta\geq\alpha=\min\{v_p(z),\alpha\}\iff{w}\in{z}+p^\alpha\mathbb{Z}_p$, thus $p^\beta\mathbb{Z}_p\subseteq{z}+p^\alpha\mathbb{Z}_p\iff{y}+p^\beta\mathbb{Z}_p\subseteq{x}+p^\alpha\mathbb{Z}_p$.
+Suppose that $\alpha\leq\min\{v_p(z),\beta\}$, then $w\in-z+p^\beta\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\beta\}\geq\alpha\iff{w}\in{p}^\alpha\mathbb{Z}_p$, thus $-z+p^\beta\mathbb{Z}_p\subseteq{p}^\alpha\mathbb{Z}_p\iff{y}+p^\beta\mathbb{Z}_p\subseteq{x}+p^\alpha\mathbb{Z}_p$.
 Now suppose that $v_p(z)<\min\{\alpha,\beta\}$, then $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)\geq\min\{v_p(z),\alpha\}=v_p(z)$, but since $v_p(z)<\alpha$, then by a property of non-Archimedean valuations, $w\in{z}+p^\alpha\mathbb{Z}_p\iff{v}_p(w)=\min\{v_p(z),\alpha\}=v_p(z)<\beta\iff{w}\notin{p}^\beta\mathbb{Z}_p$, which implies that $\left(z+p^\alpha\mathbb{Z}_p\right)\cap{p}^\beta\mathbb{Z}_p=\left(x+p^\alpha\mathbb{Z}_p\right)\cap\left(y+p^\beta\mathbb{Z}_p\right)=\phi$.
 \end{proof}
 \begin{corollary}
