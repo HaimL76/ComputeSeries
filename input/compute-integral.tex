@@ -43,7 +43,7 @@
 
 \newcommand{\e}{\mathfrak{e}}
 \newcommand{\p}{r}
-\newcommand{\qp}{q_\mathfrak{p}}
+\newcommand{\q}{\mathfrak{q}}
 \newcommand{\LL}{\mathcal{L}}
 \newcommand{\Aut}{\text{Aut}}
 \newcommand{\rank}{\text{rank}}
@@ -817,7 +817,7 @@ where each $\mu_{\mathcal{N}_{i}}$ is Haar measure on $\mathcal{N}_{i}(\mathbb{Q
 
 \subsection{The Computation Algorithm}
 This decomposition gives us the following recipe for computing our integral:\\
-Denote by $v_i=v_{\qp}(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
+Denote by $v_i=v_{\q}(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
 \begin{enumerate}
     \item Set $\psi=|h|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^s=\prod_{i=1}^{n-1}p^{i(n-i)sv_i}$, the integrand function.
     \item Starting from $j=d$, fix the elements of $\mathcal{N}_k$ for all $k<j$ as constants, and compute the $p$-adic valuations of the elements of $\mathcal{N}_j$ as constrained by the valuations of the fixed constants.\\
@@ -1001,18 +1001,18 @@ Since the automorphism matrix of $L_{4,p}$ is of the form:
  & & & & & \lambda_1\lambda_1\lambda_1\\ 
 \end{bmatrix},\]
 then by rigidity, we compute the measure $\mu(b_i)$ for every $i\in\{1,2,3\}$ as the measure $\mu(\overline{b_i})$, where $\overline{b_i}\in\mathbb{Z}_p^f$.
-We denote $v_1:=v_{\qp}(\lambda_1)$, $v_2:=v_{\qp}(\lambda_2)$ and $v_3:=v_{\qp}(\lambda_3)$.
-Since $\det{M}$ is the product of the elements on the main diagonal, then we have that $|\det{M}|_p^s=|\lambda_1^3\lambda_2^4\lambda_3^3|_p^s=p^{-(3v_1+4v_2+3v_3)s}$.
-Since each component of $\overline{b_i}$ is greater or equal to $-v_{\qp}(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain:
-\[\int_{\underline\lambda,\underline{a}}p^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)}d\mu(\underline{a})d\mu(\underline{\lambda}).\]
+We denote $v_1:=v_{\q}(\lambda_1)$, $v_2:=v_{\q}(\lambda_2)$ and $v_3:=v_{\q}(\lambda_3)$.
+Since $\det{M}$ is the product of the elements on the main diagonal, then we have that $|\det{M}|_\q^s=|\lambda_1^3\lambda_2^4\lambda_3^3|_\q^s=\q^{-(3v_1+4v_2+3v_3)s}$.
+Since each component of $\overline{b_i}$ is greater or equal to $-v_{\q}(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain:
+\[\int_{\underline\lambda,\underline{a}}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)}d\mu(\underline{a})d\mu(\underline{\lambda}).\]
 Considering all the constraints of the $a$ variables, we multiply by 
-\[p^{-v_{\qp}(a_{11})-v_{\qp}(a_{12})-v_{\qp}(a_{21})-v_{\qp}(a_{22})-v_{\qp}(a_{31})}=p^{2(v_1+v_2)+2(v_2+v_3)+v_2+\min\{v_1,v_3\}}\]
+\[\q^{-v_{\q}(a_{11})-v_{\q}(a_{12})-v_{\q}(a_{21})-v_{\q}(a_{22})-v_{\q}(a_{31})}=\q^{2(v_1+v_2)+2(v_2+v_3)+v_2+\min\{v_1,v_3\}}\]
 to obtain:
 \begin{align*}
-\int_{\underline\lambda}p^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)=\\
-=\int_{\underline\lambda}p^{(3f+2-3s)v_1+(3f+5-4s)v_2+(3f+2-3s)v_3}p^{\min\{v_1,v_3\}}d\mu(\underline\lambda)\\
-=\int_{v_2\geq0}p^{(3f+5-4s)v_2}d\mu(v_2)\int_{(v_1,v_3)}p^{(3f+2-3s)v_1+(3f+2-3s)v_3}p^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)=\\
-=\frac{1}{1-p^{3f-4s}}\int_{(v_1,v_3)}p^{(3f+2-3s)v_1+(3f+2-3s+2)v_3}p^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)
+\int_{\underline\lambda}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)=\\
+=\int_{\underline\lambda}\q^{(3f+2-3s)v_1+(3f+5-4s)v_2+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(\underline\lambda)\\
+=\int_{v_2\geq0}\q^{(3f+5-4s)v_2}d\mu(v_2)\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)=\\
+=\frac{1}{1-\q^{3f-4s}}\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s+2)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)
 .
 \end{align*}
 To compute this integral, we need to consider three cases: 
@@ -1022,27 +1022,27 @@ To compute this integral, we need to consider three cases:
     \item $v_1=v_3$
 \end{enumerate}
 For the first case we transition $v_1\longmapsto{a}$ and $v_3-v_1\longmapsto{b}\Longrightarrow{v}_3\longmapsto{a}+b$, where $a,b\in\mathbb{Z}$, since they are differences of $p$-adic valuations.
-for this case, $\qp^{\min\{v_1,v_3\}}=\qp^{v_1}$, and we compute the integral as:
+for this case, $\q^{\min\{v_1,v_3\}}=\q^{v_1}$, and we compute the integral as:
 \begin{align*}
-\frac{1}{1-\qp^{3f+5-4s}}\sum_{a\geq0,b\geq1}\qp^{(3f+3-3s)a}\qp^{(3f+2-3s)(a+b)}=\\
-\frac{1}{1-\qp^{3f+5-4s}}\sum_{a\geq0}\qp^{(6f+5-6s)a}\sum_{b\geq1}\qp^{(3f+2-3s)b}=\\
-=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\frac{\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}.
+\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0,b\geq1}\q^{(3f+3-3s)a}\q^{(3f+2-3s)(a+b)}=\\
+\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0}\q^{(6f+5-6s)a}\sum_{b\geq1}\q^{(3f+2-3s)b}=\\
+=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\frac{\q^{3f+2-3s}}{1-\q^{3f+2-3s}}.
 \end{align*}
 The second case is symmetric, hence the result is identical.
 For the third case we have:
 \begin{align*}
-\frac{1}{1-\qp^{3f+5-4s}}\sum_{v_1=v_3\geq0}\qp^{(3f+3-3s)v_1}\qp^{(3f+2-3s)v_3}=\\
-\frac{1}{1-\qp^{3f+5-4s}}\sum_{v_1\geq0}p^{(6f+5-6s)v_1}=\\
-=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}.
+\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1=v_3\geq0}\q^{(3f+3-3s)v_1}\q^{(3f+2-3s)v_3}=\\
+\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1\geq0}p^{(6f+5-6s)v_1}=\\
+=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}.
 \end{align*}
 We sum up everything to obtain:
 \begin{align*}
-\zeta_{\LL_{5,\qp}}^{\wedge}(s)=\\
-&=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\left(\frac{2\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}+1\right)=\\
-&=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\left(\frac{2\qp^{3f+2-3s}+1-\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}\right)=\\
-&=\frac{1}{1-\qp^{3f+5-4s}}\cdot\frac{1}{1-\qp^{6f+5-6s}}\cdot\frac{1+\qp^{3f+2-3s}}{1-\qp^{3f+2-3s}}.
+\zeta_{\LL_{5,\q}}^{\wedge}(s)=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}}{1-\q^{3f+2-3s}}+1\right)=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}+1-\q^{3f+2-3s}}{1-\q^{3f+2-3s}}\right)=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\frac{1+\q^{3f+2-3s}}{1-\q^{3f+2-3s}}.
 \end{align*}
-Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L_{4,\mathfrak{p}}(\mathcal{O}_K)}^{\wedge}(s)$, the full computation of $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)$ depends on the structure of the ring of integers $\mathcal{O}_K$, and we observe that for $f=1$, that is $\mathcal{O}_K=\mathbb{Z}_p$, we have only one factor computed with $p$ instead of $\qp$, thus we obtain precisely the same function computed by Berman, as shown in \ref{zeta-functions}.
+Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L_{4,\mathfrak{p}}(\mathcal{O}_K)}^{\wedge}(s)$, the full computation of $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)$ depends on the structure of the ring of integers $\mathcal{O}_K$, and we observe that for $f=1$, that is $\mathcal{O}_K=\mathbb{Z}_p$, we have only one factor computed with $p$ instead of $\q$, thus we obtain precisely the same function computed by Berman, as shown in \ref{zeta-functions}.
 \section{The computation of $\zeta_{\LL_{5,p}}^{\wedge}(s)$}
 \subsection{Preliminaries}
 Before the integration itself, we hereby present a lemma:
@@ -1079,31 +1079,31 @@ p^{-\max\{\alpha,\beta\}},&v_p(x-y)\geq\min\{\alpha,\beta\}\\
 \end{cases}.
 \]
 \end{corollary}
-We want to integrate the function $\psi:=|\det{M}|_{\qp}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s$ over the monoid $G^+(K)$.
-We denote by $v_1:=v_{\qp}(\lambda_1),v_2:=v_{\qp}(\lambda_2),v_3:=v_{\qp}(\lambda_3),v_4:=v_{\qp}(\lambda_4)$ the $\qp$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
-We denote by $t:=\qp^{-s}$, where $s$ is the complex parameter of our zeta-function.
-And we denote by $\p:=\qp^f$ the variable that factors the measure of the $c$ variables, that is, the elements in the top-right block $M_{14}$ of $M$, along with the measures of the other variables.
+We want to integrate the function $\psi:=|\det{M}|_{\q}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\q}^s$ over the monoid $G^+(K)$.
+We denote by $v_1:=v_{\q}(\lambda_1),v_2:=v_{\q}(\lambda_2),v_3:=v_{\q}(\lambda_3),v_4:=v_{\q}(\lambda_4)$ the $\q$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
+We denote by $t:=\q^{-s}$, where $s$ is the complex parameter of our zeta-function.
+And we denote by $\p:=\q^f$ the variable that factors the measure of the $c$ variables, that is, the elements in the top-right block $M_{14}$ of $M$, along with the measures of the other variables.
 
 Thus:
 \begin{align*}
-\psi=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\qp}^s=\\
-&=(|\lambda_1|_{\qp}^4|\lambda_2|_{\qp}^6|\lambda_3|_{\qp}^6|\lambda_4|_{\qp}^4)^s=\\
-&=(\qp^{-v_1})^{4s}(\qp^{-v_2})^{6s}(\qp^{-v_3})^{6s}(\qp^{-v_4})^{4s}=\\
-&=(\qp^{-s})^{4v_1}(\qp^{-s})^{6v_2}(\qp^{-s})^{6v_3}(\qp^{-s})^{4v_4}=\\
+\psi=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\q}^s=\\
+&=(|\lambda_1|_{\q}^4|\lambda_2|_{\q}^6|\lambda_3|_{\q}^6|\lambda_4|_{\q}^4)^s=\\
+&=(\q^{-v_1})^{4s}(\q^{-v_2})^{6s}(\q^{-v_3})^{6s}(\q^{-v_4})^{4s}=\\
+&=(\q^{-s})^{4v_1}(\q^{-s})^{6v_2}(\q^{-s})^{6v_3}(\q^{-s})^{4v_4}=\\
 &=t^{4v_1}t^{6v_2}t^{6v_3}t^{4v_4}.
 \end{align*}
 Now we need to define our domain of integration, and calculate its Haar measure. Since we are computing a $p$-adic integral, we multiply the function to integrate by the domain measure, the result being our desired integral.\\ 
 \subsection{Computation of constraints on $c_1,c_2,c_3,c_4$}
 We compute the constraints on $c_1,c_2,c_3,c_4$ by considering the following product matrix elements:
 \begin{flalign*}
-m_{1,10}&=c_1\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_1\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_1)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{2,10}&=c_2\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_2\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_2)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{3,10}&=c_3\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_3\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_3)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{4,10}&=c_4\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\qp}(c_4\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\qp}(c_4)+v_1+v_2+v_3+v_4\geq{0}}&
+m_{1,10}&=c_1\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_1\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_1)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{2,10}&=c_2\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_2\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_2)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{3,10}&=c_3\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_3\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_3)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{4,10}&=c_4\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_4\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_4)+v_1+v_2+v_3+v_4\geq{0}}&
 \end{flalign*}
 Hence we obtain the following constraints:
 \begin{align*}
-v_{\qp}(c_1),v_{\qp}(c_2),v_{\qp}(c_3),v_{\qp}(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
+v_{\q}(c_1),v_{\q}(c_2),v_{\q}(c_3),v_{\q}(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
 \implies\mu(c_1),\mu(c_2),\mu(c_3),\mu(c_4)=\p^{v_1+v_2+v_3+v_4}.
 \end{align*}
 Hence we multiply our integral $4$ times by the same measure $\p^{v_1+v_2+v_3+v_4}$, to obtain:
@@ -1129,10 +1129,10 @@ But since $v_1,v_2,v_3,v_4\geq{0}$, then $x\geq-(v_1+v_2+v_3)\implies{x}\geq-(v_
 \subsubsection{Integration by $b_{12},b_{22},b_{31},b_{41}$}
 By the listed constraints we obtain the measures:
 \begin{flalign*}
-\mu(b_{12})&=\qp^{v_2+v_3+v_4}.&\\
-\mu(b_{22})&=\qp^{v_2+v_3+v_4}.&\\
-\mu(b_{31})&=\qp^{v_1+v_2+v_3}.&\\
-\mu(b_{41})&=\qp^{v_1+v_2+v_3}.&\\
+\mu(b_{12})&=\q^{v_2+v_3+v_4}.&\\
+\mu(b_{22})&=\q^{v_2+v_3+v_4}.&\\
+\mu(b_{31})&=\q^{v_1+v_2+v_3}.&\\
+\mu(b_{41})&=\q^{v_1+v_2+v_3}.&\\
 \end{flalign*}
 Hence we multiply our integral by these measures, to obtain:
 \[
@@ -1140,16 +1140,16 @@ Hence we multiply our integral by these measures, to obtain:
 \subsubsection{Integration by $b_{11}$}
 We observe that $b_{11}$ appears also in the following product matrix element:
 
-$m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_{\qp}.$
+$m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_{\q}.$
 
 Hence we have:
 \begin{flalign*}
-b_{11}&\in\qp^{-(v_1+v_2+v_3)}&\\
-a_{11}a_{22}-b_{11}&\in\qp^{-(v_2+v_3+v_4)}\implies{b_{11}\in{a_{11}a_{22}+\qp^{-(v_2+v_3+v_4)}}}&
+b_{11}&\in\q^{-(v_1+v_2+v_3)}&\\
+a_{11}a_{22}-b_{11}&\in\q^{-(v_2+v_3+v_4)}\implies{b_{11}\in{a_{11}a_{22}+\q^{-(v_2+v_3+v_4)}}}&
 \end{flalign*}
-Which means that $b_{11}\in\qp^{-(v_1+v_2+v_3)}\mathbb{Z}_{\qp}\cap\left(a_{11}a_{22}+\qp^{-(v_2+v_3+v_4)}\mathbb{Z}_{\qp}\right)$.
+Which means that $b_{11}\in\q^{-(v_1+v_2+v_3)}\mathbb{Z}_{\q}\cap\left(a_{11}a_{22}+\q^{-(v_2+v_3+v_4)}\mathbb{Z}_{\q}\right)$.
 
-We compute $\mu_{\qp}\left(\qp^{-(v_1+v_2+v_3)}\mathbb{Z}_{\qp}\cap\left(a_{11}a_{22}+\qp^{-(v_2+v_3+v_4)}\mathbb{Z}_{\qp}\right)\right)$, 
+We compute $\mu_{\q}\left(\q^{-(v_1+v_2+v_3)}\mathbb{Z}_{\q}\cap\left(a_{11}a_{22}+\q^{-(v_2+v_3+v_4)}\mathbb{Z}_{\q}\right)\right)$, 
 
 the Haar measure of the intersection.
 
@@ -1161,33 +1161,33 @@ Denote:
 &\beta=-(v_1+v_2+v_3).
 \end{align*}
 Then by \ref{cor:intersection-measure}, we have that:
-\[\mu_{\qp}(b_{11})=
+\[\mu_{\q}(b_{11})=
 \begin{cases}
-p^{-\max\{\alpha,\beta\}},&v_{\qp}(a_{11}a_{22})\geq\min\{\alpha,\beta\}. \\
-0,&v_{\qp}(a_{11}a_{22})<\min\{\alpha,\beta\}.
+p^{-\max\{\alpha,\beta\}},&v_{\q}(a_{11}a_{22})\geq\min\{\alpha,\beta\}. \\
+0,&v_{\q}(a_{11}a_{22})<\min\{\alpha,\beta\}.
 \end{cases}
 \]
-But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\qp}(b_{11})=\qp^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
+But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\q}(b_{11})=\q^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
 \begin{align*}
-\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\qp^{2v_1+4v_2+4v_3+2v_4}\qp^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
-=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\qp^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
+\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
+=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{align*}
-with the constraint $v_{\qp}(a_{11}a_{22})=v_{\qp}(a_{11})+v_{\qp}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
-We denote: $v_{11}:=v_{\qp}(a_{11})$, $v_{22}:=v_{\qp}(a_{22})$ and $\delta:=\min\{v_1,v_4\}$.
+with the constraint $v_{\q}(a_{11}a_{22})=v_{\q}(a_{11})+v_{\q}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
+We denote: $v_{11}:=v_{\q}(a_{11})$, $v_{22}:=v_{\q}(a_{22})$ and $\delta:=\min\{v_1,v_4\}$.
 \subsection{Computation of constraints on the $a$ elements}
 We have the following constraints:
 \begin{flalign*}
-m_{1,5}&=a_{11}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\qp}(a_{11}\lambda_1\lambda_2)\geq{0}}\implies{a_{11}}\geq-(v_1+v_2)&\\
-m_{2,5}&=a_{21}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\qp}(a_{21}\lambda_1\lambda_2)\geq{0}}\implies{v_{\qp}(a_{21})}\geq-(v_1+v_2)&\\
-m_{2,6}&=a_{22}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{22}\lambda_2\lambda_3)\geq{0}}\implies{a_{22}}\geq-(v_2+v_3)&\\
-m_{3,6}&=-a_{11}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{11}\lambda_2\lambda_3)\geq{0}}\implies{a_{11}}\geq-(v_2+v_3)&\\
-m_{3,7}&=a_{33}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{33}\lambda_3\lambda_4)\geq{0}}\implies{v_{\qp}(a_{33})}\geq-(v_3+v_4)&\\
-m_{4,7}&=-a_{22}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{22}\lambda_3\lambda_4)\geq{0}}\implies{a_{22}}\geq-(v_3+v_4)&\\
-m_{7,9}&=-a_{11}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(-a_{11}\lambda_2\lambda_3\lambda_4)}\geq{0}\implies{v_{\qp}}(-a_{11})=a_{11}\geq-(v_2+v_3+v_4)&\\
-m_{5,8}&=a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{22}\lambda_1\lambda_2\lambda_3)}\geq{0}\implies{v_{\qp}}(a_{22})\geq-(v_1+v_2+v_3)&\\
-m_{6,10}&=-a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{v_{\qp}(a_{21})+v_{\qp}(a_{33})}\geq-(v_1+v_2+v_3+v_4)\\
-m_{2,8}&=a_{21}a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\qp}(a_{21}a_{22}\lambda_1\lambda_2\lambda_3)\geq{0}}\implies{a_{22}+v_{\qp}(a_{21})}\geq-(v_1+v_2+v_3)&\\
-m_{3,9}&=-a_{11}a_{33}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\qp}(a_{11}a_{33}\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{a_{11}+v_{\qp}(a_{33})}\geq-(v_2+v_3+v_4)&\\
+m_{1,5}&=a_{11}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\q}(a_{11}\lambda_1\lambda_2)\geq{0}}\implies{a_{11}}\geq-(v_1+v_2)&\\
+m_{2,5}&=a_{21}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\q}(a_{21}\lambda_1\lambda_2)\geq{0}}\implies{v_{\q}(a_{21})}\geq-(v_1+v_2)&\\
+m_{2,6}&=a_{22}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{22}\lambda_2\lambda_3)\geq{0}}\implies{a_{22}}\geq-(v_2+v_3)&\\
+m_{3,6}&=-a_{11}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{11}\lambda_2\lambda_3)\geq{0}}\implies{a_{11}}\geq-(v_2+v_3)&\\
+m_{3,7}&=a_{33}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{33}\lambda_3\lambda_4)\geq{0}}\implies{v_{\q}(a_{33})}\geq-(v_3+v_4)&\\
+m_{4,7}&=-a_{22}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{22}\lambda_3\lambda_4)\geq{0}}\implies{a_{22}}\geq-(v_3+v_4)&\\
+m_{7,9}&=-a_{11}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(-a_{11}\lambda_2\lambda_3\lambda_4)}\geq{0}\implies{v_{\q}}(-a_{11})=a_{11}\geq-(v_2+v_3+v_4)&\\
+m_{5,8}&=a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{22}\lambda_1\lambda_2\lambda_3)}\geq{0}\implies{v_{\q}}(a_{22})\geq-(v_1+v_2+v_3)&\\
+m_{6,10}&=-a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{v_{\q}(a_{21})+v_{\q}(a_{33})}\geq-(v_1+v_2+v_3+v_4)\\
+m_{2,8}&=a_{21}a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{21}a_{22}\lambda_1\lambda_2\lambda_3)\geq{0}}\implies{a_{22}+v_{\q}(a_{21})}\geq-(v_1+v_2+v_3)&\\
+m_{3,9}&=-a_{11}a_{33}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{11}a_{33}\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{a_{11}+v_{\q}(a_{33})}\geq-(v_2+v_3+v_4)&\\
 \end{flalign*}
 We notice that the constraint $m_{6,10}$ is already implied by the constraints $m_{2,5}$ and $m_{3,7}$.
 \subsubsection{Computation of constraints on $a_{21}$ and $a_{33}$}
@@ -1195,41 +1195,41 @@ We notice that the constraint $m_{6,10}$ is already implied by the constraints $
 \paragraph{Integration by $a_{33}$}
 We integrate by $a_{33}$ considering $a_{11}$ as a constant. We have the following constraints:
 \begin{enumerate}
-    \item $v_{\qp}(a_{33})\geq-v_3-v_4$.
-\item $v_{\qp}(a_{33})\geq-a_{11}-v_2-v_3-v_4$.
+    \item $v_{\q}(a_{33})\geq-v_3-v_4$.
+\item $v_{\q}(a_{33})\geq-a_{11}-v_2-v_3-v_4$.
 \end{enumerate}
 But $-a_{11}-v_2-v_3-v_4\geq{-v_3-v_4}\iff{-a_{11}-v_2}\geq{0}\iff{a_{11}\leq-v_2\leq{0}}$.
 
 And $-a_{11}-v_2-v_3-v_4<{-v_3-v_4}\iff{-a_{11}-v_2}<{0}\iff{a_{11}>-v_2}$.
 
-Hence, $v_{\qp}(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply out integral by $\mu(a_{33})$, to obtain:
+Hence, $v_{\q}(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply out integral by $\mu(a_{33})$, to obtain:
 \begin{align*}
-\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}\qp^{2v_1+5v_2+5v_3+2v_4+\delta}\qp^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}=\\
-=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}\qp^{2v_1+5v_2+6v_3+3v_4+\delta}\qp^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}.
+\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\delta}\q^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}=\\
+=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}.
 \end{align*}
 We denote: $\gamma=\min\{0,v_2+a_{11}\}$.
 \paragraph{Integration by $a_{21}$}
 We integrate by $a_{21}$ considering $a_{22}$ as a constant. We have the following constraints:
 \begin{enumerate}
-\item $v_{\qp}(a_{21})\geq-v_1-v_2$.
-    \item $v_{\qp}(a_{21})\geq-a_{22}-v_1-v_2-v_3$.
+\item $v_{\q}(a_{21})\geq-v_1-v_2$.
+    \item $v_{\q}(a_{21})\geq-a_{22}-v_1-v_2-v_3$.
     \end{enumerate}
 But $-a_{22}-v_1-v_2-v_3\geq{-v_1-v_2}\iff{-a_{22}-v_3}\geq{0}\iff{a_{22}\leq-v_3\leq{0}}$.
 
 And $-a_{22}-v_1-v_2-v_3<{-v_1-v_2}\iff{-a_{22}-v_3}<{0}\iff{a_{22}>-v_3}$.
 
-And hence, $v_{\qp}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu_{\qp}(a_{21})$, to obtain:
+And hence, $v_{\q}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu_{\q}(a_{21})$, to obtain:
 \begin{align*}
-\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\qp^{2v_1+5v_2+6v_3+3v_4+\delta}\qp^{v_1+v_2+\min\{0,v_3+a_{22}\}}\qp^{\gamma}d\mu(\underline\lambda)}{d\mu(a_{11})\mu(a_{22})}=\\
-=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\qp^{\gamma}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})}.
+\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{v_1+v_2+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)}{d\mu(a_{11})\mu(a_{22})}=\\
+=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\q^{\gamma}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})}.
 \end{align*}
 We denote: $\beta=\min\{0,v_3+a_{22}\}$.
 \subsubsection{Computation of constraints on $a_{11}$ and $a_{22}$}
 As seen above, we have the constraint 
 $m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p$, which implies after previous computation that \\
-$v_{\qp}(a_{11}a_{22}-b_{11})\geq-(v_2+v_3+\min\{v_1,v_4\})$ if \\
-$v_{\qp}({a_{11})+v_{\qp}(a_{22}})\geq-(v_2+v_3+\max\{v_1,v_4\})\implies$ \\
-$\implies{v_{\qp}}(a_{22})\geq-(a_{11}+v_2+v_3+\max\{v_1,v_4\})$.
+$v_{\q}(a_{11}a_{22}-b_{11})\geq-(v_2+v_3+\min\{v_1,v_4\})$ if \\
+$v_{\q}({a_{11})+v_{\q}(a_{22}})\geq-(v_2+v_3+\max\{v_1,v_4\})\implies$ \\
+$\implies{v_{\q}}(a_{22})\geq-(a_{11}+v_2+v_3+\max\{v_1,v_4\})$.
 
 Hence, to compute the integral we consider $a_{11}$ as constant, and we integrate by $a_{22}$.
 \paragraph{Integration by $a_{22}$}
@@ -1237,12 +1237,12 @@ The constraints $m_{2,6}$ and $m_{4,7}$ together imply that $v_{22}\geq\max\{-(v
 
 hence, we have the following constraints:
 \begin{enumerate}
-    \item $v_{22}\geq-(v_{\qp}(a_{11}+v_2+v_3+\max\{v_1,v_4\})$
+    \item $v_{22}\geq-(v_{\q}(a_{11}+v_2+v_3+\max\{v_1,v_4\})$
     \item $v_{22}\geq-(v_3+\min\{v_2,v_4\})$
 \end{enumerate}
 Hence, $a_{22}\geq-(v_3+\min\{\min\{v_2,v_4\},a_{11}+v_2+\max\{v_1,v_4\}\})=$ \\
 $=-(v_3+\min\{v_2,v_4,a_{11}+v_2+\max\{v_1,v_4\}\})$.
-We denote $\alpha=\min\{v_2,v_4,a_{11}+v_2+\max\{v_1,v_4\}\}$, and we integrate the expression that is dependent on $v_{22}$ found above, that is, the measure $\mu_{\qp}(a_{21})=\qp^{\min\{0,v_3+a_{22}\}}$:
+We denote $\alpha=\min\{v_2,v_4,a_{11}+v_2+\max\{v_1,v_4\}\}$, and we integrate the expression that is dependent on $v_{22}$ found above, that is, the measure $\mu_{\q}(a_{21})=\q^{\min\{0,v_3+a_{22}\}}$:
 \[\int_{v_{22}\geq-(v_3+\alpha)}p^{\min\{0,v_3+a_{22}\}}.\]
 \[
 \beta=\begin{cases}
@@ -1250,27 +1250,27 @@ We denote $\alpha=\min\{v_2,v_4,a_{11}+v_2+\max\{v_1,v_4\}\}$, and we integrate 
     v_3+a_{22},&v_3+a_{22}<{0}\iff{a_{22}}<{-v_3}\iff\alpha<{0}
 \end{cases}
 \]
-Hence $\qp^{v_3+(-(v_3+\alpha))}=\qp^{-\alpha}\leq\qp^{\beta}\leq\qp^0=1$.
+Hence $\q^{v_3+(-(v_3+\alpha))}=\q^{-\alpha}\leq\q^{\beta}\leq\q^0=1$.
 
-We compute all the possible values for $\qp^{\beta}$ and $\mu(a_{22})$:
+We compute all the possible values for $\q^{\beta}$ and $\mu(a_{22})$:
 
 \[\begin{matrix}
-v_{22}\geq{-v_3}&\qp^{\beta}=\qp^{\min\{0,\geq({v_3}-v_3)\}}=\qp^0=1&\mu_{\qp}(a_{22})=\qp^{v_3}\\
-v_{22}={-(v_3+1)}&\qp^{\beta}=\qp^{\min\{0,v_3-(v_3+1)\}}=\qp^{-1}&\mu_{\qp}(a_{22})=\qp^{v_3+1}-\qp^{v_3}=\qp^{v_3+1}(1-\qp^{-1})\\
-v_{22}={-(v_3+2)}&\qp^{\beta}=\qp^{\min\{0,v_3-(v_3+2)\}}=\qp^{-2}&\mu_{\qp}(a_{22})=\qp^{v_3+2}-\qp^{v_3}=\qp^{v_3+2}(1-\qp^{-1})\\
+v_{22}\geq{-v_3}&\q^{\beta}=\q^{\min\{0,\geq({v_3}-v_3)\}}=\q^0=1&\mu_{\q}(a_{22})=\q^{v_3}\\
+v_{22}={-(v_3+1)}&\q^{\beta}=\q^{\min\{0,v_3-(v_3+1)\}}=\q^{-1}&\mu_{\q}(a_{22})=\q^{v_3+1}-\q^{v_3}=\q^{v_3+1}(1-\q^{-1})\\
+v_{22}={-(v_3+2)}&\q^{\beta}=\q^{\min\{0,v_3-(v_3+2)\}}=\q^{-2}&\mu_{\q}(a_{22})=\q^{v_3+2}-\q^{v_3}=\q^{v_3+2}(1-\q^{-1})\\
 \vdots&\vdots&\vdots\\
-v_{22}={-(v_3+\alpha)}&\qp^{\beta}=\qp^{\min\{0,v_3-(v_3+\alpha)\}}=\qp^{-\alpha}&\mu_{\qp}(a_{22})=\qp^{v_3+\alpha}-\qp^{v_3+\alpha-1}=\qp^{v_3+\alpha}(1-\qp^{-1})\\
+v_{22}={-(v_3+\alpha)}&\q^{\beta}=\q^{\min\{0,v_3-(v_3+\alpha)\}}=\q^{-\alpha}&\mu_{\q}(a_{22})=\q^{v_3+\alpha}-\q^{v_3+\alpha-1}=\q^{v_3+\alpha}(1-\q^{-1})\\
 \end{matrix}\]
 All this yields the polynomial: 
-\[\qp^{v_3}+\sum_{i=1}^{\alpha}\qp^{-i}\qp^{v_3+i}(1-\qp^{-1})=\qp^3+\alpha\qp^{v_3}(1-\qp^{-1})=\qp^{v_3}(1+\alpha(1-\qp^{-1})),\] hence we multiply our integral by $\mu(a_{22})$, to obtain:
+\[\q^{v_3}+\sum_{i=1}^{\alpha}\q^{-i}\q^{v_3+i}(1-\q^{-1})=\q^3+\alpha\q^{v_3}(1-\q^{-1})=\q^{v_3}(1+\alpha(1-\q^{-1})),\] hence we multiply our integral by $\mu(a_{22})$, to obtain:
 \begin{align*}
-\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+6v_3+3v_4+\delta}\qp^{\gamma}\qp^{v_3}(1+\alpha(1-\qp^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}=\\
-=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+3v_4+\delta}\qp^{\gamma}(1+\alpha(1-\qp^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}.
+\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta}\q^{\gamma}\q^{v_3}(1+\alpha(1-\q^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}=\\
+=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+3v_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}.
 \end{align*}
 \paragraph{Integration by $a_{11}$}
 Constraint $m_{1,5}$ and $m_{3,6}$ together imply that $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Considering the constraint $v_{11}+v_{22}\geq-(v_2+v_3+\delta)$, we check that this is already implied by $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Thus, we integrate by $a_{11}$ under this constraint, where $a_{11}$ depends on $v_1,v_2,v_3,v_4$, to obtain:
-\[\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\qp^{3a_1+6a_2+7a_3+3a_4+\delta}\qp^{\gamma}(1+\alpha(1-\qp^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
-We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-\qp^{-1}$.\\
+\[\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3a_1+6a_2+7a_3+3a_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
+We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-\q^{-1}$.\\
 Since $v_1,v_2,v_3,v_4\geq0$, we consider the domain of integration $G^+(K)$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
 \begin{enumerate}
     \item $\delta=\min\{v_1,v_4\},\tilde\delta=\max\{v_1,v_4\}$.
@@ -1302,44 +1302,44 @@ We also compute $\alpha=\min\{\epsilon,a_{11}+v_2+\tilde\delta\}=\begin{cases}
     v_2,&a_{11}\geq-v_1\\
     v_2-1,v_2-2,\dots,&-v_1-v_2\leq{a_{11}}<-v_1.
 \end{cases}$.\\
-Also, $\qp^{3a_1+6a_2+7a_3+3a_4+\delta}=\qp^{3a_1+6a_2+7a_3+4a_4}$.\\
+Also, $\q^{3a_1+6a_2+7a_3+3a_4+\delta}=\q^{3a_1+6a_2+7a_3+4a_4}$.\\
 We notice that $v_1\geq{v_4}>v_2\implies{v_1}>v_2\iff-v_2>-v_1$, and also that $v_2\geq{0}\iff-v_2\geq-v_2-v_1$, hence we break the integral into three:
 \begin{enumerate}
     \item $v_{11}\geq-v_2>-v_1$\\
-    $\qp^{\gamma}=\qp^{\min\{v_{11}+v_2,0\}}=\qp^{\min\{\xi,0\}}$, where $\xi\geq{v_2-v_2=0}\implies\qp^{\gamma}=\qp^0=1$.\\
+    $\q^{\gamma}=\q^{\min\{v_{11}+v_2,0\}}=\q^{\min\{\xi,0\}}$, where $\xi\geq{v_2-v_2=0}\implies\q^{\gamma}=\q^0=1$.\\
     $\alpha=\min\{v_2,v_2+v_{11}+v_1\}=\min\{v_2,\xi\}$, where $\xi\geq{v_2-v_2+v_1=v_1}>v_2\implies\alpha=v_2$.\\
-    $\mu(a_{11})=\mu(\qp^{-v_2}\mathbb{Z}_{\qp})=\qp^{-v_2}$.\\
+    $\mu(a_{11})=\mu(\q^{-v_2}\mathbb{Z}_{\q})=\q^{-v_2}$.\\
     Putting all the above together yields the following integral:
 \begin{align*}
-\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+4v_4}\qp^{v_2}(1+v_2\varphi)=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+7v_2+7v_3+4v_4}(1+v_2\varphi).
+\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}(1+v_2\varphi)=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(1+v_2\varphi).
 \end{align*}
 \item $-v_1\leq{v}_{11}\leq-v_2-1$\\
 This means $v_{11}=-(v_2+i)$, where $1\leq{i}\leq{v_1}-v_2$.\\
-$\qp^{\gamma}=\qp^{\min\{v_2-(v_2+i),0\}}=\qp^{\min\{-i,0\}}$, but $i\geq{1}\iff-i\leq-1\implies\qp^{\gamma}=\qp^{-i}$, where $i$ is in the said range.\\
+$\q^{\gamma}=\q^{\min\{v_2-(v_2+i),0\}}=\q^{\min\{-i,0\}}$, but $i\geq{1}\iff-i\leq-1\implies\q^{\gamma}=\q^{-i}$, where $i$ is in the said range.\\
 $\alpha=\min\{v_2,v_2-(v_2+i)+v_1\}=\min\{v_2,v_1-i\}$, but $i\leq{v_1-v_2}\implies\alpha=\min\{v_2,\xi\}$, where $\xi\geq{v_1}-(v_1-v_2)=v_2\implies\alpha=v_2$.\\
-The measure $\mu(a_{11}=-(v_2+i))=\mu_{\qp}(\qp^{-(v_2+i)}\mathbb{Z}_{\qp})-\mu_{\qp}(\qp^{-(v_2+i-1)}\mathbb{Z}_{\qp})=\qp^{v_2+i}-\qp^{v_2+i-1}=\qp^{v_2+i}(1-\qp^{-1})=\qp^{v_2+i}\varphi$, hence
-\[\qp^{\gamma}\mu_{\qp}(a_{11})=\sum_{i=1}^{v_1-v_2}\qp^{-i}\qp^{v_2+i}\varphi=\sum_{i=1}^{v_1-v_2}\qp^{v_2}\varphi=(v_1-v_2)\qp^{v_2}\varphi.\]
+The measure $\mu(a_{11}=-(v_2+i))=\mu_{\q}(\q^{-(v_2+i)}\mathbb{Z}_{\q})-\mu_{\q}(\q^{-(v_2+i-1)}\mathbb{Z}_{\q})=\q^{v_2+i}-\q^{v_2+i-1}=\q^{v_2+i}(1-\q^{-1})=\q^{v_2+i}\varphi$, hence
+\[\q^{\gamma}\mu_{\q}(a_{11})=\sum_{i=1}^{v_1-v_2}\q^{-i}\q^{v_2+i}\varphi=\sum_{i=1}^{v_1-v_2}\q^{v_2}\varphi=(v_1-v_2)\q^{v_2}\varphi.\]
 Thus, we have the following integral:
 \begin{align*}
-\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+4v_4}\qp^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+7v_2+7v_3+4v_4}(v_1-v_2)(\varphi+v_2\varphi^2).
+\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_1-v_2)(\varphi+v_2\varphi^2).
 \end{align*}
 \item $-v_1-v_2\leq{a_{11}}\leq{-v_1-1}$\\
 This means $a_{11}=-(v_1+i)$, where $1\leq{i}\leq{v_2}$.\\
-$v_1>v_2\iff{v_2-v_1<0}$ and $i\geq{1}$ imply that $v_2-(v_1-i)<0\implies\qp^{\gamma}=\qp^{v_2-(v_1+i)}$, for all $i$ in the said range.\\
-$\mu(a_{11})=\qp^{v_1+i}-\qp^{v_1+i-1}=\qp^{v_1+i}(1-\qp^{-1})$.
+$v_1>v_2\iff{v_2-v_1<0}$ and $i\geq{1}$ imply that $v_2-(v_1-i)<0\implies\q^{\gamma}=\q^{v_2-(v_1+i)}$, for all $i$ in the said range.\\
+$\mu(a_{11})=\q^{v_1+i}-\q^{v_1+i-1}=\q^{v_1+i}(1-\q^{-1})$.
 $\alpha=\min\{v_2,v_2-(v_1+i)+v_1\}=\min\{v_2,v_2-i\}$, but $i\geq{1}\implies\alpha=v_2-i$, where $i$ is in the said range. This means that at $a_{11}=-v_1-1$ we have a phase transition for $\alpha$.
 All the above yields the integral:
 \begin{align*}
-\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+4v_4}\sum_{i=1}^{v_2}\qp^{v_2-(v_1+i)}\qp^{v_1+i}\varphi(1+(v_2-i)\varphi)\right]=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\qp^{3v_1+6v_2+7v_3+4v_4}\qp^{v_2}\varphi\sum_{i=1}^{v_2}(1+(v_2-i)\varphi)\right]=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+7v_2+7v_3+4v_4}\varphi(v_2+v_2^2\varphi-\sum_{i=1}^{v_2}i\varphi)=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\qp^{3v_1+7v_2+7v_3+4v_4}(v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2).
+\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\sum_{i=1}^{v_2}\q^{v_2-(v_1+i)}\q^{v_1+i}\varphi(1+(v_2-i)\varphi)\right]=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}\varphi\sum_{i=1}^{v_2}(1+(v_2-i)\varphi)\right]=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}\varphi(v_2+v_2^2\varphi-\sum_{i=1}^{v_2}i\varphi)=\\
+=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2).
 \end{align*}
 \end{enumerate}
 Thus, our integral for case $1$ is the sum of the above three integrals.\\
-We denote $\omega_1=\qp^{4v_1+7v_2+7v_3+3v_4}$ and $\omega_4=\qp^{3v_1+7v_2+7v_3+4v_4}$.\\
+We denote $\omega_1=\q^{4v_1+7v_2+7v_3+3v_4}$ and $\omega_4=\q^{3v_1+7v_2+7v_3+4v_4}$.\\
 Thus, out integral for this case is:
 \[\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_1\varphi-v_2\varphi+a_1a_2\varphi^2-v_2^2\varphi^2+v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2\right)=\]\[=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2\right).\]
 We denote $\xi=1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2$.\\
@@ -1356,12 +1356,12 @@ $v_4=a+b$.\\
 This change of variables applies for both $\psi\p^{4v_\lambda}\omega_4$ and $\xi$:
 \begin{align*}
 \psi\p^{4v_\lambda}\omega_4=\\
-&=t^{4v_1+6v_2+6v_3+4v_4}\p^{4v_1+4v_2+4v_3+4v_4}\qp^{3v_1+7v_2+7v_3+4v_4}=\\
-&=(t^{4v_1}\p^{4v_1}\qp^{3v_1})(t^{6v_2}\p^{4v_2}\qp^{7v_2})(t^{6v_3}\p^{4v_3}\qp^{7v_3})(t^{4v_4}\p^{4v_4}\qp^{4v_4})=\\
-&=(t^4\p^4\qp^3)^{v_1}(t^6\p^4\qp^7)^{v_2}(t^6\p^4\qp^7)^{v_3}(t^4\p^4\qp^4)^{v_4}=\\
-&=(t^4\p^4\qp^3)^{a+b+c}(t^6\p^4\qp^7)^{a}(t^6\p^4\qp^7)^{a+b+c+d}(t^4\p^4\qp^4)^{a+b}=\\
-&=(t^{20a}\p^{16a}\qp^{21a})(t^{14b}\p^{12b}\qp^{14b})(t^{10c}\p^{8c}\qp^{10c})(t^{6d}\p^{4d}\qp^{7d})=\\
-&=(t^{20}\p^{16}\qp^{21})^a(t^{14}\p^{12}\qp^{14})^b(t^{10}\p^8\qp^{10})^c(t^{6}\p^4\qp^7)^d.
+&=t^{4v_1+6v_2+6v_3+4v_4}\p^{4v_1+4v_2+4v_3+4v_4}\q^{3v_1+7v_2+7v_3+4v_4}=\\
+&=(t^{4v_1}\p^{4v_1}\q^{3v_1})(t^{6v_2}\p^{4v_2}\q^{7v_2})(t^{6v_3}\p^{4v_3}\q^{7v_3})(t^{4v_4}\p^{4v_4}\q^{4v_4})=\\
+&=(t^4\p^4\q^3)^{v_1}(t^6\p^4\q^7)^{v_2}(t^6\p^4\q^7)^{v_3}(t^4\p^4\q^4)^{v_4}=\\
+&=(t^4\p^4\q^3)^{a+b+c}(t^6\p^4\q^7)^{a}(t^6\p^4\q^7)^{a+b+c+d}(t^4\p^4\q^4)^{a+b}=\\
+&=(t^{20a}\p^{16a}\q^{21a})(t^{14b}\p^{12b}\q^{14b})(t^{10c}\p^{8c}\q^{10c})(t^{6d}\p^{4d}\q^{7d})=\\
+&=(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\q^{10})^c(t^{6}\p^4\q^7)^d.
 \end{align*}
 $\xi=1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2=$\\
 $=1+a\varphi+(a+b+c)\varphi+a(a+b+c)\varphi^2-\frac{a(a+1)}{2}\varphi^2=$\\
@@ -1369,24 +1369,24 @@ $=1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\
 Thus, our integral assumes its final form:
 \begin{align*}
 &\int\limits_{\substack{a,c\geq0 \\ b,d\geq1}}\psi\p^{4(4a+3b+2c+d)}\omega_4\xi{d}\mu(a,b,c,d)= \\
-&=\sum_{\overset{\mathclap{\scriptstyle a,c\geq0}}{\mathclap{\scriptstyle b,d\geq1}}}(t^{20}\p^{16}\qp^{21})^a(t^{14}\p^{12}\qp^{14})^b(t^{10}\p^8\qp^{10})^c(t^6\p^4\qp^7)^d\left(1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\frac{a}{2}\varphi^2\right).
+&=\sum_{\overset{\mathclap{\scriptstyle a,c\geq0}}{\mathclap{\scriptstyle b,d\geq1}}}(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\q^{10})^c(t^6\p^4\q^7)^d\left(1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\frac{a}{2}\varphi^2\right).
 \end{align*}
 Denote: 
-\[\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\p^{16}\qp^{21})^a(t^{14}\p^{12}\qp^{14})^b(t^{10}\p^8\qp^{10})^c(t^6\p^4\qp^7)^d,\]
+\[\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\q^{10})^c(t^6\p^4\q^7)^d,\]
 hence we break our integral in the following way:
 \[\sigma\left(1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\frac{a}{2}\varphi^2\right)=\]\[=\sigma+2\varphi(a\sigma)+\varphi(b\sigma)+\varphi(c\sigma)-\frac{\varphi^2}{2}(a^2\sigma)+\varphi^2(ab\sigma)+\varphi^2(ac\sigma)-\frac{\varphi^2}{2}(a\sigma).
 \]
 To compute an expression of the form $a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\sigma$,\\
 where $\rho_a,\rho_b,\rho_c,\rho_d\in\{0,1,2\}$, we use Fubini's theorem for infinite sums, which says that:
 \begin{align*}
-&\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\p^{16}\qp^{21})^a(t^{14}\p^{12}\qp^{14})^b(t^{10}\p^8\p^{10})^c(t^6\p^4\qp^7)^d\\
-&=\sum_{a\geq{0}}(t^{20}\p^{16}\qp^{21})^a\sum_{b\geq{1}}(t^{14}\p^{12}\qp^{14})^b\sum_{c\geq{0}}(t^{10}\p^8\p^{10})^c\sum_{d\geq1}(t^6\p^4\qp^7)^d,\\
+&\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\p^{10})^c(t^6\p^4\q^7)^d\\
+&=\sum_{a\geq{0}}(t^{20}\p^{16}\q^{21})^a\sum_{b\geq{1}}(t^{14}\p^{12}\q^{14})^b\sum_{c\geq{0}}(t^{10}\p^8\p^{10})^c\sum_{d\geq1}(t^6\p^4\q^7)^d,\\
 \end{align*}
 hence
 \begin{align*}
 &a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\sigma=\\
-&=a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\left(\sum_{a\geq{0}}(t^{20}\p^{16}\qp^{21})^a\right)\left(\sum_{b\geq{1}}(t^{14}\p^{12}\qp^{14})^b\right)\left(\sum_{c\geq{0}}(t^{10}\p^8\qp^{10})^c\right)\left(\sum_{d\geq{1}}(t^6\p^4\qp^7)^d\right)=\\
-&=\left(a^{\rho_a}\sum_{a\geq{0}}(t^{20}\p^{16}\qp^{21})^a\right)\left(b^{\rho_b}\sum_{b\geq1}(t^{14}\p^{12}\qp^{14})^b\right)\left(c^{\rho_c}\sum_{c\geq0}(t^{10}\p^8\qp^{10})^c\right)\left(d^{\rho_d}\sum_{d\geq1}(t^6\p^4\qp^7)^d\right).\\
+&=a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\left(\sum_{a\geq{0}}(t^{20}\p^{16}\q^{21})^a\right)\left(\sum_{b\geq{1}}(t^{14}\p^{12}\q^{14})^b\right)\left(\sum_{c\geq{0}}(t^{10}\p^8\q^{10})^c\right)\left(\sum_{d\geq{1}}(t^6\p^4\q^7)^d\right)=\\
+&=\left(a^{\rho_a}\sum_{a\geq{0}}(t^{20}\p^{16}\q^{21})^a\right)\left(b^{\rho_b}\sum_{b\geq1}(t^{14}\p^{12}\q^{14})^b\right)\left(c^{\rho_c}\sum_{c\geq0}(t^{10}\p^8\q^{10})^c\right)\left(d^{\rho_d}\sum_{d\geq1}(t^6\p^4\q^7)^d\right).\\
 \end{align*}
 We use the following summation rules:
 \begin{align*}
@@ -1404,11 +1404,11 @@ which gives the two remaining rules:
 \end{align*}
 We code the product of series into Sage, to obtain the following rational function:\\
 \begin{align*}
-W_1(\qp,\p,t)=\\
-&=-\frac{{\left(\qp^{46} \p^{36} t^{44} - 2 \, \qp^{45} \p^{36} t^{44} + \qp^{35} \p^{28} t^{34} + \qp^{31} \p^{24} t^{30}\right)} {\left(\qp^{10} \p^{8} t^{10} + 1\right)} \qp^{20} \p^{16} t^{20}}{{\left(\qp^{21} \p^{16} t^{20} - 1\right)}^{3} {\left(\qp^{7} \p^{6} t^{7} + 1\right)}^{2} {\left(\qp^{7} \p^{6} t^{7} - 1\right)}^{2} {\left(\qp^{7} \p^{4} t^{6} - 1\right)} {\left(\qp^{5} \p^{4} t^{5} + 1\right)} {\left(\qp^{5} \p^{4} t^{5} - 1\right)}}-\\
-&-\frac{{\left(\qp^{24} \p^{20} t^{24} - \qp^{22} \p^{16} t^{20} - \qp^{15} \p^{12} t^{14} - \qp^{11} \p^{8} t^{10} + 2 \, p - 1\right)} {\left(\qp^{10} \p^{8} t^{10} + 1\right)} \qp^{20} \p^{16} t^{20}}{{\left(\qp^{21} \p^{16} t^{20} - 1\right)}^{3} {\left(\qp^{7} \p^{6} t^{7} + 1\right)}^{2} {\left(\qp^{7} \p^{6} t^{7} - 1\right)}^{2} {\left(\qp^{7} \p^{4} t^{6} - 1\right)} {\left(\qp^{5} \p^{4} t^{5} + 1\right)} {\left(\qp^{5} \p^{4} t^{5} - 1\right)}},
+W_1(\q,\p,t)=\\
+&=-\frac{{\left(\q^{46} \p^{36} t^{44} - 2 \, \q^{45} \p^{36} t^{44} + \q^{35} \p^{28} t^{34} + \q^{31} \p^{24} t^{30}\right)} {\left(\q^{10} \p^{8} t^{10} + 1\right)} \q^{20} \p^{16} t^{20}}{{\left(\q^{21} \p^{16} t^{20} - 1\right)}^{3} {\left(\q^{7} \p^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \p^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \p^{4} t^{6} - 1\right)} {\left(\q^{5} \p^{4} t^{5} + 1\right)} {\left(\q^{5} \p^{4} t^{5} - 1\right)}}-\\
+&-\frac{{\left(\q^{24} \p^{20} t^{24} - \q^{22} \p^{16} t^{20} - \q^{15} \p^{12} t^{14} - \q^{11} \p^{8} t^{10} + 2 \, p - 1\right)} {\left(\q^{10} \p^{8} t^{10} + 1\right)} \q^{20} \p^{16} t^{20}}{{\left(\q^{21} \p^{16} t^{20} - 1\right)}^{3} {\left(\q^{7} \p^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \p^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \p^{4} t^{6} - 1\right)} {\left(\q^{5} \p^{4} t^{5} + 1\right)} {\left(\q^{5} \p^{4} t^{5} - 1\right)}},
 \end{align*}
-and we compute the symmetry factor of $h_1$ by the formula: \[\mathfrak{s}(W_1):=\frac{W_1\left(\frac{1}{\qp},\frac{1}{\p},\frac{1}{t}\right)}{W_1\left(\qp,\p,t\right)}=\qp^{12} \p^{8} t^{10}.\]
+and we compute the symmetry factor of $h_1$ by the formula: \[\mathfrak{s}(W_1):=\frac{W_1\left(\frac{1}{\q},\frac{1}{\p},\frac{1}{t}\right)}{W_1\left(\q,\p,t\right)}=\q^{12} \p^{8} t^{10}.\]
 \subsubsection{Case 2: $\tilde\delta=v_1,\beta=v_3,\epsilon=v_2$}
 We have the following order relations:
 \begin{align*}
