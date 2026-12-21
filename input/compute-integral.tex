@@ -1008,13 +1008,13 @@ Since each component of $\overline{b_i}$ is greater or equal to $-v_{\q}(\lambda
 Considering all the constraints of the $a$ variables, we multiply by 
 \[\q^{-v_{\q}(a_{11})-v_{\q}(a_{12})-v_{\q}(a_{21})-v_{\q}(a_{22})-v_{\q}(a_{31})}=\q^{2(v_1+v_2)+2(v_2+v_3)+v_2+\min\{v_1,v_3\}}\]
 to obtain:
-\begin{align*}
-\int_{\underline\lambda}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)=\\
-=\int_{\underline\lambda}\q^{(3f+2-3s)v_1+(3f+5-4s)v_2+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(\underline\lambda)\\
-=\int_{v_2\geq0}\q^{(3f+5-4s)v_2}d\mu(v_2)\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)=\\
-=\frac{1}{1-\q^{3f-4s}}\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s+2)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)
+\begin{flalign*}
+&\int_{\underline\lambda}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)&=\\
+&=\int_{\underline\lambda}\q^{(3f+2-3s)v_1+(3f+5-4s)v_2+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(\underline\lambda)&=\\
+&=\int_{v_2\geq0}\q^{(3f+5-4s)v_2}d\mu(v_2)\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)&=\\
+&=\frac{1}{1-\q^{3f-4s}}\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s+2)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)
 .
-\end{align*}
+\end{flalign*}
 To compute this integral, we need to consider three cases: 
 \begin{enumerate}
     \item $v_1<v_3$
@@ -1023,25 +1023,25 @@ To compute this integral, we need to consider three cases:
 \end{enumerate}
 For the first case we transition $v_1\longmapsto{a}$ and $v_3-v_1\longmapsto{b}\Longrightarrow{v}_3\longmapsto{a}+b$, where $a,b\in\mathbb{Z}$, since they are differences of $p$-adic valuations.
 for this case, $\q^{\min\{v_1,v_3\}}=\q^{v_1}$, and we compute the integral as:
-\begin{align*}
-\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0,b\geq1}\q^{(3f+3-3s)a}\q^{(3f+2-3s)(a+b)}=\\
-\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0}\q^{(6f+5-6s)a}\sum_{b\geq1}\q^{(3f+2-3s)b}=\\
-=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\frac{\q^{3f+2-3s}}{1-\q^{3f+2-3s}}.
-\end{align*}
+\begin{flalign*}
+&\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0,b\geq1}\q^{(3f+3-3s)a}\q^{(3f+2-3s)(a+b)}&=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0}\q^{(6f+5-6s)a}\sum_{b\geq1}\q^{(3f+2-3s)b}&=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\frac{\q^{3f+2-3s}}{1-\q^{3f+2-3s}}.
+\end{flalign*}
 The second case is symmetric, hence the result is identical.
 For the third case we have:
-\begin{align*}
-\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1=v_3\geq0}\q^{(3f+3-3s)v_1}\q^{(3f+2-3s)v_3}=\\
-\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1\geq0}p^{(6f+5-6s)v_1}=\\
-=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}.
-\end{align*}
+\begin{flalign*}
+&\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1=v_3\geq0}\q^{(3f+3-3s)v_1}\q^{(3f+2-3s)v_3}&=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1\geq0}p^{(6f+5-6s)v_1}&=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}.
+\end{flalign*}
 We sum up everything to obtain:
-\begin{align*}
-\zeta_{\LL_{5,\q}}^{\wedge}(s)=\\
-&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}}{1-\q^{3f+2-3s}}+1\right)=\\
-&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}+1-\q^{3f+2-3s}}{1-\q^{3f+2-3s}}\right)=\\
+\begin{flalign*}
+\zeta_{\LL_{4,\q}}^{\wedge}(s)&=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}}{1-\q^{3f+2-3s}}+1\right)&=\\
+&=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}+1-\q^{3f+2-3s}}{1-\q^{3f+2-3s}}\right)&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\frac{1+\q^{3f+2-3s}}{1-\q^{3f+2-3s}}.
-\end{align*}
+\end{flalign*}
 Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L_{4,\mathfrak{p}}(\mathcal{O}_K)}^{\wedge}(s)$, the full computation of $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)$ depends on the structure of the ring of integers $\mathcal{O}_K$, and we observe that for $f=1$, that is $\mathcal{O}_K=\mathbb{Z}_p$, we have only one factor computed with $p$ instead of $\q$, thus we obtain precisely the same function computed by Berman, as shown in \ref{zeta-functions}.
 \section{The computation of $\zeta_{\LL_{5,p}}^{\wedge}(s)$}
 \subsection{Preliminaries}
@@ -1129,14 +1129,14 @@ But since $v_1,v_2,v_3,v_4\geq{0}$, then $x\geq-(v_1+v_2+v_3)\implies{x}\geq-(v_
 \subsubsection{Integration by $b_{12},b_{22},b_{31},b_{41}$}
 By the listed constraints we obtain the measures:
 \begin{flalign*}
-\mu(b_{12})&=\q^{v_2+v_3+v_4}.&\\
-\mu(b_{22})&=\q^{v_2+v_3+v_4}.&\\
-\mu(b_{31})&=\q^{v_1+v_2+v_3}.&\\
-\mu(b_{41})&=\q^{v_1+v_2+v_3}.&\\
+\mu_\q(b_{12})&=\q^{v_2+v_3+v_4}.&\\
+\mu_\q(b_{22})&=\q^{v_2+v_3+v_4}.&\\
+\mu_\q(b_{31})&=\q^{v_1+v_2+v_3}.&\\
+\mu_\q(b_{41})&=\q^{v_1+v_2+v_3}.&\\
 \end{flalign*}
 Hence we multiply our integral by these measures, to obtain:
 \[
-\int_{\underline\lambda,\underline{a},b_{11}}\psi\p^{4v_\lambda}p^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
+\int_{\underline\lambda,\underline{a},b_{11}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
 \subsubsection{Integration by $b_{11}$}
 We observe that $b_{11}$ appears also in the following product matrix element:
 
@@ -1331,12 +1331,12 @@ $v_1>v_2\iff{v_2-v_1<0}$ and $i\geq{1}$ imply that $v_2-(v_1-i)<0\implies\q^{\ga
 $\mu(a_{11})=\q^{v_1+i}-\q^{v_1+i-1}=\q^{v_1+i}(1-\q^{-1})$.
 $\alpha=\min\{v_2,v_2-(v_1+i)+v_1\}=\min\{v_2,v_2-i\}$, but $i\geq{1}\implies\alpha=v_2-i$, where $i$ is in the said range. This means that at $a_{11}=-v_1-1$ we have a phase transition for $\alpha$.
 All the above yields the integral:
-\begin{align*}
-\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\sum_{i=1}^{v_2}\q^{v_2-(v_1+i)}\q^{v_1+i}\varphi(1+(v_2-i)\varphi)\right]=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}\varphi\sum_{i=1}^{v_2}(1+(v_2-i)\varphi)\right]=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}\varphi(v_2+v_2^2\varphi-\sum_{i=1}^{v_2}i\varphi)=\\
-=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2).
-\end{align*}
+\begin{flalign*}
+&\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\sum_{i=1}^{v_2}\q^{v_2-(v_1+i)}\q^{v_1+i}\varphi(1+(v_2-i)\varphi)\right]&=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}\varphi\sum_{i=1}^{v_2}(1+(v_2-i)\varphi)\right]&=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}\varphi(v_2+v_2^2\varphi-\sum_{i=1}^{v_2}i\varphi)&=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2).
+\end{flalign*}
 \end{enumerate}
 Thus, our integral for case $1$ is the sum of the above three integrals.\\
 We denote $\omega_1=\q^{4v_1+7v_2+7v_3+3v_4}$ and $\omega_4=\q^{3v_1+7v_2+7v_3+4v_4}$.\\
