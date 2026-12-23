@@ -48,6 +48,8 @@
 \newcommand{\Aut}{\text{Aut}}
 \newcommand{\rank}{\text{rank}}
 \newcommand{\myand}{\text{\,and\,}}
+\newcommand{\oo}{\mathcal{O}_\mathfrak{p}}
+\newcommand{\ooo}{\mathcal{O}_\mathfrak{p}^\ast}
 
 \title{ComputeIntegral}
 \author{haiml76 }
@@ -101,7 +103,7 @@ Consider the set $\{\e_k\}$ of $n\times{n}$ elementary matrices with $1$ on the 
 \label{linearization}
 We may transfer the ideas from the above discussion about groups to a linear context, where we can use tools from linear algebra.
 If $L$ is a $\mathbb{Z}$-Lie algebra, namely a free $\mathbb{Z}$-module of finite rank with a Lie bracket operation, then consider the number $a_{n}^{\wedge}(L)$ of subalgebras $M\leq L$ of index $n$ such that $M\otimes_{\mathbb{Z}}\mathbb{Z}_p\cong L\otimes_{\mathbb{Z}}\mathbb{Z}_p$ for all primes $p$. It is known that $a_{n}^{\wedge}(L)<\infty$ for all $n\in\mathbb{N}$. The Dirichlet series $\zeta_{L}^{\wedge}(s):=\sum_{n=1}^{\infty}{a_{n}^{\wedge}}(L)n^{-s}$ is called the \textbf{pro-isomorphic zeta function} of $L$. By the Mal'cev correspondence, to every $\mathcal{T}$-group $G$ one may associate a Lie algebra $L=L(G)$ such that $\zeta_{G,p}^{\wedge}(s)=\zeta_{L,p}^{\wedge}(s)$ for all but finitely many primes $p$. If $G$ has nilpotency class $2$, one may obtain the equality for all primes \cite[Theorem 4.1]{GrunewaldSegalSmith}.\par
-Let $L$ be a $\mathbb{Z}$-Lie algebra. Choose a basis $(b_1,\dots,b_r)$, where $r=\mathrm{rank}\,L$. Let ${L}_{p}=L\otimes_{\mathbb{Z}}\mathbb{Q}_p$, for any prime $p$. This is a $\mathbb{Q}_p$-Lie algebra, and our choice of basis allows us to identify the automorphism group $G(\mathbb{Q}_p)=Aut_{\mathbb{Q}_p}({L}_{p})$ with a subgroup of $GL_r(\mathbb{Q}_p)$. Note that ${L}_{p}$ contains a $\mathbb{Z}_p$-lattice $L_{p}=L\otimes_{\mathbb{Z}}\mathbb{Z}_p$. If $\varphi\in G(\mathbb{Q}_p)$, then $\varphi(L_{p})=L_{p}$ if and only if $\varphi\in G(\mathbb{Z}_p)=G(\mathbb{Q}_p)\cap GL_r(\mathbb{Z}_p)$. Similarly, $\varphi(L_{p})\subseteq L_{p}$ if and only if $\varphi\in G^{+}(\mathbb{Q}_p):=G(\mathbb{Q}_p)\cap {M}_r(\mathbb{Z}_p)$, where ${M}_r(\mathbb{Z}_p)$ is the collection of $r\times r$ matrices with entries in $\mathbb{Z}_p$. Note that $G^{+}(\mathbb{Q}_p)$ is a monoid, not a group.\par
+Let $L$ be a $\mathbb{Z}$-Lie algebra. Choose a basis $(b_1,\dots,b_r)$, where $r=\mathrm{rank}\,L$. Let ${L}_{p}=L\otimes_{\mathbb{Z}}\mathbb{Q}_p$, for any prime $p$. This is a $\mathbb{Q}_p$-Lie algebra, and our choice of basis allows us to identify the automorphism group $G(\mathbb{Q}_p)=Aut_{\mathbb{Q}_p}({L}_{p})$ with a subgroup of $GL_r(\mathbb{Q}_p)$. Note that ${L}_{p}$ contains a $\mathbb{Z}_p$-lattice $L_{p}=L\otimes_{\mathbb{Z}}\mathbb{Z}_p$. If $\varphi\in G(\mathbb{Q}_p)$, then $\varphi(L_{p})=L_{p}$ if and only if $\varphi\in G(\mathbb{Z}_p)=G(\mathbb{Q}_p)\cap GL_r(\mathbb{Z}_p)$. Similarly, $\varphi(L_{p})\subseteq L_{p}$ if and only if $\varphi\in G^{+}(\mathbb{Q}_p):=G(\mathbb{Q}_p)\cap {M}_r(\mathbb{Z}_p)$, where ${M}_r(\mathbb{Z}_p)$ is the collection of $r\times r$ matrices with entries in $\mathbb{Z}_p$. Note that $G^+(\mathbb{Q}_p)$ is a monoid, not a group.\par
 We consider automorphisms as acting from the right, hence, we observe that there is a bijection between the set $G(\mathbb{Z}_p)\backslash G^{+}(\mathbb{Q}_p)$ of right cosets of $G(\mathbb{Z}_p)$ and the set $\{M\leq L_{p} : M\cong L_{p}\}$ of $\mathbb{Z}_{p}$-subalgebras of $L_{p}$ which are isomorphic to $L_{p}$ itself. This bijection takes $G(\mathbb{Z}_p)g$ to $M=\varphi(L_{p})$, for $\varphi\in G(\mathbb{Z}_p)g$.
 Observe that $[L_{p}:M]=|\det\varphi|_p^{-1}$, where $|\cdot|_p$ is the $p$-adic norm on $\mathbb{Q}_{p}$ (recall that $|p|_{p}=p^{-1}$), and therefore,
 \begin{equation}
@@ -1045,7 +1047,7 @@ We sum up everything to obtain:
 Since $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)=\prod_{\mathfrak{p}|p}\zeta_{L_{4,\mathfrak{p}}(\mathcal{O}_K)}^{\wedge}(s)$, the full computation of $\zeta_{L_{4,p}(\mathcal{O}_K)}^{\wedge}(s)$ depends on the structure of the ring of integers $\mathcal{O}_K$, and we observe that for $f=1$, that is $\mathcal{O}_K=\mathbb{Z}_p$, we have only one factor computed with $p$ instead of $\q$, thus we obtain precisely the same function computed by Berman, as shown in \ref{zeta-functions}.
 \section{The computation of $\zeta_{\LL_{5,p}}^{\wedge}(s)$}
 \subsection{Preliminaries}
-Before the integration itself, we hereby present a lemma:
+Before describing the computation, we hereby present a lemma:
 \begin{lemma}
 \label{lem:intersection}
 Let $\alpha,\beta\in\mathbb{Z}$ and $x,y\in\mathbb{Q}_p$, then:
@@ -1080,7 +1082,9 @@ p^{-\max\{\alpha,\beta\}},&v_p(x-y)\geq\min\{\alpha,\beta\}\\
 \]
 Since $\mu_p$ is essentially a right-Haar measure, then we have that $\mu_p(x+p^\alpha\mathbb{Z})=\mu_p(p^\alpha\mathbb{Z})$ for every $p^\alpha\mathbb{Z}_p$-right (in our case bidirectional) coset $x+p^\alpha\mathbb{Z}$.
 \end{corollary}
-We want to integrate the function $\psi:=|\det{M}|_{\q}^s=|\lambda_1^4\lambda_2^6\lambda_3^6\lambda_4^4|_{\q}^s$ over the monoid $G^+(K)$.
+\subsection{Computation strategy}
+\subsubsection{Computation of the integrand}
+Denote by $\psi:=|\det\varphi|_{\q}^s=|\det{h}|_{\q}^s$ the function that we want to integrate over the monoid $G^+(K)$. Since we compute for $n=5$, then by \ref{lem:automorphism-determinant}, we have that $|\det{h}|_{\q}^s=|\lambda_1|_\q^{4s}|\lambda_2|_\q^{6s}|\lambda_3|_\q^{6s}|\lambda_4|_\q^{4s}$.
 We denote by $v_1:=v_{\q}(\lambda_1),v_2:=v_{\q}(\lambda_2),v_3:=v_{\q}(\lambda_3),v_4:=v_{\q}(\lambda_4)$ the $\q$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
 We denote by $t:=\q^{-s}$, where $s$ is the complex parameter of our zeta-function.
 And we denote by $\p:=\q^f$ the variable that factors the measure of the $c$ variables, that is, the elements in the top-right block $M_{14}$ of $M$, along with the measures of the other variables.
@@ -1093,23 +1097,25 @@ Thus:
 &=(\q^{-s})^{4v_1}(\q^{-s})^{6v_2}(\q^{-s})^{6v_3}(\q^{-s})^{4v_4}=\\
 &=t^{4v_1}t^{6v_2}t^{6v_3}t^{4v_4}.
 \end{align*}
-Now we need to define our domain of integration, and calculate its Haar measure. Since we are computing a $p$-adic integral, we multiply the function to integrate by the domain measure, the result being our desired integral.\\ 
+\subsubsection{Computation of $\mu_\q(G^+)$}
+Since we have the basic decomposition $\varphi=hu\in{G}$, where $h\in{H}$ and $u\in{N}^+$, and $h=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_1\lambda_2,\dots)$ is the diagonal of $\varphi$, then we must  have that $h\in{G}$, that is $\lambda_1,\lambda_2\lambda_2\lambda_4\in\oo$, and since all the elements in $\varphi$ are of the form $\varphi_{ij}=\sum_{k=1}h_{ik}u_{kj}=h_{ii}u_{ij}$, for every $1\leq{i},j\leq{d}$, and since the measures of the elements of $h$ are all determined and equal to $\q^0=1$, then the measures of the elements of $u$ are determined in relation to them by complying to the rule $\varphi_{ij}=h_{ii}u_{ij}\in\oo\iff{v}_\q(h_{ii}u_{ij})=v_\q(h_{ii})+v_\q(u_{ij})\geq0\iff{v}_\q(u_{ij})\geq-v_\q(h_{ii})$.
+Since we are computing a $\q$-adic integral, we multiply $\psi$ by $\mu_\q(G^+)$, the result being our desired integral.
 \subsection{Computation of constraints on $c_1,c_2,c_3,c_4$}
 We compute the constraints on $c_1,c_2,c_3,c_4$ by considering the following product matrix elements:
 \begin{flalign*}
-m_{1,10}&=c_1\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_1\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_1)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{2,10}&=c_2\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_2\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_2)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{3,10}&=c_3\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_3\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_3)+v_1+v_2+v_3+v_4\geq{0}}&\\
-m_{4,10}&=c_4\lambda_2\lambda_3\lambda_1\lambda_1\in\mathbb{Z}_p\iff{v_{\q}(c_4\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_4)+v_1+v_2+v_3+v_4\geq{0}}&
+m_{1,10}&=c_1\lambda_2\lambda_3\lambda_1\lambda_1\in\oo\iff{v_{\q}(c_1\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_1)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{2,10}&=c_2\lambda_2\lambda_3\lambda_1\lambda_1\in\oo\iff{v_{\q}(c_2\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_2)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{3,10}&=c_3\lambda_2\lambda_3\lambda_1\lambda_1\in\oo\iff{v_{\q}(c_3\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_3)+v_1+v_2+v_3+v_4\geq{0}}&\\
+m_{4,10}&=c_4\lambda_2\lambda_3\lambda_1\lambda_1\in\oo\iff{v_{\q}(c_4\lambda_2\lambda_3\lambda_1\lambda_1)=v_{\q}(c_4)+v_1+v_2+v_3+v_4\geq{0}}&
 \end{flalign*}
 Hence we obtain the following constraints:
 \begin{align*}
 v_{\q}(c_1),v_{\q}(c_2),v_{\q}(c_3),v_{\q}(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
-\implies\mu(c_1),\mu(c_2),\mu(c_3),\mu(c_4)=\p^{v_1+v_2+v_3+v_4}.
+\implies\mu_\q(c_1)=\mu_\q(c_2)=\mu_\q(c_3)=\mu_\q(c_4)=\p^{v_1+v_2+v_3+v_4}.
 \end{align*}
 Hence we multiply our integral $4$ times by the same measure $\p^{v_1+v_2+v_3+v_4}$, to obtain:
 \[
-\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4v_1+4v_2+4v_3+4v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
+\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4(v_1+v_2+v_3+v_4)}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
 \]
 We denote $v_\lambda:=v_1+v_2+v_3+v_4$, so we can write:
 \[
@@ -1118,13 +1124,13 @@ We denote $v_\lambda:=v_1+v_2+v_3+v_4$, so we can write:
 \subsection{Computation of constraints on the $b$ elements}
 We consider the following product matrix elements:
 \begin{flalign*}
-m_{1,8}&=b_{11}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\Rightarrow{v(b_{11})\geq-(v_1+v_2+v_3)}&\\
-m_{1,9}&=b_{12}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\Rightarrow{v(b_{12})\geq-(v_2+v_3+v_4)}&\\
-m_{2,9}&=b_{22}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\Rightarrow{v(b_{22})\geq-(v_2+v_3+v_4)}&\\
-m_{3,8}&=b_{31}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\Rightarrow{v(b_{31})\geq-(v_1+v_2+v_3)}&\\
-m_{4,8}&=b_{41}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\Rightarrow{v(b_{41})\geq-(v_1+v_2+v_3)}&\\
-m_{5,10}&=b_{22}\lambda_1\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\Rightarrow{v(b_{22})\geq-(v_1+v_2+v_3+v_4)}&\\
-m_{7,10}&=b_{31}\lambda_1\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\Rightarrow{v(b_{31})\geq-(v_1+v_2+v_3+v_4)}&\\
+m_{1,8}&=b_{11}\lambda_1\lambda_2\lambda_3\in\oo\Rightarrow{v(b_{11})\geq-(v_1+v_2+v_3)}&\\
+m_{1,9}&=b_{12}\lambda_2\lambda_3\lambda_4\in\oo\Rightarrow{v(b_{12})\geq-(v_2+v_3+v_4)}&\\
+m_{2,9}&=b_{22}\lambda_2\lambda_3\lambda_4\in\oo\Rightarrow{v(b_{22})\geq-(v_2+v_3+v_4)}&\\
+m_{3,8}&=b_{31}\lambda_1\lambda_2\lambda_3\in\oo\Rightarrow{v(b_{31})\geq-(v_1+v_2+v_3)}&\\
+m_{4,8}&=b_{41}\lambda_1\lambda_2\lambda_3\in\oo\Rightarrow{v(b_{41})\geq-(v_1+v_2+v_3)}&\\
+m_{5,10}&=b_{22}\lambda_1\lambda_2\lambda_3\lambda_4\in\oo\Rightarrow{v(b_{22})\geq-(v_1+v_2+v_3+v_4)}&\\
+m_{7,10}&=b_{31}\lambda_1\lambda_2\lambda_3\lambda_4\in\oo\Rightarrow{v(b_{31})\geq-(v_1+v_2+v_3+v_4)}&\\
 \end{flalign*}
 But since $v_1,v_2,v_3,v_4\geq{0}$, then $x\geq-(v_1+v_2+v_3)\implies{x}\geq-(v_1+v_2+v_3+v_4)$ and $x\geq-(v_2+v_3+v_4)\implies{x}\geq-(v_1+v_2+v_3+v_4)$, hence $m_{5,10}$ is implied by $m_{2,9}$ and $m_{7,10}$ is implied by $m_{3,8}$.
 \subsubsection{Integration by $b_{12},b_{22},b_{31},b_{41}$}
@@ -1178,17 +1184,17 @@ We denote: $v_{11}:=v_{\q}(a_{11})$, $v_{22}:=v_{\q}(a_{22})$ and $\delta:=\min\
 \subsection{Computation of constraints on the $a$ elements}
 We have the following constraints:
 \begin{flalign*}
-m_{1,5}&=a_{11}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\q}(a_{11}\lambda_1\lambda_2)\geq{0}}\implies{a_{11}}\geq-(v_1+v_2)&\\
-m_{2,5}&=a_{21}\lambda_1\lambda_2\in\mathbb{Z}_p\implies{v_{\q}(a_{21}\lambda_1\lambda_2)\geq{0}}\implies{v_{\q}(a_{21})}\geq-(v_1+v_2)&\\
-m_{2,6}&=a_{22}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{22}\lambda_2\lambda_3)\geq{0}}\implies{a_{22}}\geq-(v_2+v_3)&\\
-m_{3,6}&=-a_{11}\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{11}\lambda_2\lambda_3)\geq{0}}\implies{a_{11}}\geq-(v_2+v_3)&\\
-m_{3,7}&=a_{33}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{33}\lambda_3\lambda_4)\geq{0}}\implies{v_{\q}(a_{33})}\geq-(v_3+v_4)&\\
-m_{4,7}&=-a_{22}\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{22}\lambda_3\lambda_4)\geq{0}}\implies{a_{22}}\geq-(v_3+v_4)&\\
-m_{7,9}&=-a_{11}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(-a_{11}\lambda_2\lambda_3\lambda_4)}\geq{0}\implies{v_{\q}}(-a_{11})=a_{11}\geq-(v_2+v_3+v_4)&\\
-m_{5,8}&=a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{22}\lambda_1\lambda_2\lambda_3)}\geq{0}\implies{v_{\q}}(a_{22})\geq-(v_1+v_2+v_3)&\\
-m_{6,10}&=-a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{v_{\q}(a_{21})+v_{\q}(a_{33})}\geq-(v_1+v_2+v_3+v_4)\\
-m_{2,8}&=a_{21}a_{22}\lambda_1\lambda_2\lambda_3\in\mathbb{Z}_p\implies{v_{\q}(a_{21}a_{22}\lambda_1\lambda_2\lambda_3)\geq{0}}\implies{a_{22}+v_{\q}(a_{21})}\geq-(v_1+v_2+v_3)&\\
-m_{3,9}&=-a_{11}a_{33}\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p\implies{v_{\q}(a_{11}a_{33}\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{a_{11}+v_{\q}(a_{33})}\geq-(v_2+v_3+v_4)&\\
+m_{1,5}&=a_{11}\lambda_1\lambda_2\in\oo\implies{v_{\q}(a_{11}\lambda_1\lambda_2)\geq{0}}\implies{a_{11}}\geq-(v_1+v_2)&\\
+m_{2,5}&=a_{21}\lambda_1\lambda_2\in\oo\implies{v_{\q}(a_{21}\lambda_1\lambda_2)\geq{0}}\implies{v_{\q}(a_{21})}\geq-(v_1+v_2)&\\
+m_{2,6}&=a_{22}\lambda_2\lambda_3\in\oo\implies{v_{\q}(a_{22}\lambda_2\lambda_3)\geq{0}}\implies{a_{22}}\geq-(v_2+v_3)&\\
+m_{3,6}&=-a_{11}\lambda_2\lambda_3\in\oo\implies{v_{\q}(a_{11}\lambda_2\lambda_3)\geq{0}}\implies{a_{11}}\geq-(v_2+v_3)&\\
+m_{3,7}&=a_{33}\lambda_3\lambda_4\in\oo\implies{v_{\q}(a_{33}\lambda_3\lambda_4)\geq{0}}\implies{v_{\q}(a_{33})}\geq-(v_3+v_4)&\\
+m_{4,7}&=-a_{22}\lambda_3\lambda_4\in\oo\implies{v_{\q}(a_{22}\lambda_3\lambda_4)\geq{0}}\implies{a_{22}}\geq-(v_3+v_4)&\\
+m_{7,9}&=-a_{11}\lambda_2\lambda_3\lambda_4\in\oo\implies{v_{\q}(-a_{11}\lambda_2\lambda_3\lambda_4)}\geq{0}\implies{v_{\q}}(-a_{11})=a_{11}\geq-(v_2+v_3+v_4)&\\
+m_{5,8}&=a_{22}\lambda_1\lambda_2\lambda_3\in\oo\implies{v_{\q}(a_{22}\lambda_1\lambda_2\lambda_3)}\geq{0}\implies{v_{\q}}(a_{22})\geq-(v_1+v_2+v_3)&\\
+m_{6,10}&=-a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4\in\oo\implies{v_{\q}(a_{21}a_{33}\lambda_1\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{v_{\q}(a_{21})+v_{\q}(a_{33})}\geq-(v_1+v_2+v_3+v_4)\\
+m_{2,8}&=a_{21}a_{22}\lambda_1\lambda_2\lambda_3\in\oo\implies{v_{\q}(a_{21}a_{22}\lambda_1\lambda_2\lambda_3)\geq{0}}\implies{a_{22}+v_{\q}(a_{21})}\geq-(v_1+v_2+v_3)&\\
+m_{3,9}&=-a_{11}a_{33}\lambda_2\lambda_3\lambda_4\in\oo\implies{v_{\q}(a_{11}a_{33}\lambda_2\lambda_3\lambda_4)\geq{0}}\implies{a_{11}+v_{\q}(a_{33})}\geq-(v_2+v_3+v_4)&\\
 \end{flalign*}
 We notice that the constraint $m_{6,10}$ is already implied by the constraints $m_{2,5}$ and $m_{3,7}$.
 \subsubsection{Computation of constraints on $a_{21}$ and $a_{33}$}
@@ -1227,7 +1233,7 @@ And hence, $v_{\q}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply o
 We denote: $\beta=\min\{0,v_3+a_{22}\}$.
 \subsubsection{Computation of constraints on $a_{11}$ and $a_{22}$}
 As seen above, we have the constraint 
-$m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\mathbb{Z}_p$, which implies after previous computation that
+$m_{4,9}=(a_{11}a_{22}-b_{11})\lambda_2\lambda_3\lambda_4\in\oo$, which implies after previous computation that
 $v_{\q}(a_{11}a_{22}-b_{11})\geq-(v_2+v_3+\min\{v_1,v_4\})$ if
 $v_{\q}({a_{11})+v_{\q}(a_{22}})\geq-(v_2+v_3+\max\{v_1,v_4\})$, which implies that $v_{22}\geq-(v_{11}+v_2+v_3+\max\{v_1,v_4\})$.
 
