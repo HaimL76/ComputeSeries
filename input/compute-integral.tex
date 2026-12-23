@@ -1178,7 +1178,7 @@ p^{-\max\{\alpha,\beta\}},&v_{\q}(a_{11}a_{22})\geq\min\{\alpha,\beta\}. \\
 \]
 But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\q}(b_{11})=\q^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
 \begin{flalign*}
-&\z{5}=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
+\z{5}=&\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
 &=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{flalign*}
 with the constraint $v_{\q}(a_{11}a_{22})=v_{\q}(a_{11})+v_{\q}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
@@ -1272,12 +1272,12 @@ v_{22}={-(v_3+\alpha)}&\q^{\beta}=\q^{\min\{0,v_3-(v_3+\alpha)\}}=\q^{-\alpha}&\
 All this yields the polynomial: 
 \[\q^{v_3}+\sum_{i=1}^{\alpha}\q^{-i}\q^{v_3+i}(1-\q^{-1})=\q^3+\alpha\q^{v_3}(1-\q^{-1})=\q^{v_3}(1+\alpha(1-\q^{-1})),\] hence we multiply our integral by $\mu_\q(a_{22})$, to obtain:
 \begin{flalign*}
-&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta}\q^{\gamma}\q^{v_3}(1+\alpha(1-\q^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}=\\
-&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\overset{\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+3v_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))}{d\mu(\underline\lambda)d\mu(a_{11})}.
+\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta}\q^{\gamma}\q^{v_3}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11})=\\
+&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+3v_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).
 \end{flalign*}
 \paragraph{Integration by $a_{11}$}
 Constraint $m_{1,5}$ and $m_{3,6}$ together imply that $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Considering the constraint $v_{11}+v_{22}\geq-(v_2+v_3+\delta)$, we check that this is already implied by $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Thus, we integrate by $a_{11}$ under this constraint, where $a_{11}$ depends on $v_1,v_2,v_3,v_4$, to obtain:
-\[\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3a_1+6a_2+7a_3+3a_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
+\[\z{5}=\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3a_1+6a_2+7a_3+3a_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
 We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-\q^{-1}$.\\
 Since $v_1,v_2,v_3,v_4\geq0$, we consider the domain of integration $G^+(K)$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
 \begin{enumerate}
@@ -1473,8 +1473,13 @@ $v_4>v_2$\\
 $v_4>v_1\geq{v_3}$\\
 $v_4>v_2$\\
 \paragraph{Sub case 4.1: ${v_4>v_2+v_3}\iff-v_2-v_3>-v_4$}
-    \[\int_{\substack{v_4>v_1\geq{v_3}\\
-v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+a_2a_4\varphi^2+v_2\varphi+v_3\varphi+a_3a_2\varphi^2-a_4a_2\varphi^2-\frac{v_2^2}{2}\varphi^2-a_2a_3\varphi^2+a_2a_4\varphi^2-\frac{v_3^2}{2}\varphi^2+a_3a_4\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_2}{2}\varphi^2-\frac{v_3}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
+\begin{equation*}
+\begin{split}
+    \int_{\substack{v_4>v_1\geq{v_3}\\
+v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+a_2a_4\varphi^2+v_2\varphi+v_3\varphi+a_3a_2\varphi^2-a_4a_2\varphi^2-\frac{v_2^2}{2}\varphi^2-a_2a_3\varphi^2+a_2a_4\varphi^2-\frac{v_3^2}{2}\varphi^2+\right.\\
+\left.+a_3a_4\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_2}{2}\varphi^2-\frac{v_3}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)
+\end{split}
+\end{equation*}
 \begin{enumerate}
 \item $v_4>v_2+v_3>v_1\geq{v_3}>v_2$
 \item $v_4>v_2+v_3>v_1\geq{v_2}\geq{v}_3$
