@@ -51,6 +51,7 @@
 \newcommand{\oo}{\mathcal{O}_\mathfrak{p}}
 \newcommand{\ooo}{\mathcal{O}_\mathfrak{p}^\ast}
 \newcommand{\I}{\mathcal{I}}
+\newcommand{\z}[1]{\zeta_{\LL_{#1,p}}^{\wedge}(s)}
 
 \title{ComputeIntegral}
 \author{haiml76 }
@@ -1007,12 +1008,12 @@ then by rigidity, we compute the measure $\mu(b_i)$ for every $i\in\{1,2,3\}$ as
 We denote $v_1:=v_{\q}(\lambda_1)$, $v_2:=v_{\q}(\lambda_2)$ and $v_3:=v_{\q}(\lambda_3)$.
 Since $\det{M}$ is the product of the elements on the main diagonal, then we have that $|\det{M}|_\q^s=|\lambda_1^3\lambda_2^4\lambda_3^3|_\q^s=\q^{-(3v_1+4v_2+3v_3)s}$.
 Since each component of $\overline{b_i}$ is greater or equal to $-v_{\q}(\lambda_1\lambda_2\lambda_3)=-(v_1+v_2+v_3)$, then we multiply the determinant by this measure for $b_1,b_2,b_3$ to obtain:
-\[\int_{\underline\lambda,\underline{a}}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)}d\mu(\underline{a})d\mu(\underline{\lambda}).\]
+\[\z{5}=\int_{\underline\lambda,\underline{a}}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)}d\mu(\underline{a})d\mu(\underline{\lambda}).\]
 Considering all the constraints of the $a$ variables, we multiply by 
 \[\q^{-v_{\q}(a_{11})-v_{\q}(a_{12})-v_{\q}(a_{21})-v_{\q}(a_{22})-v_{\q}(a_{31})}=\q^{2(v_1+v_2)+2(v_2+v_3)+v_2+\min\{v_1,v_3\}}\]
 to obtain:
 \begin{flalign*}
-&\int_{\underline\lambda}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)&=\\
+&\z{5}=\int_{\underline\lambda}\q^{-(3v_1+4v_2+3v_3)s+3f(v_1+v_2+v_3)+2v_1+5v_2+2v_3+\min\{v_1,v_3\}}d\mu(\underline\lambda)&=\\
 &=\int_{\underline\lambda}\q^{(3f+2-3s)v_1+(3f+5-4s)v_2+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(\underline\lambda)&=\\
 &=\int_{v_2\geq0}\q^{(3f+5-4s)v_2}d\mu(v_2)\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)&=\\
 &=\frac{1}{1-\q^{3f-4s}}\int_{(v_1,v_3)}\q^{(3f+2-3s)v_1+(3f+2-3s+2)v_3}\q^{\min\{v_1,v_3\}}d\mu(v_1)d\mu(v_3)
@@ -1027,20 +1028,20 @@ To compute this integral, we need to consider three cases:
 For the first case we transition $v_1\longmapsto{a}$ and $v_3-v_1\longmapsto{b}\Longrightarrow{v}_3\longmapsto{a}+b$, where $a,b\in\mathbb{Z}$, since they are differences of $p$-adic valuations.
 for this case, $\q^{\min\{v_1,v_3\}}=\q^{v_1}$, and we compute the integral as:
 \begin{flalign*}
-&\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0,b\geq1}\q^{(3f+3-3s)a}\q^{(3f+2-3s)(a+b)}&=\\
+&{\I_1}=\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0,b\geq1}\q^{(3f+3-3s)a}\q^{(3f+2-3s)(a+b)}&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\sum_{a\geq0}\q^{(6f+5-6s)a}\sum_{b\geq1}\q^{(3f+2-3s)b}&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\frac{\q^{3f+2-3s}}{1-\q^{3f+2-3s}}.
 \end{flalign*}
 The second case is symmetric, hence the result is identical.
 For the third case we have:
 \begin{flalign*}
-&\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1=v_3\geq0}\q^{(3f+3-3s)v_1}\q^{(3f+2-3s)v_3}&=\\
+&{\I_3}=\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1=v_3\geq0}\q^{(3f+3-3s)v_1}\q^{(3f+2-3s)v_3}&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\sum_{v_1\geq0}p^{(6f+5-6s)v_1}&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}.
 \end{flalign*}
 We sum up everything to obtain:
 \begin{flalign*}
-\zeta_{\LL_{4,\q}}^{\wedge}(s)&=\\
+\zeta_{\LL_{4,\q}}^{\wedge}(s)=2\I_1+\I_3&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}}{1-\q^{3f+2-3s}}+1\right)&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\left(\frac{2\q^{3f+2-3s}+1-\q^{3f+2-3s}}{1-\q^{3f+2-3s}}\right)&=\\
 &=\frac{1}{1-\q^{3f+5-4s}}\cdot\frac{1}{1-\q^{6f+5-6s}}\cdot\frac{1+\q^{3f+2-3s}}{1-\q^{3f+2-3s}}.
@@ -1116,11 +1117,11 @@ v_{\q}(c_1),v_{\q}(c_2),v_{\q}(c_3),v_{\q}(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
 \end{align*}
 Hence we multiply our integral $4$ times by the same measure $\p^{v_1+v_2+v_3+v_4}$, to obtain:
 \[
-\I=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4(v_1+v_2+v_3+v_4)}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
+\z{5}=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4(v_1+v_2+v_3+v_4)}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
 \]
 We denote $v_\lambda:=v_1+v_2+v_3+v_4$, so we can write:
 \[
-\I=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4v_\lambda}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
+\z{5}=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4v_\lambda}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
 \]
 \subsection{Computation of constraints on the $b$ elements}
 We consider the following product matrix elements:
@@ -1144,7 +1145,7 @@ By the listed constraints we obtain the measures:
 \end{flalign*}
 Hence we multiply our integral by these measures, to obtain:
 \[
-\I=\int_{\underline\lambda,\underline{a},b_{11}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
+\z{5}=\int_{\underline\lambda,\underline{a},b_{11}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
 \subsubsection{Integration by $b_{11}$}
 We observe that $b_{11}$ appears also in the following product matrix element:
 
@@ -1177,7 +1178,7 @@ p^{-\max\{\alpha,\beta\}},&v_{\q}(a_{11}a_{22})\geq\min\{\alpha,\beta\}. \\
 \]
 But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\q}(b_{11})=\q^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
 \begin{flalign*}
-&\I=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
+&\z{5}=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
 &=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{flalign*}
 with the constraint $v_{\q}(a_{11}a_{22})=v_{\q}(a_{11})+v_{\q}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
@@ -1212,7 +1213,7 @@ And $-a_{11}-v_2-v_3-v_4<{-v_3-v_4}\iff{-a_{11}-v_2}<{0}\iff{a_{11}>-v_2}$.
 
 Hence, $v_{\q}(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply our integral by $\mu(a_{33})$, to obtain:
 \begin{flalign*}
-\I=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\delta}\q^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})&=\\
+\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\delta}\q^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})&=\\
 &=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21}).
 \end{flalign*}
 We denote: $\gamma=\min\{0,v_2+a_{11}\}$.
@@ -1228,7 +1229,7 @@ And $-a_{22}-v_1-v_2-v_3<{-v_1-v_2}\iff{-a_{22}-v_3}<{0}\iff{a_{22}>-v_3}$.
 
 And hence, $v_{\q}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu_{\q}(a_{21})$, to obtain:
 \begin{flalign*}
-\I=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{v_1+v_2+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})=\\
+\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{v_1+v_2+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})=\\
 &=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22}).
 \end{flalign*}
 We denote: $\beta=\min\{0,v_3+a_{22}\}$.
