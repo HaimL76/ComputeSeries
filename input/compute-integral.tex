@@ -50,6 +50,7 @@
 \newcommand{\myand}{\text{\,and\,}}
 \newcommand{\oo}{\mathcal{O}_\mathfrak{p}}
 \newcommand{\ooo}{\mathcal{O}_\mathfrak{p}^\ast}
+\newcommand{\I}{\mathcal{I}}
 
 \title{ComputeIntegral}
 \author{haiml76 }
@@ -1115,11 +1116,11 @@ v_{\q}(c_1),v_{\q}(c_2),v_{\q}(c_3),v_{\q}(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
 \end{align*}
 Hence we multiply our integral $4$ times by the same measure $\p^{v_1+v_2+v_3+v_4}$, to obtain:
 \[
-\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4(v_1+v_2+v_3+v_4)}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
+\I=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4(v_1+v_2+v_3+v_4)}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
 \]
 We denote $v_\lambda:=v_1+v_2+v_3+v_4$, so we can write:
 \[
-\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4v_\lambda}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
+\I=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4v_\lambda}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
 \]
 \subsection{Computation of constraints on the $b$ elements}
 We consider the following product matrix elements:
@@ -1143,7 +1144,7 @@ By the listed constraints we obtain the measures:
 \end{flalign*}
 Hence we multiply our integral by these measures, to obtain:
 \[
-\int_{\underline\lambda,\underline{a},b_{11}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
+\I=\int_{\underline\lambda,\underline{a},b_{11}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
 \subsubsection{Integration by $b_{11}$}
 We observe that $b_{11}$ appears also in the following product matrix element:
 
@@ -1176,7 +1177,7 @@ p^{-\max\{\alpha,\beta\}},&v_{\q}(a_{11}a_{22})\geq\min\{\alpha,\beta\}. \\
 \]
 But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\q}(b_{11})=\q^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
 \begin{flalign*}
-&\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
+&\I=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
 &=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{flalign*}
 with the constraint $v_{\q}(a_{11}a_{22})=v_{\q}(a_{11})+v_{\q}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
@@ -1209,10 +1210,10 @@ But $-a_{11}-v_2-v_3-v_4\geq{-v_3-v_4}\iff{-a_{11}-v_2}\geq{0}\iff{a_{11}\leq-v_
 
 And $-a_{11}-v_2-v_3-v_4<{-v_3-v_4}\iff{-a_{11}-v_2}<{0}\iff{a_{11}>-v_2}$.
 
-Hence, $v_{\q}(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply out integral by $\mu(a_{33})$, to obtain:
+Hence, $v_{\q}(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply our integral by $\mu(a_{33})$, to obtain:
 \begin{flalign*}
-&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\delta}\q^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}&=\\
-&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\overset{\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{\min\{0,v_2+a_{11}\}}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})}.
+\I=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\delta}\q^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})&=\\
+&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21}).
 \end{flalign*}
 We denote: $\gamma=\min\{0,v_2+a_{11}\}$.
 \paragraph{Integration by $a_{21}$}
@@ -1227,8 +1228,8 @@ And $-a_{22}-v_1-v_2-v_3<{-v_1-v_2}\iff{-a_{22}-v_3}<{0}\iff{a_{22}>-v_3}$.
 
 And hence, $v_{\q}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu_{\q}(a_{21})$, to obtain:
 \begin{flalign*}
-&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{v_1+v_2+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)}{d\mu(a_{11})\mu(a_{22})}=\\
-&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\overset{\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\q^{\gamma}}{d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})}.
+\I=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{v_1+v_2+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})=\\
+&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22}).
 \end{flalign*}
 We denote: $\beta=\min\{0,v_3+a_{22}\}$.
 \subsubsection{Computation of constraints on $a_{11}$ and $a_{22}$}
