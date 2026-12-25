@@ -42,7 +42,7 @@
 \makeatother
 
 \newcommand{\e}{\mathfrak{e}}
-\newcommand{\p}{r}
+\newcommand{\qf}{r}
 \newcommand{\q}{\mathfrak{q}}
 \newcommand{\LL}{\mathcal{L}}
 \newcommand{\Aut}{\text{Aut}}
@@ -842,6 +842,7 @@ However, for our algebra $L_n$ transferring the computation of $\zeta_{L_{n,p}}^
 
 We have the following proposition as presented in \cite[\S{3.14}]{BermanGlazerSchein} (in somewhat different notations):
 \begin{proposition4}
+\label{prop:comp_when_rigid}
 Let $L$ be a nilpotent $\mathbb{Z}$-Lie Lattice and let $Z:=Z(L)$ be its center, such that $Z(L)<\gamma_2{L}$ and $L$ is $Z$-rigid. Let $\LL:=L\otimes_\mathbb{Z}\mathcal{O}_K$ where $\mathcal{O}_K$ is the ring of integers of some number field $K$ of dimension $f$ over $\mathbb{Q}$.
 Let $L_p$ be a local component of $L$ for some prime $p$, and let $\LL_p$ be a local component of $\LL$. 
 Let $G$ be the group of $L$-automorphisms, with the decomposition $G=N\rtimes{H}$, and $G^+,N^+,H^+$.
@@ -1085,7 +1086,7 @@ p^{-\max\{\alpha,\beta\}},&v_p(x-y)\geq\min\{\alpha,\beta\}\\
 Since $\mu_p$ is essentially a right-Haar measure, then we have that $\mu_p(x+p^\alpha\mathbb{Z})=\mu_p(p^\alpha\mathbb{Z})$ for every $p^\alpha\mathbb{Z}_p$-right (in our case bidirectional) coset $x+p^\alpha\mathbb{Z}$.
 \end{corollary}
 \subsection{Computation strategy}
-As explained in ..., since we are computing zeta functions for $\LL_{n,p}=L_{n,p}\otimes_\mathbb{Z}\mathcal{O}_K$, then we compute the zeta function for each $\mathfrak{p}$ in the decomposition of $p\mathcal{O}_K$ separately, their product being the zeta function for $\LL_{n,p}$. The result of this computation, for every element in the product, yields a rational function that varies
+As explained in \ref{prop:comp_when_rigid}, since we are computing zeta functions for $\LL_{n,p}=L_{n,p}\otimes_\mathbb{Z}\mathcal{O}_K$, then we compute the zeta function for each $\mathfrak{p}$ in the decomposition of $p\mathcal{O}_K$ separately, their product being the zeta function for $\LL_{n,p}$. The result of this computation, for every element in the product, yields a rational function that differs from the other elements only by the $\mathfrak{p}$-dependent values, namely the uniformizer $\pi_\mathfrak{p}$.
 \subsubsection{Computation of the integrand}
 Denote by $\psi:=|\det\varphi|_{\q}^s=|\det{h}|_{\q}^s$ the function that we want to integrate over the monoid $G^+(K)$. Since we compute for $n=5$, then by \ref{lem:automorphism-determinant}, we have that $|\det{h}|_{\q}^s=|\lambda_1|_\q^{4s}|\lambda_2|_\q^{6s}|\lambda_3|_\q^{6s}|\lambda_4|_\q^{4s}$.
 We denote by $v_1:=v_{\q}(\lambda_1),v_2:=v_{\q}(\lambda_2),v_3:=v_{\q}(\lambda_3),v_4:=v_{\q}(\lambda_4)$ the $\q$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
@@ -1115,15 +1116,15 @@ m_{4,10}&=c_4\lambda_2\lambda_3\lambda_1\lambda_1\in\oo\iff{v_{\q}(c_4\lambda_2\
 Hence we obtain the following constraints:
 \begin{align*}
 v_{\q}(c_1),v_{\q}(c_2),v_{\q}(c_3),v_{\q}(c_4)\geq-(v_1+v_2+v_3+v_4)\implies\\
-\implies\mu_\q(c_1)=\mu_\q(c_2)=\mu_\q(c_3)=\mu_\q(c_4)=\p^{v_1+v_2+v_3+v_4}.
+\implies\mu_\q(c_1)=\mu_\q(c_2)=\mu_\q(c_3)=\mu_\q(c_4)=\qf^{v_1+v_2+v_3+v_4}.
 \end{align*}
-Hence we multiply our integral $4$ times by the same measure $\p^{v_1+v_2+v_3+v_4}$, to obtain:
+Hence we multiply our integral $4$ times by the same measure $\qf^{v_1+v_2+v_3+v_4}$, to obtain:
 \[
-\z{5}=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4(v_1+v_2+v_3+v_4)}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
+\z{5}=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\qf^{4(v_1+v_2+v_3+v_4)}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
 \]
 We denote $v_\lambda:=v_1+v_2+v_3+v_4$, so we can write:
 \[
-\z{5}=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\p^{4v_\lambda}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
+\z{5}=\int_{\underline\lambda,\underline{a},\underline{b}}\psi\qf^{4v_\lambda}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(\underline{b}).
 \]
 \subsection{Computation of constraints on the $b$ elements}
 We consider the following product matrix elements:
@@ -1147,7 +1148,7 @@ By the listed constraints we obtain the measures:
 \end{flalign*}
 Hence we multiply our integral by these measures, to obtain:
 \[
-\z{5}=\int_{\underline\lambda,\underline{a},b_{11}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
+\z{5}=\int_{\underline\lambda,\underline{a},b_{11}}\psi\qf^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}d\mu(\underline\lambda)d\mu(\underline{a})d\mu(b_{11}).\]
 \subsubsection{Integration by $b_{11}$}
 We observe that $b_{11}$ appears also in the following product matrix element:
 
@@ -1180,8 +1181,8 @@ p^{-\max\{\alpha,\beta\}},&v_{\q}(a_{11}a_{22})\geq\min\{\alpha,\beta\}. \\
 \]
 But $\max\{\alpha,\beta\}=\max\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}=-v_2-v_3-\min\{v_1,v_4\}$, hence, for the case $v_{qp}\geq\min\{\alpha,\beta\}=\min\{-(v_1+v_2+v_3),-(v_2+v_3+v_4)\}$ we multiply our integral by $\mu_{\q}(b_{11})=\q^{v_2+v_3+\min\{v_1,v_4\}}$, to obtain:
 \begin{flalign*}
-\z{5}=&\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
-&=\int_{\underline\lambda,\underline{a}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
+\z{5}=&\int_{\underline\lambda,\underline{a}}\psi\qf^{4v_\lambda}\q^{2v_1+4v_2+4v_3+2v_4}\q^{v_2+v_3+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a})=\\
+&=\int_{\underline\lambda,\underline{a}}\psi\qf^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\min\{v_1,v_4\}}d\mu(\underline\lambda)d\mu(\underline{a}),
 \end{flalign*}
 with the constraint $v_{\q}(a_{11}a_{22})=v_{\q}(a_{11})+v_{\q}(a_{22})\geq-(v_2+v_3+\min\{v_1,v_4\})$.
 We denote: $v_{11}:=v_{\q}(a_{11})$, $v_{22}:=v_{\q}(a_{22})$ and $\delta:=\min\{v_1,v_4\}$.
@@ -1215,8 +1216,8 @@ And $-a_{11}-v_2-v_3-v_4<{-v_3-v_4}\iff{-a_{11}-v_2}<{0}\iff{a_{11}>-v_2}$.
 
 Hence, $v_{\q}(a_{33})\geq-(v_3+v_4)-\min\{0,v_2+a_{11}\}$ and we multiply our integral by $\mu(a_{33})$, to obtain:
 \begin{flalign*}
-\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\delta}\q^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})&=\\
-&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21}).
+\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\qf^{4v_\lambda}\q^{2v_1+5v_2+5v_3+2v_4+\delta}\q^{v_3+v_4}p^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21})&=\\
+&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22},a_{21}}}\psi\qf^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{\min\{0,v_2+a_{11}\}}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})\mu(a_{21}).
 \end{flalign*}
 We denote: $\gamma=\min\{0,v_2+a_{11}\}$.
 \paragraph{Integration by $a_{21}$}
@@ -1231,8 +1232,8 @@ And $-a_{22}-v_1-v_2-v_3<{-v_1-v_2}\iff{-a_{22}-v_3}<{0}\iff{a_{22}>-v_3}$.
 
 And hence, $v_{\q}(a_{21})\geq-(v_1+v_2)-\min\{0,v_3+a_{22}\}$ and we multiply our integral by $\mu_{\q}(a_{21})$, to obtain:
 \begin{flalign*}
-\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\p^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{v_1+v_2+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})=\\
-&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22}).
+\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\qf^{4v_\lambda}\q^{2v_1+5v_2+6v_3+3v_4+\delta}\q^{v_1+v_2+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22})=\\
+&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11},a_{22}}}\psi\qf^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta+\min\{0,v_3+a_{22}\}}\q^{\gamma}d\mu(\underline\lambda)d\mu(a_{11})\mu(a_{22}).
 \end{flalign*}
 We denote: $\beta=\min\{0,v_3+a_{22}\}$.
 \subsubsection{Computation of constraints on $a_{11}$ and $a_{22}$}
@@ -1274,12 +1275,12 @@ v_{22}={-(v_3+\alpha)}&\q^{\beta}=\q^{\min\{0,v_3-(v_3+\alpha)\}}=\q^{-\alpha}&\
 All this yields the polynomial: 
 \[\q^{v_3}+\sum_{i=1}^{\alpha}\q^{-i}\q^{v_3+i}(1-\q^{-1})=\q^3+\alpha\q^{v_3}(1-\q^{-1})=\q^{v_3}(1+\alpha(1-\q^{-1})),\] hence we multiply our integral by $\mu_\q(a_{22})$, to obtain:
 \begin{flalign*}
-\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta}\q^{\gamma}\q^{v_3}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11})=\\
-&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+3v_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).
+\z{5}=&\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\psi\qf^{4v_\lambda}\q^{3v_1+6v_2+6v_3+3v_4+\delta}\q^{\gamma}\q^{v_3}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11})=\\
+&=\underset{v_{11}+v_{22}\geq-(v_2+v_3+\delta)}{\int_{\underline\lambda,a_{11}}}\psi\qf^{4v_\lambda}\q^{3v_1+6v_2+7v_3+3v_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).
 \end{flalign*}
 \paragraph{Integration by $a_{11}$}
 Constraint $m_{1,5}$ and $m_{3,6}$ together imply that $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Considering the constraint $v_{11}+v_{22}\geq-(v_2+v_3+\delta)$, we check that this is already implied by $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Thus, we integrate by $a_{11}$ under this constraint, where $a_{11}$ depends on $v_1,v_2,v_3,v_4$, to obtain:
-\[\z{5}=\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\p^{4v_\lambda}\q^{3a_1+6a_2+7a_3+3a_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
+\[\z{5}=\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\qf^{4v_\lambda}\q^{3a_1+6a_2+7a_3+3a_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
 We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-\q^{-1}$.\\
 Since $v_1,v_2,v_3,v_4\geq0$, we consider the domain of integration $G^+(K)$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
 \begin{enumerate}
@@ -1321,8 +1322,8 @@ We notice that $v_1\geq{v_4}>v_2\implies{v_1}>v_2\iff-v_2>-v_1$, and also that $
     $\mu(a_{11})=\mu(\q^{-v_2}\oo)=\q^{-v_2}$.\\
     Putting all the above together yields the following integral:
 \begin{flalign*}
-\I_{1,1}:=&\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}(1+v_2\varphi)=\\
-&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(1+v_2\varphi).
+\I_{1,1}:=&\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}(1+v_2\varphi)=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(1+v_2\varphi).
 \end{flalign*}
 \item $-v_1\leq{v}_{11}\leq-v_2-1$\\
 This means $v_{11}=-(v_2+i)$, where $1\leq{i}\leq{v_1}-v_2$.\\
@@ -1332,8 +1333,8 @@ The measure $\mu(a_{11}=-(v_2+i))=\mu_{\q}(\q^{-(v_2+i)}\oo)-\mu_{\q}(\q^{-(v_2+
 \[\q^{\gamma}\mu_{\q}(a_{11})=\sum_{i=1}^{v_1-v_2}\q^{-i}\q^{v_2+i}\varphi=\sum_{i=1}^{v_1-v_2}\q^{v_2}\varphi=(v_1-v_2)\q^{v_2}\varphi.\]
 Thus, we have the following integral:
 \begin{flalign*}
-\I_{1,2}:=&\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\\
-&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_1-v_2)(\varphi+v_2\varphi^2).
+\I_{1,2}:=&\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}(v_1-v_2)\varphi(1+v_2\varphi)=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_1-v_2)(\varphi+v_2\varphi^2).
 \end{flalign*}
 \item $-v_1-v_2\leq{a_{11}}\leq{-v_1-1}$\\
 This means $a_{11}=-(v_1+i)$, where $1\leq{i}\leq{v_2}$.\\
@@ -1342,10 +1343,10 @@ $\mu(a_{11})=\q^{v_1+i}-\q^{v_1+i-1}=\q^{v_1+i}(1-\q^{-1})$.
 $\alpha=\min\{v_2,v_2-(v_1+i)+v_1\}=\min\{v_2,v_2-i\}$, but $i\geq{1}\implies\alpha=v_2-i$, where $i$ is in the said range. This means that at $a_{11}=-v_1-1$ we have a phase transition for $\alpha$.
 All the above yields the integral:
 \begin{flalign*}
-\I_{1,3}:=&\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\sum_{i=1}^{v_2}\q^{v_2-(v_1+i)}\q^{v_1+i}\varphi(1+(v_2-i)\varphi)\right]&=\\
-&=\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\p^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}\varphi\sum_{i=1}^{v_2}(1+(v_2-i)\varphi)\right]&=\\
-&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}\varphi(v_2+v_2^2\varphi-\sum_{i=1}^{v_2}i\varphi)&=\\
-&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2).
+\I_{1,3}:=&\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\qf^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\sum_{i=1}^{v_2}\q^{v_2-(v_1+i)}\q^{v_1+i}\varphi(1+(v_2-i)\varphi)\right]&=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\left[\psi\qf^{4v_\lambda}\q^{3v_1+6v_2+7v_3+4v_4}\q^{v_2}\varphi\sum_{i=1}^{v_2}(1+(v_2-i)\varphi)\right]&=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}\varphi(v_2+v_2^2\varphi-\sum_{i=1}^{v_2}i\varphi)&=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\q^{3v_1+7v_2+7v_3+4v_4}(v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2).
 \end{flalign*}
 \end{enumerate}
 Thus, our integral for case $1$ is the sum of the above three integrals.\\
@@ -1354,8 +1355,8 @@ Thus, our integral for this case is:
 \begin{flalign*}    
 \I_1:=\\
 &\I_{1,1}+\I_{1,2}+\I_{1,3}&=\\
-&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_1\varphi-v_2\varphi+a_1a_2\varphi^2-v_2^2\varphi^2+v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2\right)&=\\
-&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\p^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2\right).
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_1\varphi-v_2\varphi+a_1a_2\varphi^2-v_2^2\varphi^2+v_2\varphi+v_2^2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2\right)&=\\
+&=\int_{v_3>v_1\geq{v_4}>v_2}\psi\qf^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2\right).
 \end{flalign*}
 We denote $\xi=1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2$.\\
 To compute the integral, we need to compute the infinite sum over the subdomain $v_3>v_1\geq{v_4}>v_2$, but we cannot determine the boundaries of the variables $v_1,v_2,v_3,v_4$ in order to compute the sum directly.\\ Instead, we perform a change of variables by noticing first that $v_2\geq{0}$ is the only constraint on the minimal variable $v_2$, so we denote the difference $a=v_2-0=v_2\geq{0}$.\\
@@ -1368,40 +1369,40 @@ $v_1=a+b+c$.\\
 $v_2=a$.\\
 $v_3=a+b+c+d$.\\
 $v_4=a+b$.\\
-This change of variables applies for both $\psi\p^{4v_\lambda}\omega_4$ and $\xi$:
+This change of variables applies for both $\psi\qf^{4v_\lambda}\omega_4$ and $\xi$:
 \begin{flalign*}
-\psi\p^{4v_\lambda}\omega_4&=\\
-&=t^{4v_1+6v_2+6v_3+4v_4}\p^{4v_1+4v_2+4v_3+4v_4}\q^{3v_1+7v_2+7v_3+4v_4}&=\\
-&=(t^{4v_1}\p^{4v_1}\q^{3v_1})(t^{6v_2}\p^{4v_2}\q^{7v_2})(t^{6v_3}\p^{4v_3}\q^{7v_3})(t^{4v_4}\p^{4v_4}\q^{4v_4})&=\\
-&=(t^4\p^4\q^3)^{v_1}(t^6\p^4\q^7)^{v_2}(t^6\p^4\q^7)^{v_3}(t^4\p^4\q^4)^{v_4}&=\\
-&=(t^4\p^4\q^3)^{a+b+c}(t^6\p^4\q^7)^{a}(t^6\p^4\q^7)^{a+b+c+d}(t^4\p^4\q^4)^{a+b}&=\\
-&=(t^{20a}\p^{16a}\q^{21a})(t^{14b}\p^{12b}\q^{14b})(t^{10c}\p^{8c}\q^{10c})(t^{6d}\p^{4d}\q^{7d})&=\\
-&=(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\q^{10})^c(t^{6}\p^4\q^7)^d.
+\psi\qf^{4v_\lambda}\omega_4&=\\
+&=t^{4v_1+6v_2+6v_3+4v_4}\qf^{4v_1+4v_2+4v_3+4v_4}\q^{3v_1+7v_2+7v_3+4v_4}&=\\
+&=(t^{4v_1}\qf^{4v_1}\q^{3v_1})(t^{6v_2}\qf^{4v_2}\q^{7v_2})(t^{6v_3}\qf^{4v_3}\q^{7v_3})(t^{4v_4}\qf^{4v_4}\q^{4v_4})&=\\
+&=(t^4\qf^4\q^3)^{v_1}(t^6\qf^4\q^7)^{v_2}(t^6\qf^4\q^7)^{v_3}(t^4\qf^4\q^4)^{v_4}&=\\
+&=(t^4\qf^4\q^3)^{a+b+c}(t^6\qf^4\q^7)^{a}(t^6\qf^4\q^7)^{a+b+c+d}(t^4\qf^4\q^4)^{a+b}&=\\
+&=(t^{20a}\qf^{16a}\q^{21a})(t^{14b}\qf^{12b}\q^{14b})(t^{10c}\qf^{8c}\q^{10c})(t^{6d}\qf^{4d}\q^{7d})&=\\
+&=(t^{20}\qf^{16}\q^{21})^a(t^{14}\qf^{12}\q^{14})^b(t^{10}\qf^8\q^{10})^c(t^{6}\qf^4\q^7)^d.
 \end{flalign*}
 $\xi=1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2-\frac{v_2(v_2+1)}{2}\varphi^2=$\\
 $=1+a\varphi+(a+b+c)\varphi+a(a+b+c)\varphi^2-\frac{a(a+1)}{2}\varphi^2=$\\
 $=1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\frac{a}{2}\varphi^2$.\\
 Thus, our integral assumes its final form:
 \begin{flalign*}
-\I_1=&\int\limits_{\substack{a,c\geq0 \\ b,d\geq1}}\psi\p^{4(4a+3b+2c+d)}\omega_4\xi{d}\mu(a,b,c,d)= \\
-&=\sum_{\overset{\mathclap{\scriptstyle a,c\geq0}}{\mathclap{\scriptstyle b,d\geq1}}}(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\q^{10})^c(t^6\p^4\q^7)^d\left(1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\frac{a}{2}\varphi^2\right).
+\I_1=&\int\limits_{\substack{a,c\geq0 \\ b,d\geq1}}\psi\qf^{4(4a+3b+2c+d)}\omega_4\xi{d}\mu(a,b,c,d)= \\
+&=\sum_{\overset{\mathclap{\scriptstyle a,c\geq0}}{\mathclap{\scriptstyle b,d\geq1}}}(t^{20}\qf^{16}\q^{21})^a(t^{14}\qf^{12}\q^{14})^b(t^{10}\qf^8\q^{10})^c(t^6\qf^4\q^7)^d\left(1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\frac{a}{2}\varphi^2\right).
 \end{flalign*}
 Denote: 
-\[\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\q^{10})^c(t^6\p^4\q^7)^d,\]
+\[\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\qf^{16}\q^{21})^a(t^{14}\qf^{12}\q^{14})^b(t^{10}\qf^8\q^{10})^c(t^6\qf^4\q^7)^d,\]
 hence we break our integral in the following way:
 \[\sigma\left(1+2a\varphi+b\varphi+c\varphi-\frac{a^2}{2}\varphi^2+ab\varphi^2+ac\varphi^2-\frac{a}{2}\varphi^2\right)=\]\[=\sigma+2\varphi(a\sigma)+\varphi(b\sigma)+\varphi(c\sigma)-\frac{\varphi^2}{2}(a^2\sigma)+\varphi^2(ab\sigma)+\varphi^2(ac\sigma)-\frac{\varphi^2}{2}(a\sigma).
 \]
 To compute an expression of the form $a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\sigma$,\\
 where $\rho_a,\rho_b,\rho_c,\rho_d\in\{0,1,2\}$, we use Fubini's theorem for infinite sums, which says that:
 \begin{flalign*}
-&\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\p^{16}\q^{21})^a(t^{14}\p^{12}\q^{14})^b(t^{10}\p^8\p^{10})^c(t^6\p^4\q^7)^d\\
-&=\sum_{a\geq{0}}(t^{20}\p^{16}\q^{21})^a\sum_{b\geq{1}}(t^{14}\p^{12}\q^{14})^b\sum_{c\geq{0}}(t^{10}\p^8\p^{10})^c\sum_{d\geq1}(t^6\p^4\q^7)^d,\\
+&\sigma=\sum_{\overset{\mathclap{\scriptstyle a,c\geq{0}}}{\mathclap{\scriptstyle b,d\geq{1}}}}(t^{20}\qf^{16}\q^{21})^a(t^{14}\qf^{12}\q^{14})^b(t^{10}\qf^8\qf^{10})^c(t^6\qf^4\q^7)^d\\
+&=\sum_{a\geq{0}}(t^{20}\qf^{16}\q^{21})^a\sum_{b\geq{1}}(t^{14}\qf^{12}\q^{14})^b\sum_{c\geq{0}}(t^{10}\qf^8\qf^{10})^c\sum_{d\geq1}(t^6\qf^4\q^7)^d,\\
 \end{flalign*}
 hence
 \begin{flalign*}
 &a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\sigma=\\
-&=a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\left(\sum_{a\geq{0}}(t^{20}\p^{16}\q^{21})^a\right)\left(\sum_{b\geq{1}}(t^{14}\p^{12}\q^{14})^b\right)\left(\sum_{c\geq{0}}(t^{10}\p^8\q^{10})^c\right)\left(\sum_{d\geq{1}}(t^6\p^4\q^7)^d\right)=\\
-&=\left(a^{\rho_a}\sum_{a\geq{0}}(t^{20}\p^{16}\q^{21})^a\right)\left(b^{\rho_b}\sum_{b\geq1}(t^{14}\p^{12}\q^{14})^b\right)\left(c^{\rho_c}\sum_{c\geq0}(t^{10}\p^8\q^{10})^c\right)\left(d^{\rho_d}\sum_{d\geq1}(t^6\p^4\q^7)^d\right).\\
+&=a^{\rho_a}b^{\rho_b}c^{\rho_c}d^{\rho_d}\left(\sum_{a\geq{0}}(t^{20}\qf^{16}\q^{21})^a\right)\left(\sum_{b\geq{1}}(t^{14}\qf^{12}\q^{14})^b\right)\left(\sum_{c\geq{0}}(t^{10}\qf^8\q^{10})^c\right)\left(\sum_{d\geq{1}}(t^6\qf^4\q^7)^d\right)=\\
+&=\left(a^{\rho_a}\sum_{a\geq{0}}(t^{20}\qf^{16}\q^{21})^a\right)\left(b^{\rho_b}\sum_{b\geq1}(t^{14}\qf^{12}\q^{14})^b\right)\left(c^{\rho_c}\sum_{c\geq0}(t^{10}\qf^8\q^{10})^c\right)\left(d^{\rho_d}\sum_{d\geq1}(t^6\qf^4\q^7)^d\right).\\
 \end{flalign*}
 We use the following summation rules:
 \begin{flalign*}
@@ -1420,10 +1421,10 @@ which gives the two remaining rules:
 We code the product of series into Sage, to obtain the following rational function:
 \begin{flalign*}
 W_1(\q,\p,t)=\\
-&=-\frac{{\left(\q^{46} \p^{36} t^{44} - 2 \, \q^{45} \p^{36} t^{44} + \q^{35} \p^{28} t^{34} + \q^{31} \p^{24} t^{30}\right)} {\left(\q^{10} \p^{8} t^{10} + 1\right)} \q^{20} \p^{16} t^{20}}{{\left(\q^{21} \p^{16} t^{20} - 1\right)}^{3} {\left(\q^{7} \p^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \p^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \p^{4} t^{6} - 1\right)} {\left(\q^{5} \p^{4} t^{5} + 1\right)} {\left(\q^{5} \p^{4} t^{5} - 1\right)}}-\\
-&-\frac{{\left(\q^{24} \p^{20} t^{24} - \q^{22} \p^{16} t^{20} - \q^{15} \p^{12} t^{14} - \q^{11} \p^{8} t^{10} + 2 \, p - 1\right)} {\left(\q^{10} \p^{8} t^{10} + 1\right)} \q^{20} \p^{16} t^{20}}{{\left(\q^{21} \p^{16} t^{20} - 1\right)}^{3} {\left(\q^{7} \p^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \p^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \p^{4} t^{6} - 1\right)} {\left(\q^{5} \p^{4} t^{5} + 1\right)} {\left(\q^{5} \p^{4} t^{5} - 1\right)}},
+&=-\frac{{\left(\q^{46} \qf^{36} t^{44} - 2 \, \q^{45} \qf^{36} t^{44} + \q^{35} \qf^{28} t^{34} + \q^{31} \qf^{24} t^{30}\right)} {\left(\q^{10} \qf^{8} t^{10} + 1\right)} \q^{20} \qf^{16} t^{20}}{{\left(\q^{21} \qf^{16} t^{20} - 1\right)}^{3} {\left(\q^{7} \qf^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \qf^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \qf^{4} t^{6} - 1\right)} {\left(\q^{5} \qf^{4} t^{5} + 1\right)} {\left(\q^{5} \qf^{4} t^{5} - 1\right)}}-\\
+&-\frac{{\left(\q^{24} \qf^{20} t^{24} - \q^{22} \qf^{16} t^{20} - \q^{15} \qf^{12} t^{14} - \q^{11} \qf^{8} t^{10} + 2 \, p - 1\right)} {\left(\q^{10} \qf^{8} t^{10} + 1\right)} \q^{20} \qf^{16} t^{20}}{{\left(\q^{21} \qf^{16} t^{20} - 1\right)}^{3} {\left(\q^{7} \qf^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \qf^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \qf^{4} t^{6} - 1\right)} {\left(\q^{5} \qf^{4} t^{5} + 1\right)} {\left(\q^{5} \qf^{4} t^{5} - 1\right)}},
 \end{flalign*}
-and we compute the symmetry factor of $W_1$ by the formula: \[\mathfrak{s}(W_1):=\frac{W_1\left(\frac{1}{\q},\frac{1}{\p},\frac{1}{t}\right)}{W_1\left(\q,\p,t\right)}=\q^{12} \p^{8} t^{10}.\]
+and we compute the symmetry factor of $W_1$ by the formula: \[\mathfrak{s}(W_1):=\frac{W_1\left(\frac{1}{\q},\frac{1}{\p},\frac{1}{t}\right)}{W_1\left(\q,\p,t\right)}=\q^{12} \qf^{8} t^{10}.\]
 \subsubsection{Case 2: $\tilde\delta=v_1,\beta=v_3,\epsilon=v_2$}
 We have the following order relations:
 \begin{align*}
@@ -1434,8 +1435,8 @@ We observe that since $\beta\neq\tilde\delta$, we need to break this case into t
 \paragraph{Sub case 2.1: $v_1\geq{v}_2+v_3\iff-v_2-v_3\geq-v_1$}
 We do not have a phase transition in this sub case, hence our integral breaks into a sum of two integrals in the general form of the first two integrals of case 1, namely:
 \begin{flalign*}
-\I_{2,1}:=&\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\p^{4v_\lambda}\omega_4\left(1+v_2\right)+\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\p^{4v_\lambda}\omega_4\left(\varphi+v_3\varphi+a_2a_3\varphi^2\right)=\\
-&=\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\p^{4v_\lambda}\omega_4\left(1+v_2+\varphi+v_3\varphi+a_2a_3\varphi^2\right).
+\I_{2,1}:=&\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\qf^{4v_\lambda}\omega_4\left(1+v_2\right)+\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\qf^{4v_\lambda}\omega_4\left(\varphi+v_3\varphi+a_2a_3\varphi^2\right)=\\
+&=\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\qf^{4v_\lambda}\omega_4\left(1+v_2+\varphi+v_3\varphi+a_2a_3\varphi^2\right).
 \end{flalign*}
 But this integral breaks again into the sum of the integrals on all the different cones that are formed by linear orders that are compliant with our order relations $v_1\geq{v_3}$, ${v_1\geq{v_4}>v_2}$ and $v_1\geq{v_2}+v_3$, namely:
 \begin{enumerate}
@@ -1447,7 +1448,7 @@ But this integral breaks again into the sum of the integrals on all the differen
 \end{enumerate}
 For each cone we compute a different substitution of variables and the series product that is formed by it, taking their sum yields the rational function for this sub-case.
 \paragraph{Sub-case 2.2: $v_2+v_3>v_1\iff-v_1>-v_2+v_3$}
-\[\I_{2,2}:=\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\p^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_3\varphi-\frac{v_2^2}{2}\varphi^2+a_2a_1\varphi^2-\frac{v_3^2}{2}\varphi^2+a_3a_1\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_2}{2}\varphi^2-\frac{v_3}{2}\varphi^2+\frac{v_1}{2}\varphi^2\right)\]
+\[\I_{2,2}:=\int_{\substack{v_1\geq{v}_3\\v_1\geq{v}_4>v_2}}\psi\qf^{4v_\lambda}\omega_4\left(1+v_2\varphi+v_3\varphi-\frac{v_2^2}{2}\varphi^2+a_2a_1\varphi^2-\frac{v_3^2}{2}\varphi^2+a_3a_1\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_2}{2}\varphi^2-\frac{v_3}{2}\varphi^2+\frac{v_1}{2}\varphi^2\right)\]
 \begin{enumerate}
 \item $v_2+v_3>v_1\geq{v}_3\geq{v}_4>v_2$\\
 \item $v_2+v_3>v_1\geq{v}_4>v_3>v_2$\\
@@ -1458,7 +1459,7 @@ $v_3>v_1$\\
 $v_4>v_1$\\
 $v_4>v_2$\\
 \paragraph{Sub case 3.1: $-v_2-v_1>-v_4\iff{v_4>v_2+v_1}$}
-\[\I_3:=\int_{\substack{v_3>v_1\\v_4>v_1\\v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2\right)\]
+\[\I_3:=\int_{\substack{v_3>v_1\\v_4>v_1\\v_4>v_2}}\psi\qf^{4v_\lambda}\omega_1\left(1+v_2\varphi+v_1\varphi+a_1a_2\varphi^2\right)\]
 \begin{enumerate}
 \item $v_4>v_1+v_2\geq{v}_3>{v_2}>v_1$
 \item $v_4>v_1+v_2\geq{v}_2\geq{v_3}>v_1$
@@ -1469,7 +1470,7 @@ $v_4>v_2$\\
 \item $v_3\geq{v}_4>v_1+v_2\geq{v_1}\geq{v}_2$
 \end{enumerate}
 \paragraph{Sub case 3.2: $-v_4\geq-v_2-v_1\iff{v_2+v_1\geq{v}_4}$}
-\[\I_{3,2}:=\int_{\substack{v_3>v_1\\v_4>v_1\\v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+v_1\varphi+v_2\varphi-\frac{v_1^2}{2}\varphi^2+a_4a_1\varphi^2-\frac{v_2^2}{2}\varphi^2+a_4a_2\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2-\frac{v_2}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
+\[\I_{3,2}:=\int_{\substack{v_3>v_1\\v_4>v_1\\v_4>v_2}}\psi\qf^{4v_\lambda}\omega_1\left(1+v_1\varphi+v_2\varphi-\frac{v_1^2}{2}\varphi^2+a_4a_1\varphi^2-\frac{v_2^2}{2}\varphi^2+a_4a_2\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2-\frac{v_2}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
 \begin{enumerate}
 \item $v_1+v_2\geq{v}_4>v_3>{v_2}>v_1$
 \item $v_1+v_2\geq{v}_4>v_2\geq{v_3}>v_1$
@@ -1486,7 +1487,7 @@ $v_4>v_2$\\
 \begin{equation*}
 \begin{split}
 \I_{4,1}:=\int_{\substack{v_4>v_1\geq{v_3}\\
-v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+a_2a_4\varphi^2+v_2\varphi+v_3\varphi+a_3a_2\varphi^2-a_4a_2\varphi^2-\frac{v_2^2}{2}\varphi^2-a_2a_3\varphi^2+a_2a_4\varphi^2-\frac{v_3^2}{2}\varphi^2+\right.\\
+v_4>v_2}}\psi\qf^{4v_\lambda}\omega_1\left(1+a_2a_4\varphi^2+v_2\varphi+v_3\varphi+a_3a_2\varphi^2-a_4a_2\varphi^2-\frac{v_2^2}{2}\varphi^2-a_2a_3\varphi^2+a_2a_4\varphi^2-\frac{v_3^2}{2}\varphi^2+\right.\\
 \left.+a_3a_4\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_2}{2}\varphi^2-\frac{v_3}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)
 \end{split}
 \end{equation*}
@@ -1499,7 +1500,7 @@ v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+a_2a_4\varphi^2+v_2\varphi+v_3\varph
 \end{enumerate}
 \paragraph{Sub case 4.2: $-v_4\geq-v_2-v_3\iff{v_2+v_3\geq{v_4}}$}
 \[\I_{4,2}:=\int_{\substack{v_4>v_1\geq{v_3}\\
-v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+v_1\varphi+v_2\varphi-\frac{v_1^2}{2}\varphi^2+a_4a_1\varphi^2-\frac{v_2^2}{2}\varphi^2+a_4a_2\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2-\frac{v_2}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
+v_4>v_2}}\psi\qf^{4v_\lambda}\omega_1\left(1+v_1\varphi+v_2\varphi-\frac{v_1^2}{2}\varphi^2+a_4a_1\varphi^2-\frac{v_2^2}{2}\varphi^2+a_4a_2\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2-\frac{v_2}{2}\varphi^2+\frac{v_4}{2}\varphi^2\right)\]
 \begin{enumerate}
 \item $v_2+v_3\geq{v}_4>v_1\geq{v_2}\geq{v}_3$
 \item $v_2+v_3\geq{v}_4>v_1\geq{v_3}>v_2$
@@ -1508,13 +1509,13 @@ v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+v_1\varphi+v_2\varphi-\frac{v_1^2}{2
 \subsubsection{Case 5: $\tilde\delta=v_4,\beta=v_3,\epsilon=v_4$}
 $v_2\geq{v_4}>v_1\geq{v_3}$\\
 \[\I_5:=\int_{\substack{v_4>v_1\geq{v_3}\\
-v_4>v_2}}\psi\p^{4v_\lambda}\omega_1\left(1+v_4\varphi+v_3\varphi+a_3a_4\varphi^2-\frac{v_3^2}{2}\varphi^2-\frac{v_3}{2}\varphi^2\right)\]
+v_4>v_2}}\psi\qf^{4v_\lambda}\omega_1\left(1+v_4\varphi+v_3\varphi+a_3a_4\varphi^2-\frac{v_3^2}{2}\varphi^2-\frac{v_3}{2}\varphi^2\right)\]
 The only possible arrangement here is\\
 $v_2\geq{v_4}>v_1\geq{v_3}$\\
 \subsubsection{Case 6: $\tilde\delta=v_4,\beta=v_1,\epsilon=v_4$}
 $v_2\geq{v_4}>v_1$\\
 $v_3>v_1$\\
-\[\I_6:=\int_{\substack{v_2\geq{v_4}>v_1\\v_3>v_1}}\psi\p^{4v_\lambda}\omega_1\left(1+v_4\varphi+v_1\varphi+a_1a_4\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2\right)\]
+\[\I_6:=\int_{\substack{v_2\geq{v_4}>v_1\\v_3>v_1}}\psi\qf^{4v_\lambda}\omega_1\left(1+v_4\varphi+v_1\varphi+a_1a_4\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_1}{2}\varphi^2\right)\]
 \begin{enumerate}
 \item $v_2\geq{v}_4>v_3>{v_1}$
 \item $v_2\geq{v}_3\geq{v}_4>{v_1}$
@@ -1523,7 +1524,7 @@ $v_3>v_1$\\
 \subsubsection{Case 7: $\tilde\delta=v_1,\beta=v_1,\epsilon=v_4$}
 $v_2\geq{v_4}$\\
 $v_3>v_1\geq{v_4}$\\
-\[\I_7:=\int_{\substack{v_2\geq{v_4}\\v_3>v_1\geq{v_4}}}\psi\p^{4v_\lambda}\omega_4\left(1+v_4\varphi+v_1\varphi+a_1a_4\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_4}{2}\varphi^2\right)\]
+\[\I_7:=\int_{\substack{v_2\geq{v_4}\\v_3>v_1\geq{v_4}}}\psi\qf^{4v_\lambda}\omega_4\left(1+v_4\varphi+v_1\varphi+a_1a_4\varphi^2-\frac{v_4^2}{2}\varphi^2-\frac{v_4}{2}\varphi^2\right)\]
 \begin{enumerate}
 \item $v_2\geq{v}_3>{v}_1\geq{v_4}$
 \item $v_3>v_2>v_1\geq{v_4}$
@@ -1534,7 +1535,7 @@ $v_2\geq{v_4}$\\
 $v_1\geq{v_4}$\\
 $v_1\geq{v_3}$\\
 \paragraph{Sub-case 8.1: $v_1\geq{v_3+v_4}\iff-v_3-v_4\geq{v}_1$}
-\[\I_{8,1}:=\int_{\substack{v_2\geq{v_4}\\v_1\geq{v_4}\\v_1\geq{v_3}}}\psi\p^{4v_\lambda}\omega_4\left(1+v_4\varphi+v_3\varphi+a_3a_4\varphi^2\right)\]
+\[\I_{8,1}:=\int_{\substack{v_2\geq{v_4}\\v_1\geq{v_4}\\v_1\geq{v_3}}}\psi\qf^{4v_\lambda}\omega_4\left(1+v_4\varphi+v_3\varphi+a_3a_4\varphi^2\right)\]
 \begin{enumerate}
 \item $v_1\geq{v}_3+v_4\geq{v}_3>{v_2}\geq{v}_4$
 \item $v_1\geq{v}_3+v_4\geq{v}_2\geq{v_3}\geq{v}_4$
@@ -1545,7 +1546,7 @@ $v_1\geq{v_3}$\\
 \item $v_2>v_1\geq{v}_3+v_4\geq{v_4}>{v_3}$
 \end{enumerate}
 \paragraph{Sub-case 8.2: $v_3+v_4>v_1\iff-v_1>-v_3-v_4$}
-\[\I_{8,2}:=\int_{\substack{v_2\geq{v_4}\\v_1\geq{v_4}\\v_1\geq{v_3}}}\psi\p^{4v_\lambda}\omega_4\left(1+v_3\varphi+v_4\varphi-\frac{v_3^2}{2}\varphi^2+a_1a_3\varphi^2-\frac{v_4^2}{2}\varphi^2+a_1a_4\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_3}{2}\varphi^2-\frac{v_4}{2}\varphi^2+\frac{v_1}{2}\varphi^2\right)\]
+\[\I_{8,2}:=\int_{\substack{v_2\geq{v_4}\\v_1\geq{v_4}\\v_1\geq{v_3}}}\psi\qf^{4v_\lambda}\omega_4\left(1+v_3\varphi+v_4\varphi-\frac{v_3^2}{2}\varphi^2+a_1a_3\varphi^2-\frac{v_4^2}{2}\varphi^2+a_1a_4\varphi^2-\frac{v_1^2}{2}\varphi^2-\frac{v_3}{2}\varphi^2-\frac{v_4}{2}\varphi^2+\frac{v_1}{2}\varphi^2\right)\]
 \begin{enumerate}
 \item $v_3+v_4>v_1\geq{v}_3>{v_2}\geq{v}_4$
 \item $v_3+v_4>v_1\geq{v}_2\geq{v_3}\geq{v}_4$
@@ -1560,13 +1561,13 @@ With all the above, our final integral is $\I:=\I_1+\I_{2,1}+\I_{2,1}+\I_{2,2}+\
 \[\z{5}=W(\q,\p,t):=\]
 \[
 \frac{
-{\left(\q^{26} \p^{24} t^{28} + \q^{23} \p^{20} t^{24} - 2 \, \q^{17} \p^{16} t^{18} + \q^{16} \p^{16} t^{18} - 2 \, \q^{13} \p^{12} t^{14} + \q^{10} \p^{8} t^{10} - 2 \, \q^{9} \p^{8} t^{10} + \q^{3} \p^{4} t^{4} + 1\right)} {\left(\q^{13} \p^{12} t^{14} - 1\right)}
+{\left(\q^{26} \qf^{24} t^{28} + \q^{23} \qf^{20} t^{24} - 2 \, \q^{17} \qf^{16} t^{18} + \q^{16} \qf^{16} t^{18} - 2 \, \q^{13} \qf^{12} t^{14} + \q^{10} \qf^{8} t^{10} - 2 \, \q^{9} \qf^{8} t^{10} + \q^{3} \qf^{4} t^{4} + 1\right)} {\left(\q^{13} \qf^{12} t^{14} - 1\right)}
 }
 {
-{\left(\q^{7} \p^{8} t^{8} - 1\right)} {\left(\q^{7} \p^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \p^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \p^{4} t^{6} - 1\right)}^{2} {\left(\q^{5} \p^{4} t^{5} + 1\right)} {\left(\q^{5} \p^{4} t^{5} - 1\right)} {\left(\q^{3} \p^{4} t^{4} - 1\right)}
+{\left(\q^{7} \qf^{8} t^{8} - 1\right)} {\left(\q^{7} \qf^{6} t^{7} + 1\right)}^{2} {\left(\q^{7} \qf^{6} t^{7} - 1\right)}^{2} {\left(\q^{7} \qf^{4} t^{6} - 1\right)}^{2} {\left(\q^{5} \qf^{4} t^{5} + 1\right)} {\left(\q^{5} \qf^{4} t^{5} - 1\right)} {\left(\q^{3} \qf^{4} t^{4} - 1\right)}
 },
 \]
-which has the symmetry factor: $\mathfrak{s}(W):=\frac{W(\q,\p,t)}{W(\frac{1}{\q},\frac{1}{\p},\frac{1}{t})}=\q^{23}\p^{16}t^{20}$.
+which has the symmetry factor: $\mathfrak{s}(W):=\frac{W(\q,\p,t)}{W(\frac{1}{\q},\frac{1}{\p},\frac{1}{t})}=\q^{23}\qf^{16}t^{20}$.
 \begin{thebibliography}{2}
 \bibitem{BermanThesis} M. N. Berman,
 Proisomorphic zeta functions of groups, Ph.D. thesis, University of Oxford,
