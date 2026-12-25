@@ -1090,7 +1090,7 @@ Since $\mu_p$ is essentially a right-Haar measure, then we have that $\mu_p(x+p^
 \subsection{Computation strategy}
 \subsubsection{General explanation}
 As explained in \ref{prop:comp_when_rigid}, since we are computing zeta functions for $\LL_{n,p}=L_{n,p}\otimes_\mathbb{Z}\mathcal{O}_K$, then we compute the zeta function for each $\mathfrak{p}$ in the decomposition of $p\mathcal{O}_K$ separately, their product being the zeta function for $\LL_{n,p}$.
-For every such $\p$ , let $\pi_\p$ be its uniformizer, then, since every $x\in\oo$ is of the form $\pi_\p^ky$, for some $k\in\mathbb{Z}$ and $y\in\ooo$, then the measure of $G+$ for every $\p$ is determined by $\pi_\p$. We denote by $\q:=q_\p=|\pi_\p|_\p$ the $\p$-adic measure of the uniformizer, and thus, the computation of the integral yields a uniform formula which depends on $\q$, we multiply the result of this formula for each $\p$-dependent component, and we multiply them to obtain $\z{n}$.
+For every such $\p$ , let $\pi_\p$ be its uniformizer, and since every $x\in\oo$ is of the form $\pi_\p^ky$, for some $k\in\mathbb{Z}_{\geq0}$ and $y\in\ooo$, then the measure of $G+$ for every $\p$ is determined by $\pi_\p$, and we denote by $\q:=q_\p=|\pi_\p|_\p$ the $\p$-adic measure of the uniformizer. But all this means that we need to compute the integral only once, to obtain a formula which applies uniformly to all the primes, we set the specific $\q$ for each prime $\p$ to obtain a specific result, then we multiply all these results to obtain $\z{n}$. 
 \subsubsection{Computation steps}
 As explained in \ref{computation-algorithm}, we start with a diagonal matrix $h\in{H}+$ composed of arbitrary elements $\lambda_1,\dots,\lambda_{n-1}\in\oo$, and then:
 \begin{enumerate}
