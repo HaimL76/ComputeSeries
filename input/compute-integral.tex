@@ -821,6 +821,7 @@ Every $\varphi\in{G_{n}^{0}(\mathbb{Q}_{p})}$ can be written uniquely as $\varph
 where each $\mu_{\mathcal{N}_{i}}$ is Haar measure on $\mathcal{N}_{i}(\mathbb{Q}_{p})$ normalized so that\\ $\mu_{\mathcal{N}_{i}}(\mathcal{N}_{i}(\mathbb{Z}_{p}))=1$, and \[\mathcal{N}_{i}^{+}(h,u_{1},\dots,u_{i-1}):=\{u_{i}\in\mathcal{N}_{i} : \exists{u_{i+1},\dots,u_d}\,\mathrm{such}\,\mathrm{that}\,u_d\cdots{u_{1}}h\in{G_{n}^{+}(\mathbb{Q}_{p})}\}.\]
 
 \subsection{The Computation Algorithm}
+\label{computation-algorithm}
 This decomposition gives us the following recipe for computing our integral:\\
 Denote by $v_i=v_\p(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
 \begin{enumerate}
@@ -1089,9 +1090,17 @@ Since $\mu_p$ is essentially a right-Haar measure, then we have that $\mu_p(x+p^
 \subsection{Computation strategy}
 \subsubsection{General explanation}
 As explained in \ref{prop:comp_when_rigid}, since we are computing zeta functions for $\LL_{n,p}=L_{n,p}\otimes_\mathbb{Z}\mathcal{O}_K$, then we compute the zeta function for each $\mathfrak{p}$ in the decomposition of $p\mathcal{O}_K$ separately, their product being the zeta function for $\LL_{n,p}$.
-Let $\p$ be a prime ideal in the decomposition of $p\mathcal{O}_K$, and let $\pi_\p$ be its uniformizer. We denote by $\q:=q_\p=|\pi_\p|_\p$ the $\p$-adic measure of the uniformizer, and thus, the computation of the integral yields a uniform formula which depends on $\q$, we multiply the result of this formula for each $\p$-dependent component, and we multiply them to obtain $\z{n}$.
+For every such $\p$ , let $\pi_\p$ be its uniformizer, then, since every $x\in\oo$ is of the form $\pi_\p^ky$, for some $k\in\mathbb{Z}$ and $y\in\ooo$, then the measure of $G+$ for every $\p$ is determined by $\pi_\p$. We denote by $\q:=q_\p=|\pi_\p|_\p$ the $\p$-adic measure of the uniformizer, and thus, the computation of the integral yields a uniform formula which depends on $\q$, we multiply the result of this formula for each $\p$-dependent component, and we multiply them to obtain $\z{n}$.
 \subsubsection{Computation steps}
+As explained in \ref{computation-algorithm}, we start with a diagonal matrix $h\in{H}+$ composed of arbitrary elements $\lambda_1,\dots,\lambda_{n-1}\in\oo$, and then:
+\begin{enumerate}
+    \item We compute the expression $|\det{h}|_\q$ by the formula described in \ref{lem:automorphism-determinant}, we obtain an expression .
+    \item We construct a matrix $u\in{N}+$ by multiplying matrices as shown in ...,
+where in our case for $\z{5}$, we use the matrix computed by Berman in ...
+\item We multiply the two matrices $\varphi=uh$, and since $\varphi\in{G}+$, we get relations between the valuations of the elements of $u$ and the elements of $h$, as we show later.
+\item We
 
+\end{enumerate}
 \subsubsection{Computation of the integrand}
 Denote by $\psi:=|\det\varphi|_\p^s=|\det{h}|_\p^s$ the function that we want to integrate over the monoid $G^+(K)$. Since we compute for $n=5$, then by \ref{lem:automorphism-determinant}, we have that $|\det{h}|_\p^s=|\lambda_1|_\p^{4s}|\lambda_2|_\p^{6s}|\lambda_3|_\p^{6s}|\lambda_4|_\p^{4s}$.
 We denote by $v_1:=v_\p(\lambda_1),v_2:=v_\p(\lambda_2),v_3:=v_\p(\lambda_3),v_4:=v_\p(\lambda_4)$ the $\q$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
