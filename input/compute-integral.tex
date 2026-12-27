@@ -335,6 +335,7 @@ Notice that this computation of $\zeta_{L_{4,p}}^{\wedge}(s)$ was made for $L_{4
 Let $U_n(R)$ be the group of $n\times{n}$ upper unitriangular matrices over $R$. By the Mal'cev correspondence, ${\zeta^\wedge_{U_{n}(\mathbb{Z}_{p})}}(s)={\zeta^\wedge_{L_{n,p}}}(s)$, for all but finitely many primes $p$. This relates the subject of our research to the group-theoretic motivation presented at the beginning of this paper.
 \end{remark}
 \section{The automorphism group of $L_n$}
+We have defined in \ref{R-algebra-basic-definition} the structure of $L_n$ as a nilpotent Lie algebra over some ring $R$, in particular we discussed $L_n$ over $\mathbb{Z}$, $\mathbb{Z}_p$ and $\mathcal{O}_K$. It is clear that the same definition applies for $L_n$ as a Lie algebra over some field $F$, specifically for $\mathbb{Q}$, $\mathbb{Q}_p$ and $K$ as fraction fields of the above rings. This notion is necessary for the construction of the $p$-adic integral which forms the zeta function for the local factors $L_{n,p}$, as shall be explained later. In the following paragraphs we shall denote by $L_n$ the Lie algebra over any ring or a field, and we shall make the observation between them when necessary. The group of $L_n$-automorphisms shall also be denoted by $G_n$ regardless of the basic ring or field, until this observation is required.
 \subsection{The $L_n$-automorphisms}
 We present a set of lemmas that explain the structure of $L_n$-automorphisms, prior to the detailed discussion on them.
 \begin{lemma}
@@ -351,13 +352,16 @@ Let $\varphi\in{G}_n$ be an $L_n$-automorphism, then $\varphi$ is preserving the
 \begin{proof}
 Trivial for $r=1$.
 For $r>1$, let \[x=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\e_{i,i+k}\in\gamma_rL_n,\]
-and then
+and then:
 \[
-\varphi(x)=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\varphi(\e_{i,i+k})
+\varphi(x)=\varphi\left(\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\e_{i,i+k}\right)=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\varphi(\e_{i,i+k})
 ,\]
-but $\e_{i,i+k}=[\e_{i,i+k-1},\e_{i+k-1,i+k}]$ by \ref{lem:multiplication-rule}, thus \[\varphi(\e_{i,i+k})=[\varphi(\e_{i,i+k-1}),\varphi(\e_{i+k-1,i+k})],\] 
+but $\e_{i,i+k}=[\e_{i,i+k-1},\e_{i+k-1,i+k}]$ by \ref{lem:multiplication-rule}, thus \[
+\varphi(\e_{i,i+k})=\varphi\left([\e_{i,i+k-1},\e_{i+k-1,i+k}]\right)=[\varphi(\e_{i,i+k-1}),\varphi(\e_{i+k-1,i+k})],
+\] 
 but $r\leq{k}\leq{n-1}$, hence $\e_{i,i+k-1}\in\gamma_{r-1}L_n$,
-and by the assumption $\varphi(\e_{i,i+r-1})\in\gamma_{r-1}L_n$, thus $\varphi(\e_{i,i+k})\in[\gamma_{r-1}L_n,L_n]=\gamma_rL_n$, which holds for every $r$, thus it holds for $\varphi(x)$ being a linear combination of $\varphi(\e_{i,i+r})$, which means that $\varphi(\gamma_rL_n)\subseteq\gamma_rL_n$, but $\varphi^{-1}\in{G}_n$ is also an $L_n$-automorphism, it follows that $\gamma_rL_n=\varphi^{-1}(\varphi(\gamma_rL_n))\subseteq\varphi(\gamma_rL_n)$.
+and by the assumption $\varphi(\e_{i,i+r-1})\in\gamma_{r-1}L_n$, thus $\varphi(\e_{i,i+k})\in[\gamma_{r-1}L_n,L_n]=\gamma_rL_n$, which holds for every $r$, thus $\varphi(x)=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\varphi(\e_{i,i+k})\in\gamma_rL_n$.
+Let $x\in\gamma_rL_n$, and let $y=\varphi^{-1}(x)$, but $\varphi^{-1}$ is itself an $L_n$-automorphism, hence $y\in\gamma_rL_n$ by the assertion above, but then $x=\varphi(\varphi^{-1}(x))=\varphi(y)\in\varphi(\gamma_rL_n)$.
 \end{proof}
 \begin{corollary}
 \label{cor:main-diag-block}
