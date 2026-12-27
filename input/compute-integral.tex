@@ -335,10 +335,10 @@ Notice that this computation of $\zeta_{L_{4,p}}^{\wedge}(s)$ was made for $L_{4
 Let $U_n(R)$ be the group of $n\times{n}$ upper unitriangular matrices over $R$. By the Mal'cev correspondence, ${\zeta^\wedge_{U_{n}(\mathbb{Z}_{p})}}(s)={\zeta^\wedge_{L_{n,p}}}(s)$, for all but finitely many primes $p$. This relates the subject of our research to the group-theoretic motivation presented at the beginning of this paper.
 \end{remark}
 \section{The automorphism group of $L_n$}
-\subsection{The $L_{n,p}$-automorphisms}
-We present a set of lemmas that explain the structure of $L_{n,p}$-automorphisms, prior to the detailed discussion on them.
+\subsection{The $L_n$-automorphisms}
+We present a set of lemmas that explain the structure of $L_n$-automorphisms, prior to the detailed discussion on them.
 \begin{lemma}
-Let $\varphi\in{G}_n(\mathbb{Q}_p)$ be an $L$-automorphism, then $\varphi$ must comply with the multiplication rule of $L$, as established in \ref{lem:multiplication-rule}, that is: \[[\varphi(\e_{ij}),\varphi(\e_{kl})]=\varphi([\e_{ij},\e_{kl}])=\begin{cases}
+Let $\varphi\in{G}_n$ be an $L$-automorphism, then $\varphi$ must comply with the multiplication rule of $L$, as established in \ref{lem:multiplication-rule}, that is: \[[\varphi(\e_{ij}),\varphi(\e_{kl})]=\varphi([\e_{ij},\e_{kl}])=\begin{cases}
 \varphi(\e_{il}),&j=k\\
 -\varphi(\e_{kj}),&i=l\\
 0,&\text{otherwise}\\
@@ -346,26 +346,26 @@ Let $\varphi\in{G}_n(\mathbb{Q}_p)$ be an $L$-automorphism, then $\varphi$ must 
 \end{lemma}
 \begin{lemma}
 \label{lem:derived-filtration}
-Let $\varphi\in{G}_n(\mathbb{Q}_p)$ be an $L_n$-automorphism, then $\varphi$ is preserving the lower central series structure of ${L}$, that is, $\varphi(\gamma_r{L})=\gamma_r{L}$ for every $1\leq{r}\leq{n}-1$.
+Let $\varphi\in{G}_n$ be an $L_n$-automorphism, then $\varphi$ is preserving the lower central series structure of ${L}$, that is, $\varphi(\gamma_rL_n)=\gamma_rL_n$ for every $1\leq{r}\leq{n}-1$.
 \end{lemma}
 \begin{proof}
 Trivial for $r=1$.
-For $r>1$, let \[x=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\e_{i,i+k}\in\gamma_r{L},\]
+For $r>1$, let \[x=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\e_{i,i+k}\in\gamma_rL_n,\]
 and then
 \[
 \varphi(x)=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\varphi(\e_{i,i+k})
 ,\]
 but $\e_{i,i+k}=[\e_{i,i+k-1},\e_{i+k-1,i+k}]$ by \ref{lem:multiplication-rule}, thus \[\varphi(\e_{i,i+k})=[\varphi(\e_{i,i+k-1}),\varphi(\e_{i+k-1,i+k})],\] 
 but $r\leq{k}\leq{n-1}$, hence $\e_{i,i+k-1}\in\gamma_{r-1}{L}$,
-and by the assumption $\varphi(\e_{i,i+r-1})\in\gamma_{r-1}{L}$, thus $\varphi(\e_{i,i+k})\in[\gamma_{r-1}{L},{L}]=\gamma_r{L}$, which holds for every $r$, thus it holds for $\varphi(x)$ being a linear combination of $\varphi(\e_{i,i+r})$, which means that $\varphi(\gamma_r{L})\subseteq\gamma_r{L}$, but $\varphi^{-1}\in{G}_n(\mathbb{Q}_p)$ is also an ${L}$-automorphism, it follows that $\gamma_r{L}=\varphi^{-1}(\varphi(\gamma_r{L}))\subseteq\varphi(\gamma_r{L})$.
+and by the assumption $\varphi(\e_{i,i+r-1})\in\gamma_{r-1}L_n$, thus $\varphi(\e_{i,i+k})\in[\gamma_{r-1}L_n,L_n]=\gamma_rL_n$, which holds for every $r$, thus it holds for $\varphi(x)$ being a linear combination of $\varphi(\e_{i,i+r})$, which means that $\varphi(\gamma_rL_n)\subseteq\gamma_rL_n$, but $\varphi^{-1}\in{G}_n$ is also an $L_n$-automorphism, it follows that $\gamma_rL_n=\varphi^{-1}(\varphi(\gamma_rL_n))\subseteq\varphi(\gamma_rL_n)$.
 \end{proof}
 \begin{corollary}
 \label{cor:main-diag-block}
-Let $\varphi\in{G}_n(\mathbb{Q}_p)$, if $x\in\gamma_r{L}\setminus\gamma_k{L}$, for some $1\leq{r}<k\leq{n-1}$, then also $\varphi(x)\in\gamma_r{L}\setminus\gamma_k{L}$.
+Let $\varphi\in{G}_n(\mathbb{Q}_p)$, if $x\in\gamma_rL_n\setminus\gamma_kL_n$, for some $1\leq{r}<k\leq{n-1}$, then also $\varphi(x)\in\gamma_r{L}\setminus\gamma_kL_n$.
 \end{corollary}
 \begin{lemma}
 \label{lem:quotient-automorphism}
-Let $\gamma_r{L}$ be a sub-algebra, and let $\varphi$ be a $\gamma_r{L}$-automorphism, then $\varphi$ induces a $\sfrac{\gamma_r}{\gamma_k}$-automorphism for any $r<k\leq{n-1}$.
+Let $\gamma_rL_n$ be a sub-algebra, and let $\varphi$ be a $\gamma_rL_n$-automorphism, then $\varphi$ induces a $\sfrac{\gamma_r}{\gamma_k}$-automorphism for any $r<k\leq{n-1}$.
 \end{lemma}
 \begin{proof}
 Let $z=x+y$, where $x\in\gamma_r{L}\setminus\gamma_k{L}$ and $y\in\gamma_k{L}$, then by \ref{cor:main-diag-block}, $(\pi\varphi)(z)=\pi(\varphi(x)+\varphi(y))\in\pi(\varphi(x))+\pi(\gamma_k{L})=[\varphi(x)]\in\sfrac{\gamma_r}{\gamma_k}$, where $\pi:\gamma_r\rightarrow\sfrac{\gamma_r}{\gamma_k}$ is the canonical quotient map.
@@ -383,7 +383,7 @@ but, reversing the $\varphi$ arrows, the same applies for $\varphi^{-1}$, it fol
 \end{proof}
 \begin{lemma}
 \label{lem:diff-1-images}
-Let $\varphi\in{G}_n(\mathbb{Q}_p)$ be an ${L}$-automorphism, then $\{\varphi(\e_i) : 1\leq{i}\leq{n}-1\}$ determines $\varphi({L})$. 
+Let $\varphi\in{G}_n$ be an $L_n$-automorphism, then $\{\varphi(\e_i) : 1\leq{i}\leq{n}-1\}$ determines $\varphi(L_n)$. 
 \end{lemma}
 \begin{proof}
 By \ref{lem:multiplication-rule}, for every $1\leq{i}<j\leq{n}$ we have the following identity: 
