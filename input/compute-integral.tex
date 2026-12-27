@@ -346,7 +346,7 @@ Let $\varphi\in{G}_n$ be an $L$-automorphism, then $\varphi$ must comply with th
 \end{lemma}
 \begin{lemma}
 \label{lem:derived-filtration}
-Let $\varphi\in{G}_n$ be an $L_n$-automorphism, then $\varphi$ is preserving the lower central series structure of ${L}$, that is, $\varphi(\gamma_rL_n)=\gamma_rL_n$ for every $1\leq{r}\leq{n}-1$.
+Let $\varphi\in{G}_n$ be an $L_n$-automorphism, then $\varphi$ is preserving the lower central series structure of $L_n$, that is, $\varphi(\gamma_rL_n)=\gamma_rL_n$ for every $1\leq{r}\leq{n}-1$.
 \end{lemma}
 \begin{proof}
 Trivial for $r=1$.
@@ -356,24 +356,24 @@ and then
 \varphi(x)=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\varphi(\e_{i,i+k})
 ,\]
 but $\e_{i,i+k}=[\e_{i,i+k-1},\e_{i+k-1,i+k}]$ by \ref{lem:multiplication-rule}, thus \[\varphi(\e_{i,i+k})=[\varphi(\e_{i,i+k-1}),\varphi(\e_{i+k-1,i+k})],\] 
-but $r\leq{k}\leq{n-1}$, hence $\e_{i,i+k-1}\in\gamma_{r-1}{L}$,
+but $r\leq{k}\leq{n-1}$, hence $\e_{i,i+k-1}\in\gamma_{r-1}L_n$,
 and by the assumption $\varphi(\e_{i,i+r-1})\in\gamma_{r-1}L_n$, thus $\varphi(\e_{i,i+k})\in[\gamma_{r-1}L_n,L_n]=\gamma_rL_n$, which holds for every $r$, thus it holds for $\varphi(x)$ being a linear combination of $\varphi(\e_{i,i+r})$, which means that $\varphi(\gamma_rL_n)\subseteq\gamma_rL_n$, but $\varphi^{-1}\in{G}_n$ is also an $L_n$-automorphism, it follows that $\gamma_rL_n=\varphi^{-1}(\varphi(\gamma_rL_n))\subseteq\varphi(\gamma_rL_n)$.
 \end{proof}
 \begin{corollary}
 \label{cor:main-diag-block}
-Let $\varphi\in{G}_n(\mathbb{Q}_p)$, if $x\in\gamma_rL_n\setminus\gamma_kL_n$, for some $1\leq{r}<k\leq{n-1}$, then also $\varphi(x)\in\gamma_r{L}\setminus\gamma_kL_n$.
+Let $\varphi\in{G}_n(\mathbb{Q}_p)$, if $x\in\gamma_rL_n\setminus\gamma_kL_n$, for some $1\leq{r}<k\leq{n-1}$, then also $\varphi(x)\in\gamma_rL_n\setminus\gamma_kL_n$.
 \end{corollary}
 \begin{lemma}
 \label{lem:quotient-automorphism}
 Let $\gamma_rL_n$ be a sub-algebra, and let $\varphi$ be a $\gamma_rL_n$-automorphism, then $\varphi$ induces a $\sfrac{\gamma_r}{\gamma_k}$-automorphism for any $r<k\leq{n-1}$.
 \end{lemma}
 \begin{proof}
-Let $z=x+y$, where $x\in\gamma_r{L}\setminus\gamma_k{L}$ and $y\in\gamma_k{L}$, then by \ref{cor:main-diag-block}, $(\pi\varphi)(z)=\pi(\varphi(x)+\varphi(y))\in\pi(\varphi(x))+\pi(\gamma_k{L})=[\varphi(x)]\in\sfrac{\gamma_r}{\gamma_k}$, where $\pi:\gamma_r\rightarrow\sfrac{\gamma_r}{\gamma_k}$ is the canonical quotient map.
-Take $v=x+u$ for some $y\neq{u}\in\gamma_k{L}$, then $(\pi\varphi)(v)=[\varphi(x)]$ in the same way, thus $\pi\varphi$ is well-defined on elements of $\gamma_r{L}$, hence it commutes with $\varphi\pi$:
+Let $z=x+y$, where $x\in\gamma_rL_n\setminus\gamma_kL_n$ and $y\in\gamma_kL_n$, then by \ref{cor:main-diag-block}, $(\pi\varphi)(z)=\pi(\varphi(x)+\varphi(y))\in\pi(\varphi(x))+\pi(\gamma_kL_n)=[\varphi(x)]\in\sfrac{\gamma_r}{\gamma_k}$, where $\pi:\gamma_r\rightarrow\sfrac{\gamma_r}{\gamma_k}$ is the canonical quotient map.
+Take $v=x+u$ for some $y\neq{u}\in\gamma_kL_n$, then $(\pi\varphi)(v)=[\varphi(x)]$ in the same way, thus $\pi\varphi$ is well-defined on elements of $\gamma_rL_n$, hence it commutes with $\varphi\pi$:
 \[
 \begin{tikzcd}
-\gamma_r{L} \arrow[r, "\varphi", blue] \arrow[d, "\pi", green]
-& \gamma_r{L}
+\gamma_rL_n\arrow[r, "\varphi", blue]\arrow[d, "\pi", green]
+& \gamma_rL_n
 \arrow[d, "\pi", green] \\
 \sfrac{\gamma_r}{\gamma_k} \arrow[r, red, "\varphi", blue]
 & \sfrac{\gamma_r}{\gamma_k}
@@ -395,7 +395,7 @@ By \ref{lem:multiplication-rule}, for every $1\leq{i}<j\leq{n}$ we have the foll
 \end{proof}
 \subsection{The Group Structure}
 \subsubsection{Representing Matrices of $L_n$-Automorphisms}
-Let $\varphi\in{G_{n}}(K)$ be an ${L}$-automorphism, then $\varphi$ is a $d\times{d}$ matrix over $\mathbb{Q}_p$, where $d=\binom{n}{2}$, with respect to the ordered basis $B$, where $\varphi$ acts from the right on row vectors, that is:
+Let $\varphi\in{G_{n}}(K)$ be an $L_n$-automorphism, then $\varphi$ is a $d\times{d}$ matrix over $\mathbb{Q}_p$, where $d=\binom{n}{2}$, with respect to the ordered basis $B$, where $\varphi$ acts from the right on row vectors, that is:
 \[
 \varphi=(m_{ij})=\begin{bmatrix*}[l]
 \varphi_{12}\\
@@ -419,7 +419,7 @@ m_{d-1,1}&m_{d-1,2}&\cdots&m_{d-1,d}\\
 m_{d1}&m_{d2}&\cdots&m_{dd}\\
 \end{bmatrix*}\\,\]
 where $\varphi_{ij}=\varphi(\e_{ij})$.\\
-Note that by \ref{lem:derived-filtration}, the elements $\gamma_{k}{L}_{n,p}$, where $1\leq{k}\leq{n}-1$, of the lower central series are characteristic sub-algebras, thus $M$ has the block-diagonal form
+Note that by \ref{lem:derived-filtration}, the elements $\gamma_{k}L_{n,p}$, where $1\leq{k}\leq{n}-1$, of the lower central series are characteristic sub-algebras, thus $M$ has the block-diagonal form
 \[M=\begin{bmatrix}
 M_{11} & M_{12} & \cdots &\cdots & M_{1,n-1}\\
 0 & M_{22} & \cdots &\cdots& M_{2,n-1}\\
@@ -432,21 +432,21 @@ where each block $M_{ij}$ is an $(n-i)\times{(n-j)}$ matrix.\par
 Also note that $\begin{bmatrix}
 M_{11} & M_{12}\\
 0 & M_{22}\\
-\end{bmatrix}$ forms an element of $Aut_{\mathbb{Q}_{p}}(\sfrac{{L}_{n,p}}{\gamma_3})$. Berman determined this automorphism group for all $n$ and $p$ \cite[Proposition 3.6]{BermanThesis}. It follows that the block $M_{11}$ must be either diagonal or anti-diagonal.
+\end{bmatrix}$ forms an element of $Aut_{\mathbb{Q}_{p}}(\sfrac{L_n}{\gamma_3})$. Berman determined this automorphism group for all $n$ and $p$ \cite[Proposition 3.6]{BermanThesis}. It follows that the block $M_{11}$ must be either diagonal or anti-diagonal.
 \subsubsection{The general form of $G_n(K)$}
 \begin{lemma4}
 \label{lem:centralizer_subgroup}
-Let $L$ be any Lie $K$-algebra, and denote $C=C_L$, then $C(x)\leq{L}$, for every $x\in{L}$.
+Let $L$ be any Lie $K$-algebra, and denote $C=C_L$, then $C(x)\leq{L}_n$, for every $x\in{L}_n$.
 \end{lemma4}
 \begin{proof}
 For every $y,z\in{C}(x)$ we have 
 $[x,y+z]=[x,y]+[x,z]=0+0=0$, and by the Jacobi identity we have $-[x,[y,z]]=[z,[x,y]]+[y,[z,x]]=[z,0]+[y,0]=0$.
 \end{proof}
 \begin{corollary4}
-Let $x\in\{\e_1,\e_{n-1}\}$, then $\varphi(x)\in\e_1+\gamma_2{L}$ or $\varphi(x)\in\e_{n-1}+\gamma_2{L}$.
+Let $x\in\{\e_1,\e_{n-1}\}$, then $\varphi(x)\in\e_1+\gamma_2L_n$ or $\varphi(x)\in\e_{n-1}+\gamma_2L_n$.
 \end{corollary4}
 \begin{proof}
-By \ref{lem:quotient-automorphism}, $\varphi$ induces an $\sfrac{{L}}{\gamma_k}$-automorphism for every $2\leq{k}\leq{n-1}$. Since $\sfrac{\gamma_r}{\gamma_{r+1}}$ abelian and $\sfrac{\gamma_r}{\gamma_{r+2}}$ is not, for every $1\leq{k}\leq{n-2}$, we consider the quotient $\sfrac{{L}}{\gamma_3}$, and we denote $A(\e_i)={L}\setminus{C}_{\sfrac{{L}}{\gamma_3}}(\e_i)$, for every $1\leq{i}\leq{n}-1$, then:
+By \ref{lem:quotient-automorphism}, $\varphi$ induces an $\sfrac{L_n}{\gamma_k}$-automorphism for every $2\leq{k}\leq{n-1}$. Since $\sfrac{\gamma_r}{\gamma_{r+1}}$ abelian and $\sfrac{\gamma_r}{\gamma_{r+2}}$ is not, for every $1\leq{k}\leq{n-2}$, we consider the quotient $\sfrac{L_n}{\gamma_3}$, and we denote $A(\e_i)=L_n\setminus{C}_{\sfrac{L_n}{\gamma_3}}(\e_i)$, for every $1\leq{i}\leq{n}-1$, then:
 \[A(\e_i)=
 \begin{cases}
 \langle\e_2,\e_{24}\rangle,&i=1\\
@@ -456,17 +456,17 @@ By \ref{lem:quotient-automorphism}, $\varphi$ induces an $\sfrac{{L}}{\gamma_k}$
 \langle\e_{n-2},\e_{n-3,n-1}\rangle,&i=n-1,\\
 \end{cases},
 \]
-which means that $\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_1)=\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_{n-1})=\dim(\sfrac{{L}}{\gamma_3}\setminus{A}(\e_1))=\dim(\sfrac{{L}}{\gamma_3}\setminus{A}(\e_{n-1}))=\dim\sfrac{{L}}{\gamma_3}-2=2n-5$, but for any other $i\notin\{1,n-1\}$, $\dim{A}(\e_i)>2$, which implies that $\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_i)<2n-5$, and it is immediate that $\dim{C}_{\sfrac{{L}}{\gamma_3}}\left(\sum_{i=1}^{n-1}a_i\e_i\right)<\dim{C}_{\sfrac{{L}}{\gamma_3}}(\e_1)$.
-However, $C_{\sfrac{{L}}{\gamma_3}}(\e_i+x)=C_{\sfrac{{L}}{\gamma_3}}(\e_i)$ for any $x\in\gamma_2{L}$, because $[x,{L}]\subset\gamma_3{L}$, it follows that $\varphi(\e_1)\in\e_1+\gamma_2{L}$ or $\varphi(\e_1)\in\e_{n-1}+\gamma_2{L}$, and the same applies for $\varphi(\e_{n-1})$.
+which means that $\dim{C}_{\sfrac{L_n}{\gamma_3}}(\e_1)=\dim{C}_{\sfrac{L_n}{\gamma_3}}(\e_{n-1})=\dim(\sfrac{L_n}{\gamma_3}\setminus{A}(\e_1))=\dim(\sfrac{L_n}{\gamma_3}\setminus{A}(\e_{n-1}))=\dim\sfrac{{L}}{\gamma_3}-2=2n-5$, but for any other $i\notin\{1,n-1\}$, $\dim{A}(\e_i)>2$, which implies that $\dim{C}_{\sfrac{L_n}{\gamma_3}}(\e_i)<2n-5$, and it is immediate that $\dim{C}_{\sfrac{{L}}{\gamma_3}}\left(\sum_{i=1}^{n-1}a_i\e_i\right)<\dim{C}_{\sfrac{L_n}{\gamma_3}}(\e_1)$.
+However, $C_{\sfrac{L_n}{\gamma_3}}(\e_i+x)=C_{\sfrac{L_n}{\gamma_3}}(\e_i)$ for any $x\in\gamma_2L_n$, because $[x,L_n]\subset\gamma_3L_n$, it follows that $\varphi(\e_1)\in\e_1+\gamma_2L_n$ or $\varphi(\e_1)\in\e_{n-1}+\gamma_2L_n$, and the same applies for $\varphi(\e_{n-1})$.
 \end{proof}
 \begin{proposition4}
 \label{prop:block-diag-anti-diag}
 Let $\varphi\in{G}_n(K)$, then the upper left block $M_{11}$ of $\varphi$ is either diagonal or anti-diagonal.
 \end{proposition4}
 \begin{proof}
-Without loss of generality, assume that $\varphi(\e_1)\in\e_1+\gamma_2{L}$, then:
-\[\varphi(\e_{13})=[\varphi(\e_1),\varphi(\e_2)]\in[\e_1,\varphi(\e_2)]+[\gamma_2{L},\varphi(\e_2)]=[\e_1,\varphi(\e_2)]+\gamma_3{L},\]
-and since by $\ref{lem:derived-filtration}$, $\varphi(\e_{13})\in\gamma_2{L}\setminus\gamma_3{L}$, it follows that $\varphi(\e_2)\in\e_2+\gamma_2{L}$, which implies that $\varphi(\e_{13})\in\e_{13}+\gamma_3{L}$. Computing the same way for all $3\leq{i}\leq{n-1}$ shows that $\varphi(\e_i)\in\e_i+\gamma_2{L}$. Assuming that $\varphi(\e_1)\in\e_{n-1}+\gamma_2{L}$ and using the same considerations, shows that $\varphi(\e_i)\in\e_{n-i}+\gamma_2{L}$.
+Without loss of generality, assume that $\varphi(\e_1)\in\e_1+\gamma_2L_n$, then:
+\[\varphi(\e_{13})=[\varphi(\e_1),\varphi(\e_2)]\in[\e_1,\varphi(\e_2)]+[\gamma_2L_n,\varphi(\e_2)]=[\e_1,\varphi(\e_2)]+\gamma_3L_n,\]
+and since by $\ref{lem:derived-filtration}$, $\varphi(\e_{13})\in\gamma_2L_n\setminus\gamma_3L_n$, it follows that $\varphi(\e_2)\in\e_2+\gamma_2L_n$, which implies that $\varphi(\e_{13})\in\e_{13}+\gamma_3L_n$. Computing the same way for all $3\leq{i}\leq{n-1}$ shows that $\varphi(\e_i)\in\e_i+\gamma_2L_n$. Assuming that $\varphi(\e_1)\in\e_{n-1}+\gamma_2L_n$ and using the same considerations, shows that $\varphi(\e_i)\in\e_{n-i}+\gamma_2L_n$.
 \end{proof}
 \begin{corollary4}
 \label{cor:matrix-diag-anti-diag}
