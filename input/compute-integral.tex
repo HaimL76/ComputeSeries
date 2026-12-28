@@ -547,7 +547,7 @@ The group of diagonal $L_n$-automorphisms has a basic decomposition $G_n^0=N_n\r
 This is an immediate result, because $N_n\cap{H}_n=\{I_d\}$.
 \subsection{Full Decomposition of $L_n$-automorphisms}
 \subsubsection{The Automorphism $\varphi_r$}
-Fix $1\leq{r}\leq{n}-2$, and consider the map $\pi_r:G_n^0\rightarrow\text{Aut}_{K}(\sfrac{L_n}{\gamma_r})$, we denote $\varphi_r:=\ker\pi_r$, which forms as the set $N_r$ of all $d\times{d}$ matrices with $M_{ii}=I_{n-1}$ for all $1\leq{i}\leq{n-1}$, and $M_{1j}=0$ for all $j<r$.
+Fix $1\leq{r}\leq{n}-2$, and consider the map $\pi_r:G_n^0\rightarrow\text{Aut}_R(\sfrac{L_n}{\gamma_r})$, we denote $\varphi_r:=\ker\pi_r$, which forms as the set $N_r$ of all $d\times{d}$ matrices with $M_{ii}=I_{n-1}$ for all $1\leq{i}\leq{n-1}$, and $M_{1j}=0$ for all $j<r$.
 \[\varphi_r=(a_{ij}):=\begin{bmatrix}
     I_{n-1} &  & M_{1,r} & \cdots & M_{1,n-1} \\
      & I_{n-2} &  & & \\
@@ -555,7 +555,7 @@ Fix $1\leq{r}\leq{n}-2$, and consider the map $\pi_r:G_n^0\rightarrow\text{Aut}_
           & & & I_2 & \\
                & & & & 1\\
 \end{bmatrix}.\]
-We observe that since $M_{1,n-1}=\begin{bmatrix}a_{1m}&a_{2m}&\dots&a_{n-1,m}\end{bmatrix}^T$, then $N_{n-1}\cong{K}^{n-1}$. Indeed, the product of any two matrices $A=(a_{ij})$ and $B=(b_{ij})$ in $N_{n-1}$ is a unitriangular matrix with the block $M_{1,n-1}=\begin{bmatrix}
+We observe that since $M_{1,n-1}=\begin{bmatrix}a_{1m}&a_{2m}&\dots&a_{n-1,m}\end{bmatrix}^T$, then $N_{n-1}\cong{R}^{n-1}$. Indeed, the product of any two matrices $A=(a_{ij})$ and $B=(b_{ij})$ in $N_{n-1}$ is a unitriangular matrix with the block $M_{1,n-1}=\begin{bmatrix}
     c_{1m}&c_{2m}&\dots&c_{n-1,m}
 \end{bmatrix}^T$ where $c_{im}=a_{im}+b_{im}$.
 
@@ -608,7 +608,7 @@ Same applies for $[\varphi_r(\e_{n-r-2}),\varphi_r(\e_{n-1})]$ and the summand $
 
 \subsubsection{The Abelian Components}
 \subsubsection{The Automorphism $\varphi_{r,k}(a)$}
-Let $a\in{K}$, we define a map $\varphi_{r,k}(a):\sfrac{L_n}{\gamma_2}\rightarrow\sfrac{L_n}{\gamma_{r+1}}$ in the following way:
+Let $a\in{R}$, we define a map $\varphi_{r,k}(a):\sfrac{L_n}{\gamma_2}\rightarrow\sfrac{L_n}{\gamma_{r+1}}$ in the following way:
 \[
     \varphi_{r,k}(a)(\e_i)=\begin{cases}
         \e_{k,k+1}+a{\e_{k,k+r}} & : i=k\\
@@ -629,14 +629,20 @@ The $\varphi_{r,k}(a)$ extends naturally to an $L_n$-automorphism defined in the
 \]
 \end{proposition}
 \begin{proof}
-The suggested extension is compatible with the identity:\\ $[\varphi_{r,k}(a)(\e_{ij})]:=[\varphi_{r,k}(a)(\e_i),[\varphi_{r,k}(a)(\e_{i+1}),[\cdots,\varphi_{r,k}(a)(\e_{j-1})]\cdots]]=\\=[\e_{i+1},\e_{i+2},\dots,\e_{k-1},\e_k+a\e_{k,k+r},\e_{k+1},\dots,\e_{k+r}-a\e_{k+1,k+1+r},\e_{k+r+1},\dots,\e_{j-1},\e_j]=$
+The suggested extension is compatible with the identity:
 \begin{flalign*}
-&=[\e_{i+1},\e_{i+2},\dots,\e_{k-1},\e_k,\e_{k+1},\dots,\e_{k+r-1},\e_{k+r},\e_{k+r+1},\dots,\e_j]&(s_1)&+\\
-&+[\e_{i+1},\e_{i+2},\dots,\e_{k-1},a\e_{k,k+r},\e_{k+1},\dots,\e_{k+r-1},\e_{k+r},\e_{k+r+1},\dots,\e_j]&(s_2)&+\\
-&+[\e_{i+1},\e_{i+2},\dots,\e_{k-1},\e_k,\e_{k+1},\dots,\e_{k+r-1},-a\e_{k+1,k+1+r},\e_{k+r+1},\dots,\e_j]&(s_3)&+\\
-&+[\e_{i+1},\e_{i+2},\dots,\e_{k-1},a\e_{k,k+r},\e_{k+1},\dots,\e_{k+r-1},-a\e_{k+1,k+1+r},\e_{k+r+1},\dots,\e_j]&(s_4)&,
+&[\varphi_{r,k}(a)(\e_{ij})]:=[\varphi_{r,k}(a)(\e_i),[\varphi_{r,k}(a)(\e_{i+1}),[\cdots,\varphi_{r,k}(a)(\e_{j-1})]\cdots]]=\\
+&=[\e_1,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k+a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r}-a\e_{k+1,k+1+r},[\e_{k+r+1},[\dots,\e_{j-1}]\cdots],
 \end{flalign*}
-for every $1\leq{i}<j\leq{n}-1$, which comes from the fact that for our algebra the brackets operation commutes, that is $[[\e_{ij},\e_{jk}],\e_{kl}]=[\e_{ij},[\e_{jk},\e_{kl}]]$.\\
+for every $1\leq{i}<j\leq{n}-1$.
+Denote:
+\begin{flalign*}
+&s_1=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots],\\
+&s_2=[\e_1,[\e_{i+1},[\cdots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots],\\
+&s_3=[\e_1,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots],\\
+&s_4=[\e_i,[\e_{i+1},[\dots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\dots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\dots,\e_{j-1}],
+\end{flalign*}
+then $[\varphi_{r,k}(a)(\e_{ij})]=s_1+s_2+s_3+s_4$, which comes from the fact that for our algebra the brackets operation commutes, that is $[[\e_{ij},\e_{jk}],\e_{kl}]=[\e_{ij},[\e_{jk},\e_{kl}]]$.\\
 But $a\e_{k,k+r}$ commutes with $\e_{k+1}$, thus $s_2=0$ unless $j-1=k\iff{j=k+1}$. Also in the same way, $-a\e_{k+1,k+1+r}$ commutes with $\e_{k+r}$, thus $s_3=0$ unless $i=k+r$, and it is readily seen that both conditions are not met together, thus $[\varphi_{r,k}(a)(\e_{ij})]$ is either $s_1$, or $s_1+s_2$ or $s_1+s_3$, as defined.
 \end{proof}
 Thus, $\varphi_{r,k}$ has the identity matrices $I_{n-1},I_{n-2},\dots,1$ on its main diagonal, the $(1,r)$ block $M_{1r}=(m_{ij})$ where $m_{kk}$ and $m_{k+r,k+1}$ are the only nonzero elements
@@ -765,7 +771,7 @@ $b_{12}a_{21}+c_1\rightarrow{c_1}$\\
 $b_{22}a_{21}+c_2\rightarrow{c_2}$\\
 $b_{31}a_{33}+c_3\rightarrow{c_3}$\\
 $b_{41}a_{33}+c_4\rightarrow{c_4}$,\\
-which yields the same form of matrix for $N_n(K$) computed by \cite[\S{3.3}]{BermanThesis}\\
+which yields the same form of matrix for $N_n$ computed by \cite[\S{3.3}]{BermanThesis}\\
 Indeed, we chose this particular order of composition to achieve this particular form, while choosing a different order would yield an isomorphic group, as mentioned above.
 \end{example}
 \begin{proposition}
