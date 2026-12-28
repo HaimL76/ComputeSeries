@@ -778,18 +778,20 @@ Let $n\geq{4}$, then $G_n^0(\mathbb{Z}_p)$ is a subgroup of $G_n^0(\mathbb{Q}_p)
 \begin{proof}
 This comes naturally from the fact that \\
 $H_n(\mathbb{Z}_p)=\{\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_1\lambda_2,\dots,\lambda_1\lambda_2\cdots\lambda_{n-1}) : \lambda_1,\lambda_2,\dots,\lambda_{n-1}\in\mathbb{Z}_p^\ast\}$, and $N_n(\mathbb{Z}_p)=N_n(\mathbb{Q}_p)\cap{G}_n(\mathbb{Z}_p)$, both are subgroups of $G_n^0(\mathbb{Z}_p)$ whose intersection is trivial, with the same structure as $N_n(\mathbb{Q}_p)$ and $H_n(\mathbb{Q}_p)$, respectively.
-\begin{corollary}
+\begin{corollary4}
 The subgroup $N_n(\mathbb{Z}_p)$ has the decomposition $N=\tilde{N}_{n-1}\rtimes({\tilde{N}_{n-2,0}}\rtimes(\tilde{N}_{n-2,1}\rtimes(\tilde{N}_{n-2,2}\rtimes(\tilde{N}''_{n-2}\rtimes{\tilde{N}'_{n-2}}))))\rtimes(\tilde{N}_{n-3,0}\rtimes\cdots\rtimes(\tilde{N}_{3,0}\rtimes\cdots\rtimes(\tilde{N}_{2,0}\rtimes\cdots\rtimes(\tilde{N}_{2,n-3}\rtimes\tilde{N}_2,n-2)\rtimes\cdots)\rtimes\cdots))$, where $\tilde{N}_{r}=N_{r}\cap{N(\mathbb{Z}_{p})}$ and $\tilde{N}_{r,k}=\{\varphi_{r,k}(a) : a\in\mathbb{Z}_{p}\}$, and this decomposition is unique up to the order of the factors.
-\end{corollary}
+\end{corollary4}
 \end{proof}
-\subsection{Full Decomposition of the Zeta-Function}
-We aim at computing $\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_{n}^{+}(\mathbb{Q}_p)}|\det{\varphi}|_p^sd\mu_{G_{n}(\mathbb{Z}_p)\varphi}$, which is the product of the function $|det\varphi|_p^s$ by the measure of domain of integration.\\
-\subsection{The function Under the integral}
-\begin{lemma}
+\subsection{Full decomposition of the zeta function}
+We aim at computing $\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_n^+}|\det{\varphi}|_p^sd\mu_{G_{n}\varphi}$, which is the product of the function $|det\varphi|_p^s$ by the measure of $G_n^+$ the domain of integration.
+We recall that $G_n=\Aut_{\mathbb{Z}_p}(L_n)$ is the group of $L_n$-automorphisms which are invertible over $\mathbb{Z}_p$, while $G_n^+=\Aut_{\mathbb{Q}_p}(L_n)\cap{M}_d(\mathbb{Z}_p)$ is the monoid of all the $L
+_n$-automorphisms which are invertible over $\mathbb{Q}_p$ whose coefficients are in $\mathbb{Z}_p$. When we discuss zeta functions over a base extension $K$ of $\mathbb{Q}_p$, we shall denote by $G_n$ the group of $L_n$-automorphisms over its ring of integers $\mathcal{O}_K$ and by $G_n^+$ the monoid of $L_n$-autorphisms over $K$ whose coefficients are in $\mathcal{O}_K$.
+\subsubsection{The function under the integral}
+\begin{lemma4}
 \label{lem:automorphism-determinant}
 Let $\varphi$ be an $L_n$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, then:
 \[|\det\varphi|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^{i(n-i)s}.\]
-\end{lemma}
+\end{lemma4}
 \begin{proof}
 By the structure of the main diagonal of $\varphi$ given in $\ref{lem:automorphism-diagonal}$, the determinant  $\det\varphi$ is the product of all the occurrences of $\lambda_1,\lambda_2,\dots,\lambda_{n-1}$ on the diagonal, which is $\#\lambda_i(n)=i(n-i)$. We prove this formula by induction, for $n=4$ the diagonal of $\varphi$ is $\mathrm{diag}(\lambda_1,\lambda_2,\lambda_3,\lambda_1\lambda_2,\lambda_2\lambda_3,\lambda_1\lambda_2\lambda_3)$, and we count the elements:
 \begin{flalign*}
