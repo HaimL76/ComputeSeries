@@ -525,7 +525,7 @@ for some $\lambda_1,\lambda_2,\dots,\lambda_{n-1},\delta_1,\delta_2,\dots,\delta
 \end{proof}
 A simple check would show that $H$ is not necessarily normal in $G_n^0$.
 \subsubsection{The Unipotent Radical}
-Let $a$ and $h$ be an arbitrary automorphism and a diagonal automorphism, respectively, and let $u=h^{-1}a$, then $a=uh$.
+Let $a$ and $h$ be an arbitrary automorphism and a diagonal automorphism, respectively, and let $u=h^{-1}a\in{G}_n^0$.
 \begin{lemma4}
 \label{lem:u-unitriangular}
 The matrix $u=(u_{ij})$ is unitriangular.
@@ -533,21 +533,21 @@ The matrix $u=(u_{ij})$ is unitriangular.
 \begin{proof}
 $h=\mathrm{diag}(a_{11},a_{22},\dots)$, which implies that $h^{-1}=\mathrm{diag}(a_{11}^{-1},a_{22}^{-1},\dots)$, thus $u=h^{-1}a$ has $u_{ii}=a_{ii}^{-1}a_{ii}=1$, for all $1\leq{i}\leq{d}$.
 \end{proof}
-From the construction, it is immediate to assert that every $\varphi\in{G}_n^0(K)$ has the unique factorization $\varphi=uh$, an we denote the set $N_n(K):=\{u\in{G}_n^0(K)\}$, the set of all unitriangular $L_n$-automorphisms.
+From the construction, it is immediate that every $\varphi\in{G}_n^0$ has the unique factorization $\varphi=uh$, an we denote by $N_n$, the set of all unitriangular $L_n$-automorphisms.
 \begin{lemma4}
 \label{lem:n-normal-subgroup}
-The set $N_n(K)$ is a normal subgroup of $G_n^0(K)$.
+The set $N_n$ is a normal subgroup of $G_n^0$.
 \end{lemma4}
 \begin{proof}
-The product of two unitriangular matrices is itself a triangular matrix. Let $w\in{G}_n^0(K)$ a unitriangular $L_n$-automorphism. For any $a\in{G}_n^0$, we have the unique factorization $a=uh$, for some $u\in{N}_n(K)$ and $h\in{H}_n(K)$, thus $awa^{-1}=(uh)w(uh)^{-1}=u(hwh^{-1})u^{-1}$, but then $b=hwh^{-1}=(b_{ij})$ has $b_{ii}=h_{ii}\cdot{1}\cdot{h}_{ii}^{-1}=1$, for all $1\leq{i}\leq{d}$, hence $b$ and therefore $ubu^{-1}$ also belong to $N_n(K)$.
+The product of two unitriangular matrices is itself a triangular matrix. Let $w\in{G}_n^0$ a unitriangular $L_n$-automorphism. For any $a\in{G}_n^0$, we have the unique factorization $a=uh$, for some $u\in{N}_n$ and $h\in{H}_n$, thus $awa^{-1}=(uh)w(uh)^{-1}=u(hwh^{-1})u^{-1}$, but then $b=hwh^{-1}=(b_{ij})$ has $b_{ii}=h_{ii}\cdot{1}\cdot{h}_{ii}^{-1}=1$, for all $1\leq{i}\leq{d}$, hence $b$ and therefore $ubu^{-1}$ also belongs to $N_n$.
 \end{proof}
 \begin{corollary4}
-The group of diagonal $L_n$-automorphisms has a basic decomposition $G_n^0(K)=N_n(K)\rtimes{H}_n(K)$.
+The group of diagonal $L_n$-automorphisms has a basic decomposition $G_n^0=N_n\rtimes{H}_n$.
 \end{corollary4}
-This is an immediate result, because $N_n(K)\cap{H}_n(K)=\{I_d\}$.
+This is an immediate result, because $N_n\cap{H}_n=\{I_d\}$.
 \subsection{Full Decomposition of $L_n$-automorphisms}
 \subsubsection{The Automorphism $\varphi_r$}
-Fix $1\leq{r}\leq{n}-2$, and consider the map $\pi_r:G_n^0(K)\rightarrow\text{Aut}_{K}(\sfrac{L_n}{\gamma_r})$, we denote $\varphi_r:=\ker\pi_r$, which forms as the set $N_r$ of all $d\times{d}$ matrices with $M_{ii}=I_{n-1}$ for all $1\leq{i}\leq{n-1}$, and $M_{1j}=0$ for all $j<r$.
+Fix $1\leq{r}\leq{n}-2$, and consider the map $\pi_r:G_n^0\rightarrow\text{Aut}_{K}(\sfrac{L_n}{\gamma_r})$, we denote $\varphi_r:=\ker\pi_r$, which forms as the set $N_r$ of all $d\times{d}$ matrices with $M_{ii}=I_{n-1}$ for all $1\leq{i}\leq{n-1}$, and $M_{1j}=0$ for all $j<r$.
 \[\varphi_r=(a_{ij}):=\begin{bmatrix}
     I_{n-1} &  & M_{1,r} & \cdots & M_{1,n-1} \\
      & I_{n-2} &  & & \\
@@ -660,7 +660,7 @@ M_{1r}=(m_{ij}):=\begin{bmatrix}
 that is, $m_{k,k}=a$ and $m_{k+r,k+1}=-a$.
 And the lower blocks $M_{2,r+1},M_{3,r+2},\dots,M_{n-2,n-1}$ may have an element with the value $a$ or $-a$, according to the definition of the extended $L_n$-automoprhism.
 \begin{proposition}
-Fix $r$ and $k$, and let $N_{r,k}:=\{N_{r,k}(a) : a\in{K}\}$, then $N_{r,k}<G_n^0(K)$ and $N_{r,k}\cong{K}$.
+Fix $r$ and $k$, and let $N_{r,k}:=\{N_{r,k}(a) : a\in{K}\}$, then $N_{r,k}<G_n^0$ and $N_{r,k}\cong{K}$.
 \end{proposition}
 \begin{proof}
 Define a map $\psi:K\rightarrow{N}_{r,k}$ by $\psi(a):=\varphi_{r,k}(a)$ for all $a\in{K}$.
@@ -677,12 +677,12 @@ $\varphi_{n-2,k,l}(a)(\e_i):=\begin{cases}
 $\varphi_{n-2,k,l}(a)$ extends to and $L_n$-automorphism which operates diagonally on $\gamma_2L_n$.
 \end{proposition}
 The proof here is similar to the proof for $\varphi_{r,k}(a)$.\\
-We denote $\varphi'_{n-2}(a):=\varphi_{n-2,1,2}(a)$ and $\varphi''_{n-2}(a):=\varphi_{n-2,n-1,1}(a)$, and it is readily seen that $N'_{n-2}:=\{\varphi'_{n-2}(a) : a\in{K}\}$ and $N''_{n-2}:=\{\varphi''_{n-2}(a) : a\in{K}\}$ are abelian subgroups of $G_n^0(K)$.
+We denote $\varphi'_{n-2}(a):=\varphi_{n-2,1,2}(a)$ and $\varphi''_{n-2}(a):=\varphi_{n-2,n-1,1}(a)$, and it is readily seen that $N'_{n-2}:=\{\varphi'_{n-2}(a) : a\in{K}\}$ and $N''_{n-2}:=\{\varphi''_{n-2}(a) : a\in{K}\}$ are abelian subgroups of $G_n^0$.
 \subsubsection{The Full Decomposition}
 \begin{proposition}
 \label{prop:psi.automorphism}
 Let $r<n-2$ and let $\varphi_r\in{N}_r$, and denote $M_{1r}=(m_{ij})$. \\
-Let $\psi\in{G}_n^0(K)$ be the $L_n$-automorphism defined in the following way:
+Let $\psi\in{G}_n^0$ be the $L_n$-automorphism defined in the following way:
 \[\psi_r:=\varphi_r\circ\varphi_{r,n-r}(-m_{n-r,n-r})\circ\cdots\circ\varphi_{r,1}(-m_{11})\circ\varphi_{r,0}(-m_{r+1,1}).\]
 Then $\psi_r\in{N_{r+1}}$.
 \end{proposition}
@@ -696,12 +696,12 @@ Then $\psi_{n-2}\in{N_{n-1}}$.
 Proof is the same as for the previous proposition, with proper adjustments.
 \begin{corollary}
 \label{cor:Nr.decomposition}
-As subgroups of $G_n^0(K)$, we have the following decompositions:\\
+As subgroups of $G_n^0$, we have the following decompositions:\\
 For all $2\leq{r}<{n-2}$:\\ 
 \[N_{r}=N_{r+1}\rtimes(N_{r,0}\rtimes(\cdots\rtimes(N_{r,n-r-1}\rtimes{N_{r,n-r}})\rtimes\cdots)).\]
 For $r=n-2$:\\ 
 \[N_{n-2}=N_{n-1}\rtimes({N_{n-2,0}}\rtimes(N_{n-2,1}\rtimes(N_{n-2,2}\rtimes(N''_{n-2}\rtimes{N'_{n-2}})))).\]
-We conclude that $N_n(K)=N_2(K)$ has the decomposition:\\ $N=N_3\rtimes\left(N_{2,0}\rtimes\cdots\rtimes\left(N_{2,n-3}\rtimes{N}_{2,n-2}\right)\rtimes\cdots\right)=$\\
+We conclude that $N_n=N_2$ has the decomposition:\\ $N=N_3\rtimes\left(N_{2,0}\rtimes\cdots\rtimes\left(N_{2,n-3}\rtimes{N}_{2,n-2}\right)\rtimes\cdots\right)=$\\
 $=N_4\rtimes\left(N_{3,0}\rtimes\cdots\rtimes\left(N_{2,0}\rtimes\cdots\rtimes\left(N_{2,n-3}\rtimes{N}_{2,n-2}\right)\rtimes\cdots\right)\rtimes\cdots\right)=$\\
 $\vdots$\\
 $=N_{n-1}\rtimes({N_{n-2,0}}\rtimes(N_{n-2,1}\rtimes(N_{n-2,2}\rtimes(N''_{n-2}\rtimes{N'_{n-2}}))))\rtimes(N_{n-3,0}\rtimes\cdots\rtimes(N_{3,0}\rtimes\cdots\rtimes(N_{2,0}\rtimes\cdots\rtimes(N_{2,n-3}\rtimes{N}_2,n-2)\rtimes\cdots)\rtimes\cdots))$,\\
@@ -983,7 +983,7 @@ But all this implies that if $B=\{b_{kl} : 1\leq{k}<l\leq{n},\,l\neq{i},\,k\neq{
 )$. But this is true for all $1\leq{i}\leq{n-1}$, which shows that if $E=\{\e_{i,i+1},\e_{i+1,i+2},\dots,\e_{n-1,n}\}$ is the generating set of $L$, then $E\subseteq\mathcal{Y}$, but then we conclude from both criteria $\mathcal{X}$ and $\mathcal{Y}$ that ${L}$ is rigid.
 \subsection{The computation of $\zeta_{\LL_{4,p}}^{\wedge}(s)$}
 As stated in \ref{zeta-functions}, the computation for $\zeta_{L_{4,p}}^{\wedge}(s)$ was originally done for $\mathbb{Z}_p$, and we will repeat it now for any $f$-dimensional base extension $\mathcal{O}_K$, that is
-$\zeta_{L_{4,p}}^{\wedge}(s)=\displaystyle\int_{G_4^+(K)}|\det{\varphi}|_p^sd\mu_{G_4(\mathcal{O}_K)\varphi}$.
+$\zeta_{L_{4,p}}^{\wedge}(s)=\displaystyle\int_{G_4^+}|\det{\varphi}|_p^sd\mu_{G_4(\mathcal{O}_K)\varphi}$.
 Since the automorphism matrix of $L_{4,p}$ is of the form:
 \[M=\begin{bmatrix}
 1 & & & a_{11} & a_{12} & b_1\\ 
@@ -1099,7 +1099,7 @@ where in our case for $\z{5}$, we use the matrix computed by Berman in ...
 \item 
 \end{enumerate}
 \subsubsection{Computation of the integrand}
-Denote by $\psi:=|\det\varphi|_\p^s=|\det{h}|_\p^s$ the function that we want to integrate over the monoid $G^+(K)$. Since we compute for $n=5$, then by \ref{lem:automorphism-determinant}, we have that $|\det{h}|_\p^s=|\lambda_1|_\p^{4s}|\lambda_2|_\p^{6s}|\lambda_3|_\p^{6s}|\lambda_4|_\p^{4s}$.
+Denote by $\psi:=|\det\varphi|_\p^s=|\det{h}|_\p^s$ the function that we want to integrate over the monoid $G^+$. Since we compute for $n=5$, then by \ref{lem:automorphism-determinant}, we have that $|\det{h}|_\p^s=|\lambda_1|_\p^{4s}|\lambda_2|_\p^{6s}|\lambda_3|_\p^{6s}|\lambda_4|_\p^{4s}$.
 We denote by $v_1:=v_\p(\lambda_1),v_2:=v_\p(\lambda_2),v_3:=v_\p(\lambda_3),v_4:=v_\p(\lambda_4)$ the $\q$-adic valuations of the elements on the main diagonal of $M_{11}$ the top-left block of the product matrix $M$.
 We denote by $t:=\q^{-s}$, where $s$ is the complex parameter of our zeta-function.
 And we denote by $\qf:=\q^f$ the variable that factors the measure of the $c$ variables, that is, the elements in the top-right block $M_{14}$ of $M$, along with the measures of the other variables.
@@ -1293,7 +1293,7 @@ All this yields the polynomial:
 Constraint $m_{1,5}$ and $m_{3,6}$ together imply that $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Considering the constraint $v_{11}+v_{22}\geq-(v_2+v_3+\delta)$, we check that this is already implied by $v_{11}\geq-(v_2+\min\{v_1,v_3\})$. Thus, we integrate by $a_{11}$ under this constraint, where $a_{11}$ depends on $v_1,v_2,v_3,v_4$, to obtain:
 \[\z{5}=\underset{v_{11}\geq-(v_2+\min\{v_1,v_3\})}{\int_{\underline\lambda,a_{11}}}\psi\qf^{4v_\lambda}\q^{3a_1+6a_2+7a_3+3a_4+\delta}\q^{\gamma}(1+\alpha(1-\q^{-1}))d\mu(\underline\lambda)d\mu(a_{11}).\]
 We denote $\beta=\min\{v_1,v_3\}$, $\tilde\delta=\max\{v_1,v_4\}$, $\epsilon=\min\{v_2,v_4\}$ and $\varphi=1-\q^{-1}$.\\
-Since $v_1,v_2,v_3,v_4\geq0$, we consider the domain of integration $G^+(K)$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
+Since $v_1,v_2,v_3,v_4\geq0$, we consider the domain of integration $G^+$ only as the $4$-dimensional orthant of nonnegative integers $(\mathbb{Z}_{\geq{0}})^4$. But the function under the integral, as well as its limits, depends on $3$ choices between pairs of $\lambda$ elements, namely:
 \begin{enumerate}
     \item $\delta=\min\{v_1,v_4\},\tilde\delta=\max\{v_1,v_4\}$.
     \item $\beta=\min\{v_1,v_3\}$.
