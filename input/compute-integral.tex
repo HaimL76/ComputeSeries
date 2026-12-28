@@ -11,15 +11,22 @@
 \usepackage{tikz-cd}
 \usepackage[a4paper, total={6in, 8in}]{geometry}
 
-\newtheorem{theorem}{Theorem}[subsection]
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{corollary}[theorem]{Corollary}
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{notations}[theorem]{Notations}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{notation}[theorem]{Notation}
-\newtheorem{example}[theorem]{Example}
-\newtheorem{remark}[theorem]{Remark}
+\newtheorem{lemma3}[subsubsection]{Lemma}
+\newtheorem{proposition3}[subsubsection]{Proposition}
+\newtheorem{remark3}[subsubsection]{Remark}
+\newtheorem{corollary3}[subsubsection]{Corollary}
+\newtheorem{definition3}[subsubsection]{Definition}
+\newtheorem{example3}[subsubsection]{Example}
+
+\newtheorem{lemma4}[paragraph]{Lemma}
+\newtheorem{proposition4}[paragraph]{Proposition}
+\newtheorem{remark4}[paragraph]{Remark}
+\newtheorem{corollary4}[paragraph]{Corollary}
+
+\newtheorem{lemma5}[paragraph]{Lemma}
+\newtheorem{proposition5}[paragraph]{Proposition}
+\newtheorem{remark5}[paragraph]{Remark}
+\newtheorem{corollary5}[paragraph]{Corollary}
 
 \makeatletter
 
@@ -34,10 +41,7 @@
 \titlespacing*{\subparagraph}
 {-0ex}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
 
-\newtheorem{lemma4}[paragraph]{Lemma}
-\newtheorem{proposition4}[paragraph]{Proposition}
-\newtheorem{remark4}[paragraph]{Remark}
-\newtheorem{corollary4}[paragraph]{Corollary}
+
 
 \makeatother
 
@@ -63,19 +67,18 @@
 \maketitle
 \section{General Background}
 \subsection{Pro-Isomorphic Subgroup Growth}
-\begin{definition}
+\begin{definition3}
 \label{def:pro.isomorphic}
 Let $G$ be a group. A subgroup $H\leq G$ is called \textbf{pro-isomorphic} if $\widehat{H}\cong\widehat{G}$, where $\widehat{H}$ and $\widehat{G}$ are the profinite closures of $H$ and $G$, respectively.
-\end{definition}
+\end{definition3}
 We denote by \[a_{n}^{\wedge}(G):=|\{H\leq G : \widehat{H}\cong\widehat{G}, [G:H]=n\}|\]
 the number of pro-isomorphic subgroups of $G$ of index $n$, which is finite as the total number of subgroups of index $n$ is itself finite, see, for instance \cite[Corollary 1.1.2]{LubotzkySegal}.
-
-\begin{definition}
+\begin{definition3}
 \label{def:zeta-function}
 Let $G$ be a finitely-generated group, we define the zeta function $\zeta_{G}^{\wedge}(s)$ to be the Dirichlet series $\sum_{n=1}^{\infty}a_{n}^{\wedge}(G){n}^{-s}$. 
-\end{definition}
+\end{definition3}
 Similar zeta functions are defined also for $a_{n}^{\leq}(G)$ and $a_{n}^{\trianglelefteq}(G)$, that is the number of general subgroups and the number of normal subgroups, respectively.
-\begin{proposition}
+\begin{proposition3}
 \label{prop:t-group-zeta-function}
 Let $G$ be a $\mathcal{T}$-group, i.e. finitely-generated, nilpotent and torsion-free group, then $\zeta_{G}^{\wedge}(s)$ has the following properties:\
 \begin{enumerate}
@@ -85,23 +88,19 @@ Let $G$ be a $\mathcal{T}$-group, i.e. finitely-generated, nilpotent and torsion
 
 \item For all primes $p$, there is a rational function $W_{p}^{\wedge}\in\mathbb{Q}(X)$ such that $\zeta_{G,p}^{\wedge}(s)=W_{p}^{\wedge}(p^{-s})$ \cite[Theorem 1]{GrunewaldSegalSmith}.
 \end{enumerate}
-\end{proposition}
+\end{proposition3}
 Here again, similar properties apply also for general and normal subgroups.
-\begin{definition}
+\begin{definition3}
 We say that $\zeta_{G,p}^{\wedge}$ is a \textbf{finitely uniform} zeta function, if there is a finite set of rational functions $W_{1}^{\wedge}(X,Y),\dots,W_{r}^{\wedge}(X,Y)\in\mathbb{Q}(X,Y)$, such that for every $p$, there is some $1\leq{i}\leq{r}$ for which $\zeta_{G,p}^{\wedge}(s)=W_{i}^{\wedge}(p,p^{-s})$. When $r=1$ we say that $\zeta_{G,p}^{\wedge}$ is \textbf{uniform}.
-\end{definition}
-
-\begin{definition}
+\end{definition3}
+\begin{definition3}
 We say that a rational function $W_{i}^{\wedge}$ satisfies a \textbf{functional equation} if $W_{i}^{\wedge}(X^{-1},Y^{-1})=\pm{X}^{a}{Y}^{b}{W_{i}^{\wedge}(X,Y)}$, where $a,b\in\mathbb{N}\cup\{0\}$. The factor $X^{a}Y^{b}$ is called the \textbf{symmetry factor}. See a comprehensive discussion on functional equations for zeta functions in \cite{Voll}.
-\end{definition}
-
+\end{definition3}
 In the case of pro-isomorphic zeta functions, there are results showing, under restrictive conditions, that $\zeta_{G,p}^{\wedge}(s)$ is uniform and satisfies a functional equation; see \cite[Theorem B]{DuSautoyLubotzky} and \cite[Theorem 1.1]{Berman}. However, there are examples of $G$ of nilpotency class $4$ such that $\zeta_{G,p}^{\wedge}(s)$ is uniform but does not satisfy a functional equation \cite[Theorem 1.1]{BermanKlopsch}. Thus any general theorem guaranteeing functional equations must assume some conditions.
-
 If any Dirichlet series, in particular $\zeta_{G}^{\wedge}(s)$, convergences on some subset of $\mathbb{C}$, one may reconstruct its coefficients $a_{n}^{\wedge}(G)$, the sequence of our interest, using Perron's formula, which is an implementation of a reverse Mellin transform; see, for instance, \cite[Theorem 5.1]{MontgomeryVaughan}.\par
-
-\begin{example}
+\begin{example3}
 Consider the set $\{\e_k\}$ of $n\times{n}$ elementary matrices with $1$ on the main diagonal and $1$ in the $(k,k+1)$ entry for some index $1\leq{k}\leq{n}-1$, and zero elsewhere, and it is easy to see that $\e_k^{-1}$ is the same matrix but with $-1$ in the $(k,k+1)$ entry, and that $(\e_k)^r$ for some $r\in\mathbb{N}$ is the same as $\e_k$ but with $r$ in the entry $(k,k+1)$, and thus $(\e_k^{-1})^r=(\e_k)^{-r}$. Considering all the commutators of the form $[\e_k,\e_l]=\e_k\e_l\e_k^{-1}\e_l^{-1}$, we observe that $U_n:=\langle{\e_k}\rangle$ is a finitely-generated group of matrices over $\mathbb{Z}$ and that $U_n\cong\mathbb{Z}^d$ for $d=\binom{n}{2}$, and that it is therefore torsion-free, that it is also nilpotent.
-\end{example}
+\end{example3}
 \subsection{Linearization}
 \label{linearization}
 We may transfer the ideas from the above discussion about groups to a linear context, where we can use tools from linear algebra.
@@ -113,7 +112,6 @@ Observe that $[L_{p}:M]=|\det\varphi|_p^{-1}$, where $|\cdot|_p$ is the $p$-adic
 \label{eq:proisomorphic.zeta}
 \zeta_{L,p}^{\wedge}(s)=\underset{\overset{\scriptscriptstyle M\leq L_{p}}{\scriptscriptstyle M\cong L_{p}}}{\sum}[L_{p}:M]^{-s}=\underset{\scriptscriptstyle G(\mathbb{Z}_p)\varphi\in G(\mathbb{Z}_p)\backslash G^{+}(\mathbb{Q}_p)}{\sum}|\det\varphi|_p^s.
 \end{equation}
-
 \subsection{$p$-adic Integration}
 We fix a specific right Haar measure $\mu$ on the locally compact group $G(\mathbb{Q}_{p})$ by normalizing $\mu(G(\mathbb{Z}_p))=1$. Now we are able to express $\zeta_{L,p}^{\wedge}(s)$ as a $p$-adic integral, as first done by Grunewald, Segal and Smith \cite[Proposition 4.2]{GrunewaldSegalSmith}. Since $|\det{g}|_{p}^{s}$ is constant on right cosets of $G(\mathbb{Z}_{p})$, we have \[|\det\varphi|_{p}^{s}=\displaystyle\int_{G(\mathbb{Z}_p)\varphi}{|\det{g}|_{p}^{s}}d\mu(g).\]
 By \eqref{eq:proisomorphic.zeta}, we have \[\zeta_{L,p}^{\wedge}(s)=\underset{\scriptscriptstyle G(\mathbb{Z}_p)\varphi\in G(\mathbb{Z}_p)\backslash{G^{+}(\mathbb{Q}_p)}}{\sum}|\det\varphi|_{p}^{s}=\underset{\scriptscriptstyle{G(\mathbb{Z}_p)}\varphi\in G(\mathbb{Z}_p)\backslash{G^{+}(\mathbb{Q}_p)}}{\sum}\displaystyle{\int_{G(\mathbb{Z}_p)\varphi}}{|\det{g}|_{p}^{s}}d\mu(g),\]
@@ -607,18 +605,18 @@ Same applies for $[\varphi_r(\e_{n-r-2}),\varphi_r(\e_{n-1})]$ and the summand $
 \end{proof}
 
 \subsubsection{The Abelian Components}
-\subsubsection{The Automorphism $\varphi_{r,k}(a)$}
+\paragraph{The Automorphism $\varphi_{r,k}(a)$}
 Let $a\in{R}$, we define a map $\varphi_{r,k}(a):\sfrac{L_n}{\gamma_2}\rightarrow\sfrac{L_n}{\gamma_{r+1}}$ in the following way:
 \[
     \varphi_{r,k}(a)(\e_i)=\begin{cases}
-        \e_{k,k+1}+a{\e_{k,k+r}} & : i=k\\
-        \e_{k+r,k+r+1}-a{\e_{k+1,k+r+1}} & : i=k+r\\
-        \e_{i,i+1} & : i\notin\{k,k+r\}
+        \e_k+a{\e_{k,k+r}} & : i=k\\
+        \e_{k+r}-a{\e_{k+1,k+r+1}} & : i=k+r\\
+        \e_i & : i\notin\{k,k+r\}
     \end{cases},
 \]
 for some $2\leq{r}\leq{n-2}$ and $0\leq{k}\leq{n-r}$.\\
 Note that we include also the case $k=0$ where the index $i=k=0$ does not exist, and the case $k=n-r$ where the index $i=k+r=n$ does not exist.\\
-\begin{proposition}
+\begin{lemma5}
 The $\varphi_{r,k}(a)$ extends naturally to an $L_n$-automorphism defined in the following way:
 \[
     \varphi_{r,k}(a)(\e_{ij})=\begin{cases}
@@ -627,25 +625,26 @@ The $\varphi_{r,k}(a)$ extends naturally to an $L_n$-automorphism defined in the
         \e_{ij} & : \text{otherwise}
     \end{cases},
 \]
-\end{proposition}
+\end{lemma5}
 \begin{proof}
 The suggested extension is compatible with the identity:
 \begin{flalign*}
 &[\varphi_{r,k}(a)(\e_{ij})]:=[\varphi_{r,k}(a)(\e_i),[\varphi_{r,k}(a)(\e_{i+1}),[\cdots,\varphi_{r,k}(a)(\e_{j-1})]\cdots]]=\\
-&=[\e_1,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k+a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r}-a\e_{k+1,k+1+r},[\e_{k+r+1},[\dots,\e_{j-1}]\cdots],
+&=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k+a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r}-a\e_{k+1,k+1+r},[\e_{k+r+1},[\dots,\e_{j-1}]\cdots],
 \end{flalign*}
 for every $1\leq{i}<j\leq{n}-1$.
 Denote:
 \begin{flalign*}
-&s_1=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots],\\
-&s_2=[\e_1,[\e_{i+1},[\cdots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots],\\
-&s_3=[\e_1,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots],\\
+&s_1=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=e_{ij},\\
+&s_2=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=a[e_{i,k+r},e_{k+1,j}],\\
+&s_3=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=-a[e_{i,k+r},e_{k+1,j}],\\
 &s_4=[\e_i,[\e_{i+1},[\dots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\dots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\dots,\e_{j-1}],
 \end{flalign*}
-then $[\varphi_{r,k}(a)(\e_{ij})]=s_1+s_2+s_3+s_4$, which comes from the fact that for our algebra the brackets operation commutes, that is $[[\e_{ij},\e_{jk}],\e_{kl}]=[\e_{ij},[\e_{jk},\e_{kl}]]$.\\
-But $a\e_{k,k+r}$ commutes with $\e_{k+1}$, thus $s_2=0$ unless $j-1=k\iff{j=k+1}$. Also in the same way, $-a\e_{k+1,k+1+r}$ commutes with $\e_{k+r}$, thus $s_3=0$ unless $i=k+r$, and it is readily seen that both conditions are not met together, thus $[\varphi_{r,k}(a)(\e_{ij})]$ is either $s_1$, or $s_1+s_2$ or $s_1+s_3$, as defined.
+then $[\varphi_{r,k}(a)(\e_{ij})]=s_1+s_2+s_3+s_4$, as coming from \ref{lem:multiplication-rule}.
+Since $r>1$ and $j>i$, we get for $s_2$ that $[\e_{i,k+r},\e_{k+1,j}]=0$, unless $j-1=k\iff{j=k+1}$. In the same way, we get for $s_3$ that $[\e_{i,k+r},\e_{k+1,j}]=0$, unless $i=k+r$.
+For $s_4$, we get that 
 \end{proof}
-Thus, $\varphi_{r,k}$ has the identity matrices $I_{n-1},I_{n-2},\dots,1$ on its main diagonal, the $(1,r)$ block $M_{1r}=(m_{ij})$ where $m_{kk}$ and $m_{k+r,k+1}$ are the only nonzero elements
+Thus, the matrix of $\varphi_{r,k}$ has the identity matrices $I_{n-1},I_{n-2},\dots,1$ on its main diagonal, the $(1,r)$ block $M_{1r}=(m_{ij})$ where $m_{kk}$ and $m_{k+r,k+1}$ are the only nonzero elements
 \[\varphi_{r,k}(a):=\begin{bmatrix}
     I_{n-1} &  & M_{1r} & & \\
      & I_{n-2} &  & M_{2,r+1} & \\
@@ -653,7 +652,7 @@ Thus, $\varphi_{r,k}$ has the identity matrices $I_{n-1},I_{n-2},\dots,1$ on its
           & & & I_2 & \\
                & & & & 1\\
 \end{bmatrix},\]
-where
+where:
 \[
 M_{1r}=(m_{ij}):=\begin{bmatrix}
     & & &\\
@@ -665,23 +664,22 @@ M_{1r}=(m_{ij}):=\begin{bmatrix}
 \]
 that is, $m_{k,k}=a$ and $m_{k+r,k+1}=-a$.
 And the lower blocks $M_{2,r+1},M_{3,r+2},\dots,M_{n-2,n-1}$ may have an element with the value $a$ or $-a$, according to the definition of the extended $L_n$-automoprhism.
-\begin{proposition}
-Fix $r$ and $k$, and let $N_{r,k}:=\{N_{r,k}(a) : a\in{K}\}$, then $N_{r,k}<G_n^0$ and $N_{r,k}\cong{K}$.
-\end{proposition}
+\begin{lemma5}
+Fix $r$ and $k$, and let $N_{r,k}:=\{N_{r,k}(a) : a\in{R}\}$, then $N_{r,k}<G_n^0$ and $N_{r,k}\cong{R}$.
+\end{lemma5}
 \begin{proof}
-Define a map $\psi:K\rightarrow{N}_{r,k}$ by $\psi(a):=\varphi_{r,k}(a)$ for all $a\in{K}$.
-Let $a,b\in{K}$, then $\psi(a)\circ\psi(b)=\varphi_{r,k}(a)\circ\varphi_{r,k}(b)$ is a unitriangular matrix with the block $M_{1,r}=(m_{ij})$ that contains the elements $m_{k,k}=a+b$ and $m_{k+r,k+1}=-(a+b)$, thus $\psi(a)\circ\psi(b)=\psi(a+b)$ and $\ker\psi=0$. 
+Define a map $\psi:R\rightarrow{N}_{r,k}$ by $\psi(a):=\varphi_{r,k}(a)$ for all $a\in{R}$.
+Let $a,b\in{R}$, then $\psi(a)\circ\psi(b)=\varphi_{r,k}(a)\circ\varphi_{r,k}(b)$ is a unitriangular matrix with the block $M_{1,r}=(m_{ij})$ that contains the elements $m_{k,k}=a+b$ and $m_{k+r,k+1}=-(a+b)$, thus $\psi(a)\circ\psi(b)=\psi(a+b)$ and $\ker\psi=0$. 
 \end{proof}
-
 \paragraph{The Automorphisms $\varphi'_{n-2}(a)$ and $\varphi''_{n-2}(a)$}
 For $r=n-2$, let $(k,l)\in\{(1,2),(n-1,n)\}$, and let $a\in{K}$. We define the map $\varphi_{n-2,k,l}(a)$ in the following way\\
 $\varphi_{n-2,k,l}(a)(\e_i):=\begin{cases}
 \e_k+a\e_{l,l+r},&i=k\\
 \e_i,&i\neq{k}\\
 \end{cases}$
-\begin{proposition}
+\begin{lemma5}
 $\varphi_{n-2,k,l}(a)$ extends to and $L_n$-automorphism which operates diagonally on $\gamma_2L_n$.
-\end{proposition}
+\end{lemma5}
 The proof here is similar to the proof for $\varphi_{r,k}(a)$.\\
 We denote $\varphi'_{n-2}(a):=\varphi_{n-2,1,2}(a)$ and $\varphi''_{n-2}(a):=\varphi_{n-2,n-1,1}(a)$, and it is readily seen that $N'_{n-2}:=\{\varphi'_{n-2}(a) : a\in{K}\}$ and $N''_{n-2}:=\{\varphi''_{n-2}(a) : a\in{K}\}$ are abelian subgroups of $G_n^0$.
 \subsubsection{The Full Decomposition}
