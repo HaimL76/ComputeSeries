@@ -17,6 +17,7 @@
 \newtheorem{corollary3}[subsubsection]{Corollary}
 \newtheorem{definition3}[subsubsection]{Definition}
 \newtheorem{example3}[subsubsection]{Example}
+\newtheorem{algo3}[subsubsection]{Algorithm}
 
 \newtheorem{lemma4}[paragraph]{Lemma}
 \newtheorem{proposition4}[paragraph]{Proposition}
@@ -842,10 +843,10 @@ Let $L_n$ be our $R$-Lie algebra, and let $G_n=\Aut_R(L_n)$ be its group of auto
 \[\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_n^+}|\det{\varphi}|_p^sd\mu_{G_n\varphi}=2\displaystyle\int_{{G_n^+}^0}|\det{\varphi}|_p^sd\mu_{G_n^0\varphi}.\]
 \end{lemma3}
 \begin{proof}
-As explained earlier, $G_n^0$ is a subgroup of $G_n$. Let $\eta\in{G}_n$ be the $L_n$-automorphism defined in \ref{lem:eta-automorphism}. It operates anti-diagonally on every $\varphi\in{G}_n$, hence $\eta^2=I_d\in{G}_n^0$, as shown in \ref{lem:eta-square-identity}, that is, $G_n^0\eta^2=G_n^0$.
-Hence, $G_n=G_n^0\sqcup{G}_n^0\eta$.
-Thus, if $\mu_p(G_n)=1$, then $\mu_p(G_n^0)=\mu_p(G_n^0\eta)=\frac{1}{2}$, and since integration by $d\mu_p(G_n)$ is multiplying the function under the integral by this measure, then integrtion by $d\mu_p(G_n)$ and by $d\mu_p(G_n)^0$ are essentially the same up to multiplication by a constant.
+Let $\eta\in{G}_n$ be the $L_n$-automorphism defined in \ref{lem:eta-automorphism}. Since $G_n^0$ is a subgroup of $G_n$ and $\eta^2=I_d$, we have that $G_n=G_n^0\sqcup{G}_n^0\eta$.
+Thus, if $\mu_p(G_n)=1$, then $\mu_p(G_n^0)=\mu_p(G_n^0\eta)=\frac{1}{2}$, but the integration is essentially multiplying $|\det\varphi|_p^s$ by $\mu_p(G_n)$, hence it is identical to multiplying by $\mu_p(G_n^0)$ up to a constant.
 \end{proof}
+This justifies our transition from $G_n$ to $G_n^0$.
 Denote by $v_i=v_\p(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
 \begin{enumerate}
     \item Set $\psi=|h|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^s=\prod_{i=1}^{n-1}p^{i(n-i)sv_i}$, the integrand function.
