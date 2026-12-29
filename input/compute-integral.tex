@@ -837,16 +837,17 @@ where each $\mu_{\mathcal{N}_{i}}$ is Haar measure on $\mathcal{N}_{i}(\mathbb{Q
 
 \subsection{The Computation Algorithm}
 \label{computation-algorithm}
-This decomposition gives us the following recipe for computing our integral. Before we describe it, we need to justify the remark in \ref{rem:move-from-g-to-g0} by the following lemma:
+The decomposition discussed above gives us a recipe for computing our integral, provided that we justify first the remark in \ref{rem:move-from-g-to-g0} by the following lemma:
 \begin{lemma3}
 Let $L_n$ be our $R$-Lie algebra, and let $G_n=\Aut_R(L_n)$ be its group of automorphisms over $R$, and let $G_n^0<G_n$ be the subgroup of all diagonal automorphisms in $G_n$ as defined in \ref{cor:matrix-diag-anti-diag}, then:
 \[\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_n^+}|\det{\varphi}|_p^sd\mu_{G_n\varphi}=2\displaystyle\int_{{G_n^+}^0}|\det{\varphi}|_p^sd\mu_{G_n^0\varphi}.\]
 \end{lemma3}
 \begin{proof}
 Let $\eta\in{G}_n$ be the $L_n$-automorphism defined in \ref{lem:eta-automorphism}. Since $G_n^0$ is a subgroup of $G_n$ and $\eta^2=I_d$, we have that $G_n=G_n^0\sqcup{G}_n^0\eta$.
-Thus, if $\mu_p(G_n)=1$, then $\mu_p(G_n^0)=\mu_p(G_n^0\eta)=\frac{1}{2}$, but the integration is essentially multiplying $|\det\varphi|_p^s$ by $\mu_p(G_n)$, hence it is identical to multiplying by $\mu_p(G_n^0)$ up to a constant.
+Thus, if $\mu_p(G_n)=1$, then $\mu_p(G_n^0)=\mu_p(G_n^0\eta)=\frac{1}{2}$, but the integration is multiplying $|\det\varphi|_p^s$ by $\mu_p(G_n)$, hence it is identical to multiplying by $\mu_p(G_n^0)$ up to a constant.
 \end{proof}
-This justifies our transition from $G_n$ to $G_n^0$.
+This shows that we can move from $G_n$ to $G_n^0$ to obtain essentially the same integral, thus the previous discussion yields the following algorithm:
+\begin{algo3}
 Denote by $v_i=v_\p(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
 \begin{enumerate}
     \item Set $\psi=|h|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^s=\prod_{i=1}^{n-1}p^{i(n-i)sv_i}$, the integrand function.
@@ -858,6 +859,7 @@ Denote by $v_i=v_\p(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ 
     \[\sum_{v_1\geq{0}}\sum_{v_2\geq{0}}\cdots\sum_{v_{n-1}\geq{0}}I(v_1,v_2,\dots,v_{n-1})=\sum_{v_1\geq{0}}I(v_1)\sum_{v_2\geq{0}}I(v_2)\cdots\sum_{v_{n-1}\geq{0}}I(v_{n-1}),\]
     where $I(v_i)$ is the part of the inner integral which depends only on $v_i$.
     \end{enumerate}
+\end{algo3}
 \subsection{The $\LL_{n,p}$-automorphisms}
 \subsubsection{Basic construction}
 Let $L_{n,p}(\mathcal{O}_K)$ be a Lie-algebra over an extension field $K$ of $\mathbb{Q}_p$, as constructed in \ref{zp-base-extension}, then every $L_n(\mathcal{O}_K)$-automorphism is a $d\times{d}$ invertible matrix which complies with the multiplication rule of the algebra.
