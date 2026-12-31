@@ -23,6 +23,7 @@
 \newtheorem{proposition4}[paragraph]{Proposition}
 \newtheorem{remark4}[paragraph]{Remark}
 \newtheorem{corollary4}[paragraph]{Corollary}
+\newtheorem{example4}[paragraph]{Example}
 
 \newtheorem{lemma5}[paragraph]{Lemma}
 \newtheorem{proposition5}[paragraph]{Proposition}
@@ -337,18 +338,18 @@ Let $U_n(R)$ be the group of $n\times{n}$ upper unitriangular matrices over $R$.
 We have defined in \ref{R-algebra-basic-definition} the structure of $L_n$ as a nilpotent Lie algebra over some ring $R$, in particular we discussed $L_n$ over $\mathbb{Z}$, $\mathbb{Z}_p$ and $\mathcal{O}_K$. It is clear that the same definition applies for $L_n$ as a Lie algebra over some field $F$, specifically for $\mathbb{Q}$, $\mathbb{Q}_p$ and $K$ as fraction fields of the above rings. This notion is necessary for the construction of the $p$-adic integral which forms the zeta function for the local factors $L_{n,p}$, as shall be explained later. In the following paragraphs we shall denote by $L_n$ the Lie algebra over any ring or a field, and we shall make the observation between them when necessary. The group of $L_n$-automorphisms shall also be denoted by $G_n$ regardless of the basic ring or field, until this observation is required.
 \subsection{The $L_n$-automorphisms}
 We present a set of lemmas that explain the structure of $L_n$-automorphisms, prior to the detailed discussion on them.
-\begin{lemma}
+\begin{lemma3}
 \label{lem:automorphism-multiplication}
 Let $\varphi\in{G}_n$ be an $L$-automorphism, then $\varphi$ must comply with the multiplication rule of $L$, as established in \ref{lem:multiplication-rule}, that is: \[[\varphi(\e_{ij}),\varphi(\e_{kl})]=\varphi([\e_{ij},\e_{kl}])=\begin{cases}
 \varphi(\e_{il}),&j=k\\
 -\varphi(\e_{kj}),&i=l\\
 0,&\text{otherwise}\\
 \end{cases}.\]
-\end{lemma}
-\begin{lemma}
+\end{lemma3}
+\begin{lemma3}
 \label{lem:derived-filtration}
 Let $\varphi\in{G}_n$ be an $L_n$-automorphism, then $\varphi$ is preserving the lower central series structure of $L_n$, that is, $\varphi(\gamma_rL_n)=\gamma_rL_n$ for every $1\leq{r}\leq{n}-1$.
-\end{lemma}
+\end{lemma3}
 \begin{proof}
 Trivial for $r=1$.
 For $r>1$, let \[x=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\e_{i,i+k}\in\gamma_rL_n,\]
@@ -363,14 +364,14 @@ but $r\leq{k}\leq{n-1}$, hence $\e_{i,i+k-1}\in\gamma_{r-1}L_n$,
 and by the assumption $\varphi(\e_{i,i+r-1})\in\gamma_{r-1}L_n$, thus $\varphi(\e_{i,i+k})\in[\gamma_{r-1}L_n,L_n]=\gamma_rL_n$, which holds for every $r$, thus $\varphi(x)=\sum_{k=r}^{n-1}\sum_{i=1}^{n-r}a_{i,i+k}\varphi(\e_{i,i+k})\in\gamma_rL_n$.
 Let $x\in\gamma_rL_n$, and let $y=\varphi^{-1}(x)$, but $\varphi^{-1}$ is itself an $L_n$-automorphism, hence $y\in\gamma_rL_n$ by the assertion above, but then $x=\varphi(\varphi^{-1}(x))=\varphi(y)\in\varphi(\gamma_rL_n)$.
 \end{proof}
-\begin{corollary}
+\begin{corollary3}
 \label{cor:preserve-subalgebra}
 Let $\varphi\in{G}_n$, if $x\in\gamma_rL_n\setminus\gamma_kL_n$, for some $1\leq{r}<k\leq{n-1}$, then also $\varphi(x)\in\gamma_rL_n\setminus\gamma_kL_n$.
-\end{corollary}
-\begin{lemma}
+\end{corollary3}
+\begin{lemma3}
 \label{lem:quotient-automorphism}
 Let $\gamma_rL_n$ be a sub-algebra, and let $\varphi$ be a $\gamma_rL_n$-automorphism, then $\varphi$ induces a $\sfrac{\gamma_r}{\gamma_k}$-automorphism for any $1\leq{r}<k\leq{n-1}$.
-\end{lemma}
+\end{lemma3}
 \begin{proof}
 Let $z\in\sfrac{\gamma_r}{\gamma_k}$, that is $z=x+y$ such that $x\in\gamma_rL_n$ and $y\in\gamma_kL_n$, then by \ref{lem:derived-filtration}, we have that $\varphi(x)\in\gamma_rL_n$ and $\varphi(y)\in\gamma_kL_n$. Let $z,w\in\sfrac{\gamma_r}{\gamma_k}$, that is $z-w\in\gamma_kL_n$, then $\varphi(z)-\varphi(w)=\varphi(z-w)\in\gamma_kL_n$< which implies that $\varphi$ maps every equivalence class modulo $\gamma_kL_n$ to itself.
 \end{proof}
@@ -510,20 +511,21 @@ For every $1\leq{i}<j\leq{n}$,
 \label{rem:move-from-g-to-g0}
 Replacing $\varphi$ by $\varphi\eta$ if necessary, we may assume without loss of generality that $M_{11}$ is diagonal, that is, we move to compute $G_n^0$ instead of $G_n$. This move shall be justified when we discuss the computation of the $p$-adic integral.
 \end{remark4}
-\subsubsection{The Diagonal of $\varphi$}
-As explained above, we are working with $G_n^0$, the subgroup of all diagonal $L_n$-automorphisms.
+Since we are working with $G_n^0$, we have a determined pattern on the main diagonal of every $\varphi\in{G}_n^0$, as shown in the following lemma:
 \begin{lemma4}
 \label{lem:automorphism-diagonal}
-Let $\varphi$ be an $L_n$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, that is,  $\varphi(\e_k)\in\lambda_k\e_k+\gamma_2L_n$, for all $1\leq{k}\leq{n}-1$, then $\varphi$ must satisfy that $\varphi(\e_{ij})\in\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\lambda_j\e_{ij}+\gamma_{j-i+1}L_n$, for any $1\leq{i}<j\leq{n-1}$.
+Let $\varphi\in{G}_n^0$ be an $L_n$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, where $\lambda_k\in{R}\setminus\{0\}$ for all $1\leq{k}\leq{n}-1$, that is,  $\varphi(\e_k)\in\lambda_k\e_k+\gamma_2L_n$.
+Then $\varphi$ must satisfy that $\varphi(\e_{ij})\in\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\lambda_j\e_{ij}+\gamma_{j-i+1}L_n$, for any $1\leq{i}<j\leq{n-1}$.
 \end{lemma4}
 \begin{proof}
-By induction on $r=j-i$, as $r=1$ is the assumption of $M_{11}$. For $r>1$, we have $\varphi(\e_{ij})=\varphi([\e_{i,j-1},\e_{j-1}])$.
+By induction on $r=j-i$, as the case $r=1$ is essentially the construction of $M_{11}$. 
+For $r>1$, we have $\varphi(\e_{ij})=\varphi([\e_{i,j-1},\e_{j-1}])$.
 But by the induction base for $r-1$, we have
 $[\varphi(\e_{i,j-1}),\varphi(\e_{j-1})]\in[\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\e_{i,j-1}+\gamma_rL_n,\lambda_{j-1}\e_{j-1}+\gamma_2L_n]=\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\lambda_j\e_{ij}+\gamma_{r+1}L_n$.
 \end{proof}
 \subsection{Basic Decomposition of $L_n$-automorphisms}
 \subsubsection{The Reductive subgroup}
-Let $\varphi\in{G}_n^0$ be an $L_n$-automorphism formed as a matrix $a=(a_{ij})$, and let $h$ be the matrix with only the main diagonal of $a$, that is \[h=\mathrm{diag}(a_{11},a_{22},\dots,a_{n-1,n-1}),a_{11}a_{22},\dots,a_{n-3}a_{n-2},a_{n-2}a_{n-1},\dots,a_{11}a_{22}\cdots{a}_{n-1}),\]
+Let $\varphi\in{G}_n^0$ be an $L_n$-automorphism formed as a matrix $M=(m_{ij})$, and let $h$ be the matrix with only the main diagonal of $\varphi$, that is \[h=\mathrm{diag}(m_{11},m_{22},\dots,m_{n-1,n-1}),m_{11}m_{22},\dots,m_{n-3}m_{n-2},m_{n-2}m_{n-1},\dots,m_{11}m_{22}\cdots{m}_{n-1}),\]
 and it is readily seen that $h$ itself is an $L_n$-automorphism.
 Denote by $H$ the subset of all diagonal $L_n$-automorphisms.
 \begin{lemma4}
@@ -698,22 +700,22 @@ $\varphi_{n-2,k,l}(a)$ extends to and $L_n$-automorphism which operates diagonal
 The proof here is similar to the proof for $\varphi_{r,k}(a)$.\\
 We denote $\varphi'_{n-2}(a):=\varphi_{n-2,1,2}(a)$ and $\varphi''_{n-2}(a):=\varphi_{n-2,n-1,1}(a)$, and it is readily seen that $N'_{n-2}:=\{\varphi'_{n-2}(a) : a\in{K}\}$ and $N''_{n-2}:=\{\varphi''_{n-2}(a) : a\in{K}\}$ are abelian subgroups of $G_n^0$.
 \subsubsection{The Full Decomposition}
-\begin{proposition}
+\begin{proposition4}
 \label{prop:psi.automorphism}
 Let $r<n-2$ and let $\varphi_r\in{N}_r$, and denote $M_{1r}=(m_{ij})$. \\
 Let $\psi\in{G}_n^0$ be the $L_n$-automorphism defined in the following way:
 \[\psi_r:=\varphi_r\circ\varphi_{r,n-r}(-m_{n-r,n-r})\circ\cdots\circ\varphi_{r,1}(-m_{11})\circ\varphi_{r,0}(-m_{r+1,1}).\]
 Then $\psi_r\in{N_{r+1}}$.
-\end{proposition}
+\end{proposition4}
 \begin{proof}
 Denote the $(1,r)$ block in $\varphi$ by $M_{1r}=(m_{ij})$ and the $(1,r)$ block in $\varphi_{r,k}(m_{k+r,k+1})$ by $B_{1r}=(b_{ij})$, and denote the $(1,r)$ block in the product matrix $C=MB$ by $C_{1r}=(c_{ij})$, then $c_{kk}=m_{kk}b_{kk}=m_{kk}+(-m_{kk})$ and $m_{k+r,k+1}b_{k+r,k+1}=m_{k+r,k+1}+(-m_{k+r,k+1})$, which means that $M_{1r}$ and $B_{1r}$ commute and $B_{1r}$ destroys $m_{kk}$ and $m_{k+r,k+1}$ in $M_{1r}$, but then composing all $\varphi_{r,k}$ for $1\leq{r}\leq{n-r}$ on $\varphi_r$ destroys all the nonzero elements in $M_{1r}$, thus $\psi_r\in{N}_{n+1}$.
 \end{proof}
-\begin{proposition}
+\begin{proposition4}
 Let $r=n-2$, and denote by $\psi_{n-2}$ the $L_n$-automorphism \[\psi_{n-2}:=\varphi_{n-2}\circ\varphi'_{n-2}(-a_{12})\circ\varphi''_{n-2}(-a_{n-1,1})\circ\]\[\circ\varphi_{n-2,2}(-a_{n-2,2})\circ\varphi_{n-2,1}(-a_{n-2,1})\circ\varphi_{n-2,0}(-a_{n-2,0}).\]
 Then $\psi_{n-2}\in{N_{n-1}}$.
-\end{proposition}
+\end{proposition4}
 Proof is the same as for the previous proposition, with proper adjustments.
-\begin{corollary}
+\begin{corollary4}
 \label{cor:Nr.decomposition}
 As subgroups of $G_n^0$, we have the following decompositions:\\
 For all $2\leq{r}<{n-2}$:\\ 
@@ -725,8 +727,8 @@ $=N_4\rtimes\left(N_{3,0}\rtimes\cdots\rtimes\left(N_{2,0}\rtimes\cdots\rtimes\l
 $\vdots$\\
 $=N_{n-1}\rtimes({N_{n-2,0}}\rtimes(N_{n-2,1}\rtimes(N_{n-2,2}\rtimes(N''_{n-2}\rtimes{N'_{n-2}}))))\rtimes(N_{n-3,0}\rtimes\cdots\rtimes(N_{3,0}\rtimes\cdots\rtimes(N_{2,0}\rtimes\cdots\rtimes(N_{2,n-3}\rtimes{N}_2,n-2)\rtimes\cdots)\rtimes\cdots))$,\\
 and this decomposition is unique up to the order of the abelian factors, that is, different orders yield different groups of $L_n$-automorphisms that are isomorphic to each other.
-\end{corollary}
-\begin{example}
+\end{corollary4}
+\begin{example4}
 Let $n=5$.
 Denote the $(1,4)$ block of $\varphi_4$ by $C_{14}=(c_{ij})$, and denote $c_{i1}=c_i$ where $c_i\in{K}$, for every $i\in\{1,2,3,4\}$.\\
 Denote the $(1,3)$ block of $\varphi_{3,0}$, $\varphi_{3,1}$, $\varphi_{3,2}$, $\varphi'_3$ and $\varphi''_3$ by $B_{13}=(b_{ij})$.\\
@@ -786,7 +788,7 @@ $b_{31}a_{33}+c_3\rightarrow{c_3}$\\
 $b_{41}a_{33}+c_4\rightarrow{c_4}$,\\
 which yields the same form of matrix for $N_n$ computed by \cite[\S{3.3}]{BermanThesis}\\
 Indeed, we chose this particular order of composition to achieve this particular form, while choosing a different order would yield an isomorphic group, as mentioned above.
-\end{example}
+\end{example4}
 \begin{proposition}
 Let $n\geq{4}$, then $G_n^0(\mathbb{Z}_p)$ is a subgroup of $G_n^0(\mathbb{Q}_p)$, and $G_n^0(\mathbb{Z}_p)=N_n^0(\mathbb{Z}_p)\rtimes{H}_n^0(\mathbb{Z}_p)$.
 \end{proposition}
@@ -1008,9 +1010,10 @@ We can also show that $d_{lh}\e_{lh}$ must vanish in any $z_{hk}\in{C}_L(y_{hk})
 \[\varphi_{lk}=\sum_{r=1}^{k-l-1}\left(b_{l,l+r}d_{l+r,k}-b_{l+r,k}d_{l,l+r}\right)\e_{lk},\]
 for some $l+2\leq{k}\leq{n}$, and looking at $b_{hk}d_{lh}$.\\
 For $d_i$, we observe that since $b_{ki}=b_{i+1,l}=0$ for every $1\leq{k}<i$ and every $i+1<l\leq{n}$, then $b_{ki}d_i=0$ or $b_{i+1,l}d_i=0$ does not imply that $d_i=0$, so $d_i\in{K}$ can be any nonzero element such that
-\begin{flalign*}
-[b_{ki}\e_{ki},d_i\e_{i,i+1}]&=0.\\ [b_{i+1,l}\e_{i+1,l},d_i\e_{i,i+1}]&=0.\\
-\end{flalign*}
+\begin{align*}
+&[b_{ki}\e_{ki},d_i\e_{i,i+1}]&=0.\\ 
+&[b_{i+1,l}\e_{i+1,l},d_i\e_{i,i+1}]&=0.
+\end{align*}
 But all this implies that if $B=\{b_{kl} : 1\leq{k}<l\leq{n},\,l\neq{i},\,k\neq{i+1}\}$, then any $z\in{C}_L(B)$ must have $d_{lh}=0$ for all $1\leq{l}<h\leq{n}$, unless $(l,h)=(i,i+1)$, but then $z=d_i\e_{i,i+1}=ca_i\e_{i,i+1}=cx$ for some $c=\frac{d_i}{a_i}\in{K}$, and all the computation above is up to the center $Z(L)$, hence $z\in{K}x+Z(L
 )$. But this is true for all $1\leq{i}\leq{n-1}$, which shows that if $E=\{\e_{i,i+1},\e_{i+1,i+2},\dots,\e_{n-1,n}\}$ is the generating set of $L$, then $E\subseteq\mathcal{Y}$, but then we conclude from both criteria $\mathcal{X}$ and $\mathcal{Y}$ that ${L}$ is rigid.
 \subsection{The computation of $\zeta_{\LL_{4,p}}^{\wedge}(s)$}
@@ -1026,11 +1029,11 @@ Since the automorphism matrix of $L_{4,p}$ is of the form:
  & & & & & 1\\ 
 \end{bmatrix}\begin{bmatrix}
 \lambda_1 & & & & & \\ 
- & \lambda_1 & & & &\\ 
- & & \lambda_1 & & & \\ 
- & & & \lambda_1\lambda_1 & \\ 
-  & & & & \lambda_1\lambda_1 & \\ 
- & & & & & \lambda_1\lambda_1\lambda_1\\ 
+ & \lambda_2 & & & &\\ 
+ & & \lambda_3 & & & \\ 
+ & & & \lambda_1\lambda_2 & \\ 
+  & & & & \lambda_2\lambda_3 & \\ 
+ & & & & & \lambda_1\lambda_2\lambda_3\\ 
 \end{bmatrix},\]
 then by rigidity, we compute the measure $\mu(b_i)$ for every $i\in\{1,2,3\}$ as the measure $\mu(\overline{b_i})$, where $\overline{b_i}\in\mathbb{Z}_p^f$.
 We denote $v_1:=v_\p(\lambda_1)$, $v_2:=v_\p(\lambda_2)$ and $v_3:=v_\p(\lambda_3)$.
