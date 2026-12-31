@@ -651,14 +651,13 @@ The suggested extension is compatible with the identity:
 for every $1\leq{i}<j\leq{n}-1$.
 Denote:
 \begin{flalign*}
-&s_1=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=e_{ij},\\
-&s_2=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=a[e_{i,k+r},e_{k+1,j}],\\
-&s_3=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=-a[e_{i,k+r},e_{k+1,j}],\\
-&s_4=[\e_i,[\e_{i+1},[\dots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\dots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\dots,\e_{j-1}],
+&s_1=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=\e_{ij},\\
+&s_2=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\cdots,[\e_{k+r-1},[\e_{k+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=a[\e_{i,k+r},\e_{k+1,j}],\\
+&s_3=[\e_i,[\e_{i+1},[\cdots,[\e_{k-1},[\e_k,[\e_{k+1},[\cdots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\cdots,\e_{j-1}]\cdots]&=-a[\e_{i,k+r},\e_{k+1,j}],\\
+&s_4=[\e_i,[\e_{i+1},[\dots,[\e_{k-1},[a\e_{k,k+r},[\e_{k+1},[\dots,[\e_{k+r-1},[-a\e_{k+1,k+1+r},[\e_{k+r+1},[\dots,\e_{j-1}]&=-a^2[\e_{i,k+r},\e_{k+1,j}],
 \end{flalign*}
 then $[\varphi_{r,k}(a)(\e_{ij})]=s_1+s_2+s_3+s_4$, as coming from \ref{lem:multiplication-rule}.
-Since $r>1$ and $j>i$, we get for $s_2$ that $[\e_{i,k+r},\e_{k+1,j}]=0$, unless $j-1=k\iff{j=k+1}$. In the same way, we get for $s_3$ that $[\e_{i,k+r},\e_{k+1,j}]=0$, unless $i=k+r$.
-For $s_4$, we get that 
+Since $r>1$ and $j>i$, we get that $s_2=[\e_{i,k+r},\e_{k+1,j}]=0$, unless $j-1=k\iff{j=k+1}$. In the same way, we get that $s_3=[\e_{i,k+r},\e_{k+1,j}]=0$, unless $i=k+r$. Since $i<j$, it is clear that we cannot have $i=k+r$ and $j=k+1$ at the same time, hence $s_4\equiv0$, thus $\varphi_{r,k}(a)$ equals to either $s_1$, or $s_1+s_2$ or $s_1+s_3$, according to $i$ and $j$ as claimed.
 \end{proof}
 Thus, the matrix of $\varphi_{r,k}$ has the identity matrices $I_{n-1},I_{n-2},\dots,1$ on its main diagonal, the $(1,r)$ block $M_{1r}=(m_{ij})$ where $m_{kk}$ and $m_{k+r,k+1}$ are the only nonzero elements
 \[\varphi_{r,k}(a):=\begin{bmatrix}
@@ -848,7 +847,7 @@ Thus, if $\mu_p(G_n)=1$, then $\mu_p(G_n^0)=\mu_p(G_n^0\eta)=\frac{1}{2}$, but t
 \end{proof}
 This shows that we can move from $G_n$ to $G_n^0$ to obtain essentially the same integral, thus the previous discussion yields the following algorithm:
 \begin{algo3}
-Denote by $v_i=v_\p(\lambda_i)$ the $p$-adic valuation of each of the $\lambda$ variables.
+Denote by $v_i=v_p(\lambda_i)$ the $p$-adic valuation of each $\lambda_i=h_{ii}$, for every $1\leq{i}\leq{n}-1$.
 \begin{enumerate}
     \item Set $\psi=|h|_p^s=\prod_{i=1}^{n-1}|\lambda_i|_p^s=\prod_{i=1}^{n-1}p^{i(n-i)sv_i}$, the integrand function.
     \item Starting from $j=d$, fix the elements of $\mathcal{N}_k$ for all $k<j$ as constants, and compute the $p$-adic valuations of the elements of $\mathcal{N}_j$ as constrained by the valuations of the fixed constants.\\
