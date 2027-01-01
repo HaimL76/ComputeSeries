@@ -59,6 +59,7 @@
 \newcommand{\ooo}{\mathcal{O}_\mathfrak{p}^\ast}
 \newcommand{\I}{\mathcal{I}}
 \newcommand{\z}[1]{\zeta_{\LL_{#1,p}}^{\wedge}(s)}
+\newcommand{\0}[1]{#1_n^0}
 
 \title{ComputeIntegral}
 \author{haiml76 }
@@ -464,9 +465,9 @@ and since by $\ref{lem:derived-filtration}$, $\varphi(\e_{13})\in\gamma_2L_n\set
 \end{proof}
 \begin{corollary4}
 \label{cor:matrix-diag-anti-diag}
-Let $\varphi\in{G}_n$, then the blocks $M_{11},M_{22},\dots,M_{n-1,n-1}$ on the main block diagonal are either diagonal or anti-diagonal. In case they are diagonal, then $\varphi$ is diagonal, and it is immediate that all diagonal $\varphi$ form a subgroup which we denote by $G_n^0$.
+Let $\varphi\in{G}_n$, then the blocks $M_{11},M_{22},\dots,M_{n-1,n-1}$ on the main block diagonal are either diagonal or anti-diagonal. In case they are diagonal, then $\varphi$ is diagonal, and it is immediate that all diagonal $\varphi$ form a subgroup which we denote by $\0{G}$.
 \end{corollary4}
-\subsubsection{The subgroup $G_n^0$}
+\subsubsection{The subgroup $\0{G}$}
 On the set $B_1=\{\e_1,\dots,\e_{n-1}\}$ we define the bijection $\e_i\overset{\eta}{\longleftrightarrow}\e_{n-i}$, and we claim that: 
 \begin{lemma4}
 \label{lem:eta-automorphism}
@@ -509,9 +510,9 @@ For every $1\leq{i}<j\leq{n}$,
 \end{corollary4}
 \begin{remark4}
 \label{rem:move-from-g-to-g0}
-Replacing $\varphi$ by $\varphi\eta$ if necessary, we may assume without loss of generality that $M_{11}$ is diagonal, that is, we move to compute $G_n^0$ instead of $G_n$. This move shall be justified when we discuss the computation of the $p$-adic integral.
+Replacing $\varphi$ by $\varphi\eta$ if necessary, we may assume without loss of generality that $M_{11}$ is diagonal, that is, we move to compute $\0{G}$ instead of $G_n$. This move shall be justified when we discuss the computation of the $p$-adic integral.
 \end{remark4}
-Since we are working with $G_n^0$, we have a determined pattern on the main diagonal of every $\varphi\in{G}_n^0$, as shown in the following lemma:
+Since we are working with $\0{G}$, we have a determined pattern on the main diagonal of every $\varphi\in{G}_n^0$, as shown in the following lemma:
 \begin{lemma4}
 \label{lem:automorphism-diagonal}
 Let $\varphi\in{G}_n^0$ be an $L_n$-automorphism with $M_{11}=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_{n-1})$, where $\lambda_k\in{R}\setminus\{0\}$ for all $1\leq{k}\leq{n}-1$, that is,  $\varphi(\e_k)\in\lambda_k\e_k+\gamma_2L_n$.
@@ -520,50 +521,50 @@ Then $\varphi$ must satisfy that $\varphi(\e_{ij})\in\lambda_i\lambda_{i+1}\cdot
 \begin{proof}
 By induction on $r=j-i$, as the case $r=1$ is essentially the construction of $M_{11}$. 
 For $r>1$, we have $\varphi(\e_{ij})=\varphi([\e_{i,j-1},\e_{j-1}])$.
-But by the induction base for $r-1$, we have
+But by the induction base for $r-1$, we have that
 $[\varphi(\e_{i,j-1}),\varphi(\e_{j-1})]\in[\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\e_{i,j-1}+\gamma_rL_n,\lambda_{j-1}\e_{j-1}+\gamma_2L_n]=\lambda_i\lambda_{i+1}\cdots\lambda_{j-1}\lambda_j\e_{ij}+\gamma_{r+1}L_n$.
 \end{proof}
 \subsection{Basic Decomposition of $L_n$-automorphisms}
 \subsubsection{The Reductive subgroup}
-Let $\varphi\in{G}_n^0$ be an $L_n$-automorphism formed as a matrix $M=(m_{ij})$, and let $h$ be the matrix with only the main diagonal of $\varphi$, that is \[h=\mathrm{diag}(m_{11},m_{22},\dots,m_{n-1,n-1}),m_{11}m_{22},\dots,m_{n-3}m_{n-2},m_{n-2}m_{n-1},\dots,m_{11}m_{22}\cdots{m}_{n-1}),\]
+Let $\varphi\in{G}_n^0$ be an $L_n$-automorphism formed as a matrix $M=(m_{ij})$, and let $h=(h_{ij})$ be the diagonal matrix whose elements are $h_{kk}:=\varphi_{kk}$ the elements on the main diagonal of $\varphi$, that is \[h=\mathrm{diag}(m_{11},m_{22},\dots,m_{n-1,n-1},m_{11}m_{22},\dots,m_{n-3}m_{n-2},m_{n-2}m_{n-1},\dots,m_{11}m_{22}\cdots{m}_{n-1}),\]
 and it is readily seen that $h$ itself is an $L_n$-automorphism.
-Denote by $H$ the subset of all diagonal $L_n$-automorphisms.
+Denote by $\0{H}$ the subset of all diagonal $L_n$-automorphisms.
 \begin{lemma4}
-The subset $H$ is a subgroup of $G_n^0$.
+The subset $\0{H}$ is a subgroup of $\0{G}$.
 \end{lemma4}
 \begin{proof}
 Let 
-\begin{flalign*}
-&A=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_1\lambda_2,\dots)\in{H}\\
-&B=\mathrm{diag}(\delta_1,\delta_2,\dots,\delta_1\delta_2,\dots)\in{H}
-,\end{flalign*} 
-for some $\lambda_1,\lambda_2,\dots,\lambda_{n-1},\delta_1,\delta_2,\dots,\delta_{n-1}\in{R}$, then $AB=\mathrm{diag}(\lambda_1\delta_1,\lambda_2\delta_2,\dots\lambda_1\lambda_2\delta_1\delta_2,\dots)=\mathrm{diag}(\lambda_1\delta_1,\lambda_2\delta_2,\dots(\lambda_1\delta_1)(\lambda_2\delta_2),\dots)\in{H}.$
+\begin{align*}
+&A:=\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_1\lambda_2,\dots)&\in\0{H}\\
+&B:=\mathrm{diag}(\delta_1,\delta_2,\dots,\delta_1\delta_2,\dots)&\in\0{H}
+,\end{align*} 
+be two diagonal $L_n$-automorphisms, for some $\lambda_1,\lambda_2,\dots,\lambda_{n-1},\delta_1,\delta_2,\dots,\delta_{n-1}\in{R}$, then $AB=\mathrm{diag}(\lambda_1\delta_1,\lambda_2\delta_2,\dots\lambda_1\lambda_2\delta_1\delta_2,\dots)=\mathrm{diag}(\lambda_1\delta_1,\lambda_2\delta_2,\dots(\lambda_1\delta_1)(\lambda_2\delta_2),\dots)\in\0{H}.$
 \end{proof}
-A simple check would show that $H$ is not necessarily normal in $G_n^0$.
+A simple check would show that $\0{H}$ is not necessarily normal in $\0{G}$.
 \subsubsection{The Unipotent Radical}
-Let $a$ and $h$ be an arbitrary automorphism and a diagonal automorphism, respectively, and let $u=h^{-1}a\in{G}_n^0$.
 \begin{lemma4}
 \label{lem:u-unitriangular}
-The matrix $u=(u_{ij})$ is unitriangular.
+Let $\varphi\in\0{G}$ and $h\in\0{H}$ be two $L_
+n$-automorphisms, and let $u=(u_{ij}):=h^{-1}\varphi\in{G}_n^0$, then $u$ is unitriangular.
 \end{lemma4}
 \begin{proof}
-$h=\mathrm{diag}(a_{11},a_{22},\dots)$, which implies that $h^{-1}=\mathrm{diag}(a_{11}^{-1},a_{22}^{-1},\dots)$, thus $u=h^{-1}a$ has $u_{ii}=a_{ii}^{-1}a_{ii}=1$, for all $1\leq{i}\leq{d}$.
+$h=\mathrm{diag}(\lambda_{11},\lambda_{22},\dots)$, which implies that $h^{-1}=\mathrm{diag}(\lambda_{11}^{-1},\lambda_{22}^{-1},\dots)$, thus $u=h^{-1}\varphi$ has $u_{ii}=\lambda_{ii}^{-1}\lambda_{ii}=1$, for all $1\leq{i}\leq{d}$.
 \end{proof}
 From the construction, it is immediate that every $\varphi\in{G}_n^0$ has the unique factorization $\varphi=uh$, an we denote by $N_n$, the set of all unitriangular $L_n$-automorphisms.
 \begin{lemma4}
 \label{lem:n-normal-subgroup}
-The set $N_n$ is a normal subgroup of $G_n^0$.
+The set $N_n$ is a normal subgroup of $\0{G}$.
 \end{lemma4}
 \begin{proof}
-The product of two unitriangular matrices is itself a triangular matrix. Let $w\in{G}_n^0$ a unitriangular $L_n$-automorphism. For any $a\in{G}_n^0$, we have the unique factorization $a=uh$, for some $u\in{N}_n$ and $h\in{H}_n$, thus $awa^{-1}=(uh)w(uh)^{-1}=u(hwh^{-1})u^{-1}$, but then $b=hwh^{-1}=(b_{ij})$ has $b_{ii}=h_{ii}\cdot{1}\cdot{h}_{ii}^{-1}=1$, for all $1\leq{i}\leq{d}$, hence $b$ and therefore $ubu^{-1}$ also belongs to $N_n$.
+The product of two unitriangular matrices is itself a triangular matrix. Let $\psi\in\0{N}$ be a unitriangular $L_n$-automorphism. For any $\varphi\in{G}_n^0$, we have the unique factorization $\varphi=uh$, for some $u\in\0{N}$ and $h\in\0{H}$, thus $\varphi\psi\varphi^{-1}=(uh)\psi(uh)^{-1}=u(h\psi{h}^{-1})u^{-1}$, but then $\rho:=h\psi{h}^{-1}=(\rho_{ij})$ has $\rho_{ii}=h_{ii}\cdot{1}\cdot{h}_{ii}^{-1}=1$, for all $1\leq{i}\leq{d}$, hence $\rho\in\0{N}$, which implies that $\varphi\psi\varphi^{-1}=u\rho{u}^{-1}\in\0{N}$.
 \end{proof}
 \begin{corollary4}
-The group of diagonal $L_n$-automorphisms has a basic decomposition $G_n^0=N_n\rtimes{H}_n$.
+The group of $L_n$-automorphisms has the decomposition $\0{G}=N_n\rtimes{H}_n$.
+This is immediate, because $N_n\cap{H}_n=\{I_d\}$.
 \end{corollary4}
-This is an immediate result, because $N_n\cap{H}_n=\{I_d\}$.
 \subsection{Full Decomposition of $L_n$-automorphisms}
 \subsubsection{The Automorphism $\varphi_r$}
-Fix $1\leq{r}\leq{n}-2$, and consider the map $\pi_r:G_n^0\rightarrow\text{Aut}_R(\sfrac{L_n}{\gamma_r})$, we denote $\varphi_r:=\ker\pi_r$, which forms as the set $N_r$ of all $d\times{d}$ matrices with $M_{ii}=I_{n-1}$ for all $1\leq{i}\leq{n-1}$, and $M_{1j}=0$ for all $j<r$.
+Fix $1\leq{r}\leq{n}-2$, and consider the map $\pi_r:\0{G}\rightarrow\text{Aut}_R(\sfrac{L_n}{\gamma_r})$, we denote $\varphi_r:=\ker\pi_r$, which forms as the set $N_r$ of all $d\times{d}$ matrices with $M_{ii}=I_{n-1}$ for all $1\leq{i}\leq{n-1}$, and $M_{1j}=0$ for all $j<r$.
 \[\varphi_r=(a_{ij}):=\begin{bmatrix}
     I_{n-1} &  & M_{1,r} & \cdots & M_{1,n-1} \\
      & I_{n-2} &  & & \\
@@ -682,7 +683,7 @@ M_{1r}=(m_{ij}):=\begin{bmatrix}
 that is, $m_{k,k}=a$ and $m_{k+r,k+1}=-a$.
 And the lower blocks $M_{2,r+1},M_{3,r+2},\dots,M_{n-2,n-1}$ may have an element with the value $a$ or $-a$, according to the definition of the extended $L_n$-automoprhism.
 \begin{lemma5}
-Fix $r$ and $k$, and let $N_{r,k}:=\{N_{r,k}(a) : a\in{R}\}$, then $N_{r,k}<G_n^0$ and $N_{r,k}\cong{R}$.
+Fix $r$ and $k$, and let $N_{r,k}:=\{N_{r,k}(a) : a\in{R}\}$, then $N_{r,k}<\0{G}$ and $N_{r,k}\cong{R}$.
 \end{lemma5}
 \begin{proof}
 Define a map $\psi:R\rightarrow{N}_{r,k}$ by $\psi(a):=\varphi_{r,k}(a)$ for all $a\in{R}$.
@@ -698,7 +699,7 @@ $\varphi_{n-2,k,l}(a)(\e_i):=\begin{cases}
 $\varphi_{n-2,k,l}(a)$ extends to and $L_n$-automorphism which operates diagonally on $\gamma_2L_n$.
 \end{lemma5}
 The proof here is similar to the proof for $\varphi_{r,k}(a)$.\\
-We denote $\varphi'_{n-2}(a):=\varphi_{n-2,1,2}(a)$ and $\varphi''_{n-2}(a):=\varphi_{n-2,n-1,1}(a)$, and it is readily seen that $N'_{n-2}:=\{\varphi'_{n-2}(a) : a\in{K}\}$ and $N''_{n-2}:=\{\varphi''_{n-2}(a) : a\in{K}\}$ are abelian subgroups of $G_n^0$.
+We denote $\varphi'_{n-2}(a):=\varphi_{n-2,1,2}(a)$ and $\varphi''_{n-2}(a):=\varphi_{n-2,n-1,1}(a)$, and it is readily seen that $N'_{n-2}:=\{\varphi'_{n-2}(a) : a\in{K}\}$ and $N''_{n-2}:=\{\varphi''_{n-2}(a) : a\in{K}\}$ are abelian subgroups of $\0{G}$.
 \subsubsection{The Full Decomposition}
 \begin{proposition4}
 \label{prop:psi.automorphism}
@@ -717,7 +718,7 @@ Then $\psi_{n-2}\in{N_{n-1}}$.
 Proof is the same as for the previous proposition, with proper adjustments.
 \begin{corollary4}
 \label{cor:Nr.decomposition}
-As subgroups of $G_n^0$, we have the following decompositions:\\
+As subgroups of $\0{G}$, we have the following decompositions:\\
 For all $2\leq{r}<{n-2}$:\\ 
 \[N_{r}=N_{r+1}\rtimes(N_{r,0}\rtimes(\cdots\rtimes(N_{r,n-r-1}\rtimes{N_{r,n-r}})\rtimes\cdots)).\]
 For $r=n-2$:\\ 
@@ -790,11 +791,11 @@ which yields the same form of matrix for $N_n$ computed by \cite[\S{3.3}]{Berman
 Indeed, we chose this particular order of composition to achieve this particular form, while choosing a different order would yield an isomorphic group, as mentioned above.
 \end{example4}
 \begin{proposition}
-Let $n\geq{4}$, then $G_n^0(\mathbb{Z}_p)$ is a subgroup of $G_n^0(\mathbb{Q}_p)$, and $G_n^0(\mathbb{Z}_p)=N_n^0(\mathbb{Z}_p)\rtimes{H}_n^0(\mathbb{Z}_p)$.
+Let $n\geq{4}$, then $\0{G}(\mathbb{Z}_p)$ is a subgroup of $\0{G}(\mathbb{Q}_p)$, and $\0{G}(\mathbb{Z}_p)=N_n^0(\mathbb{Z}_p)\rtimes{H}_n^0(\mathbb{Z}_p)$.
 \end{proposition}
 \begin{proof}
 This comes naturally from the fact that \\
-$H_n(\mathbb{Z}_p)=\{\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_1\lambda_2,\dots,\lambda_1\lambda_2\cdots\lambda_{n-1}) : \lambda_1,\lambda_2,\dots,\lambda_{n-1}\in\mathbb{Z}_p^\ast\}$, and $N_n(\mathbb{Z}_p)=N_n(\mathbb{Q}_p)\cap{G}_n(\mathbb{Z}_p)$, both are subgroups of $G_n^0(\mathbb{Z}_p)$ whose intersection is trivial, with the same structure as $N_n(\mathbb{Q}_p)$ and $H_n(\mathbb{Q}_p)$, respectively.
+$H_n(\mathbb{Z}_p)=\{\mathrm{diag}(\lambda_1,\lambda_2,\dots,\lambda_1\lambda_2,\dots,\lambda_1\lambda_2\cdots\lambda_{n-1}) : \lambda_1,\lambda_2,\dots,\lambda_{n-1}\in\mathbb{Z}_p^\ast\}$, and $N_n(\mathbb{Z}_p)=N_n(\mathbb{Q}_p)\cap{G}_n(\mathbb{Z}_p)$, both are subgroups of $\0{G}(\mathbb{Z}_p)$ whose intersection is trivial, with the same structure as $N_n(\mathbb{Q}_p)$ and $H_n(\mathbb{Q}_p)$, respectively.
 \begin{corollary4}
 The subgroup $N_n(\mathbb{Z}_p)$ has the decomposition $N=\tilde{N}_{n-1}\rtimes({\tilde{N}_{n-2,0}}\rtimes(\tilde{N}_{n-2,1}\rtimes(\tilde{N}_{n-2,2}\rtimes(\tilde{N}''_{n-2}\rtimes{\tilde{N}'_{n-2}}))))\rtimes(\tilde{N}_{n-3,0}\rtimes\cdots\rtimes(\tilde{N}_{3,0}\rtimes\cdots\rtimes(\tilde{N}_{2,0}\rtimes\cdots\rtimes(\tilde{N}_{2,n-3}\rtimes\tilde{N}_2,n-2)\rtimes\cdots)\rtimes\cdots))$, where $\tilde{N}_{r}=N_{r}\cap{N(\mathbb{Z}_{p})}$ and $\tilde{N}_{r,k}=\{\varphi_{r,k}(a) : a\in\mathbb{Z}_{p}\}$, and this decomposition is unique up to the order of the factors.
 \end{corollary4}
@@ -828,7 +829,7 @@ hence every $\lambda_i$ is added $i$ times, but $\#\lambda_i(n-1)=i(n-1-i)$, by 
 \end{proof}
 \subsection{Full Decomposition of the Domain of Integration}
 By applying Fubini's theorem for semidirect products of topological groups \cite[Proposition 28]{Nachbin}, we have that \[\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_{n}^{+}(\mathbb{Q}_p)}|\det{\varphi}|_p^sd\mu_{G_{n}(\mathbb{Z}_p)\varphi}=\displaystyle\int_{H^+(\mathbb{Q}_p)}\left(\displaystyle\int_{N_{h}^+}|\det{uh}|_p^sd\mu_{N(\mathbb{Q}_p)}\right)d\mu_{H(\mathbb{Q}_p)},\]
-where \[H^+(\mathbb{Q}_p):=\{\mathrm{diag}(\lambda_{1},\dots,\lambda_{n-1},\lambda_{1}\lambda_{2},\dots,\lambda_{1}\lambda_{2}\cdots\lambda_{n-2}\lambda_{n-1}) : \lambda_{i}\in\mathbb{Z}_{p}\setminus\{0\}\},\]
+where \[H^+(\mathbb{Q}_p):=\left\{\mathrm{diag}(\lambda_{1},\dots,\lambda_{n-1},\lambda_{1}\lambda_{2},\dots,\lambda_{1}\lambda_{2}\cdots\lambda_{n-2}\lambda_{n-1}) : \lambda_{i}\in\mathbb{Z}_{p}\setminus\{0\}\right\},\]
 that is, $H^+(\mathbb{Q}_p)$ consists of all $h\in{H(\mathbb{Q}_{p})}$ that appear in the decomposition $\varphi=uh$ for some $\varphi\in{G_{n}^{+}(\mathbb{Q}_{p})}$, and, for a given $h\in{H^{+}(\mathbb{Q}_{p})}$, we set $N_{h}^{+}:=\{u\in{N(\mathbb{Q}_{p}) : uh\in{G_{n}^{+}(\mathbb{Q}_{p})}}\}$. The integrand is constant on $N_{h}^{+}$, so computing the inner integral amounts to finding the measure of $N_{h}^+$, which is complicated, but using the decomposition from Corollary \ref{cor:Nr.decomposition}, we can simplify $N_{h}^{+}$ at the price of replacing a single integral by multiple integrals.\\
 Let $\mathcal{N}_{1},\mathcal{N}_{2},\dots,\mathcal{N}_{d}$, where $d=\binom{n}{2}$, be an enumeration of the subgroups
 \[N_{2,n-2},N_{2,n-3},\dots,N_{2,0},N_{3,n-3},\dots,N_{3,0},\dots\]\[\dots,N_{n-2,2},N_{n-2,1},N_{n-2,0},N'_{n-2},N''_{n-2},N_{n-1}.\]
@@ -840,14 +841,14 @@ where each $\mu_{\mathcal{N}_{i}}$ is Haar measure on $\mathcal{N}_{i}(\mathbb{Q
 \label{computation-algorithm}
 The decomposition discussed above gives us a recipe for computing our integral, provided that we justify first the remark in \ref{rem:move-from-g-to-g0} by the following lemma:
 \begin{lemma3}
-Let $L_n$ be our $R$-Lie algebra, and let $G_n=\Aut_R(L_n)$ be its group of automorphisms over $R$, and let $G_n^0<G_n$ be the subgroup of all diagonal automorphisms in $G_n$ as defined in \ref{cor:matrix-diag-anti-diag}, then:
-\[\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_n^+}|\det{\varphi}|_p^sd\mu_{G_n\varphi}=2\displaystyle\int_{{G_n^+}^0}|\det{\varphi}|_p^sd\mu_{G_n^0\varphi}.\]
+Let $L_n$ be our $R$-Lie algebra, and let $G_n=\Aut_R(L_n)$ be its group of automorphisms over $R$, and let $\0{G}<G_n$ be the subgroup of all diagonal automorphisms in $G_n$ as defined in \ref{cor:matrix-diag-anti-diag}, then:
+\[\zeta_{L_{n,p}}^{\wedge}(s)=\displaystyle\int_{G_n^+}|\det{\varphi}|_p^sd\mu_{G_n\varphi}=2\displaystyle\int_{{G_n^+}^0}|\det{\varphi}|_p^sd\mu_{\0{G}\varphi}.\]
 \end{lemma3}
 \begin{proof}
-Let $\eta\in{G}_n$ be the $L_n$-automorphism defined in \ref{lem:eta-automorphism}. Since $G_n^0$ is a subgroup of $G_n$ and $\eta^2=I_d$, we have that $G_n=G_n^0\sqcup{G}_n^0\eta$.
-Thus, if $\mu_p(G_n)=1$, then $\mu_p(G_n^0)=\mu_p(G_n^0\eta)=\frac{1}{2}$, but the integration is multiplying $|\det\varphi|_p^s$ by $\mu_p(G_n)$, hence it is identical to multiplying by $\mu_p(G_n^0)$ up to a constant.
+Let $\eta\in{G}_n$ be the $L_n$-automorphism defined in \ref{lem:eta-automorphism}. Since $\0{G}$ is a subgroup of $G_n$ and $\eta^2=I_d$, we have that $G_n=\0{G}\sqcup{G}_n^0\eta$.
+Thus, if $\mu_p(G_n)=1$, then $\mu_p(\0{G})=\mu_p(\0{G}\eta)=\frac{1}{2}$, but the integration is multiplying $|\det\varphi|_p^s$ by $\mu_p(G_n)$, hence it is identical to multiplying by $\mu_p(\0{G})$ up to a constant.
 \end{proof}
-This shows that we can move from $G_n$ to $G_n^0$ to obtain essentially the same integral, thus the previous discussion yields the following algorithm:
+This shows that we can move from $G_n$ to $\0{G}$ to obtain essentially the same integral, thus the previous discussion yields the following algorithm:
 \begin{algo3}
 Denote by $v_i=v_p(\lambda_i)$ the $p$-adic valuation of each $\lambda_i=h_{ii}$, for every $1\leq{i}\leq{n}-1$.
 \begin{enumerate}
